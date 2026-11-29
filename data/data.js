@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4044,6 +4044,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-11-28.png",
       "tag": ""
+    },
+    {
+      "date": "2026-11-29",
+      "code": "复习",
+      "branch": "复盘",
+      "level": "入门",
+      "lesson_no": 56,
+      "title": "第三阶段复盘：冰咖啡和冷萃",
+      "summary": "11 课收成一条线：冷杯子的味道由三层决定——烘焙度定酸的大头，萃取方式（热萃急冷还是冷水久泡）定萃出什么，稀释和饮用温度定你尝到多少。对低酸、丝滑饱满、柔和的口味，先选深一点的烘焙，再选冲法，最后把浓度调对。",
+      "body": "**这一阶段学了什么。** 从 11/18 的 EX5「冰手冲为什么要磨细」到昨天的 EX8「冰冲 vs 冷萃对照实验」，一共 11 课。拆开看是冰冲、冷萃、冷滴、氮气、保存、选豆几条线；合起来是三层：**烘焙度 → 萃取方式 → 稀释与温度**。前一层定后一层的范围。\n\n**第一层：烘焙度，管酸的大头。** 生豆里的柠檬酸、苹果酸在烘焙中分解，烘得越深剩得越少。Rao、Fuller 和 Grim（2020）用同一支哥伦比亚豆做了对照：冷萃的可滴定酸从浅烘 4.66 降到深烘 1.53；而同样是深烘，热冲换冷萃只是 2.06 → 1.53（OR5）。所以对你的口味，第一步选豆比选冲法更重要。Giant Steps 是深烘拼配，这一层已经替你压低了酸。\n\n**第二层：萃取方式，决定萃出什么。**\n- 冰冲：热水萃取，冰只稀释、不萃取。流过粉层的只有热水（你的配方 210 g），所以要比热冲磨细（EX5）。热水约六成、冰约四成；冲完壶里还剩冰，就是冰放多了（RT3）。\n- 冷萃：冷水慢泡。前约 3 小时表面物质快速溶出，之后靠颗粒内部扩散（EX6）。冷水少萃可滴定酸和褐色化合物，所以「低酸」主要是少了热水才萃得出来的那部分酸，pH 其实差不多（EX7）。\n- 冷滴：新水不断替换变浓的水，萃得比浸泡多，更苦、更焙烤（PO3）。按你的口味，浸泡式冷萃更对路。\n\n**第三层：稀释和温度，决定你尝到多少。** 兑水只摊薄已经萃出来的东西，不改酸、苦、甜的比例（RT4）。降温时甜退得最清楚，酸相对更显（TA10）。所以「冷萃更柔」常常混着两件事：更淡、更冰。Batali 等（2022）把浓度统一到 2%、都冰到 4 °C 再喝：热萃确实更苦、更酸、更有橡胶味，冷萃更有花香，但效果和产地、烘焙度有很强的交互（EX8）。氮气的「丝滑」来自细小气泡，不是多萃出了糖（IN3）。\n\n**一条安全线。** 冷萃没有热水「烫一遍」，靠冷藏 4 °C 守住；拧紧的瓶子放室温最危险。在冰箱里，先变差的是味道（MA3）。\n\n**对你的意思。** 想要冷的、低酸、丝滑饱满、柔和：先选中深到深烘；要香气和甜，用冰冲（热水先把它们萃出来）；要更圆、更暗、更少烘焙刺激，用浸泡式冷萃，再把兑水调到和冰冲差不多浓。Giant Steps 的对照实验结果还没记进 Coffee Log：喝过的话发我结果，就是这一阶段的答案。",
+      "takeaways": [
+        "三层顺序：烘焙度管酸的大头（同为深烘，热冲换冷萃只是 2.06 → 1.53），萃取方式管萃出什么，稀释和温度管你尝到多少（Rao 2020）。",
+        "冰冲 = 热萃 + 急冷：冰只稀释，所以磨细、热水约六成；冷萃 = 冷水慢泡：少萃可滴定酸和褐色化合物，pH 差不多。",
+        "比较冷杯子前先拉平浓度和温度：拉平后热萃更苦、更酸，冷萃更有花香，但效果随产地和烘焙度变化（Batali 2022）。"
+      ],
+      "try_today": "1. 早上冲或喝，下午不喝。对照实验还没做的话，今天做（冷萃泡满约 16 小时就过滤，主杯 100 g 原液 + 50 g 冷水）。剩下的冷萃密封冷藏，一周内喝完。\n2. 冰冲用基准配方：S3 刻度 6.3 / 粉重 30 g / 分享壶里 140 g 冰 / 93 °C 热水共 210 g。先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 120 g，然后等。\n   - 1:10–1:40 第 3 段：注到 170 g，然后等。\n   - 1:40 起第 4 段：注到 210 g，等滴滤结束，记下总时间，摇匀。\n3. 用三句话收束：冰手冲的本质、冷萃的本质、这袋 Giant Steps 更适合哪一种。\n4. 语音发我：评分 1–5、对照实验结果（分不分得出、喜欢哪杯），以及你还想再学的一个问题。",
+      "try_big": "3 层",
+      "sources": [
+        {
+          "label": "Rao, Fuller & Grim (2020) Physiochemical Characteristics of Hot and Cold Brew Coffee Chemistry · Foods（PMC7404565，全文）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404565/",
+          "reliability": "高 · 同行评审；今天复核了可滴定酸 4.66 / 1.53 / 2.06 和 420 nm 吸光度 0.777 / 0.422；只有一个产地"
+        },
+        {
+          "label": "Batali et al. (2022) Sensory Analysis of Full Immersion Coffee: Cold Brew Is More Floral, and Less Bitter, Sour, and Rubbery Than Hot Brew · Foods 11(16):2440",
+          "url": "https://www.mdpi.com/2304-8158/11/16/2440",
+          "reliability": "高 · 同行评审；今天复核了摘要：统一 TDS 2%、4 °C 饮用，3 产地 × 3 烘焙 × 3 水温；全浸泡，不是滴滤冰冲"
+        },
+        {
+          "label": "本阶段各课（EX5–EX8、RT3、RT4、TA10、PO3、IN3、MA3、OR5）",
+          "url": "",
+          "reliability": "复盘 · 各条结论的原始来源见对应课程卡片，今天没有新增引用"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper #F4EEE1, 16:9 landscape. On a wooden kitchen table, a small cheerful coffee bean character wearing a tiny backpack walks along a dotted winding path past three little stations, looking back proudly at a trail of small footprints: first station, a small coffee roaster drum with a few dark beans tumbling out; second station, side by side, a pour-over dripper dripping hot coffee onto a carafe full of smiling ice cubes and a tall glass jar of cold brew steeping with a tiny moon and stars above it; third station, two identical glasses of iced coffee on coasters with a little blindfold draped between them and a small pitcher of water for dilution. Gentle humor, objects with friendly expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers anywhere in the image.",
+      "image_alt": "手绘水彩漫画：木桌上一颗背着小背包的咖啡豆沿着虚线小路往前走，身后留下一串脚印；路边依次是一台冒出咖啡豆的小烘焙机、一个往装满冰块的分享壶里滴咖啡的滤杯、一只头顶飘着月亮和星星的冷萃玻璃罐，最后是两杯系着眼罩的冰咖啡；左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "11 课冷咖啡，\n到底学了啥？",
+          "x": 4,
+          "y": 5,
+          "tail": "left"
+        },
+        {
+          "text": "烘焙 → 萃取 → 稀释\n**三层一条线**",
+          "x": 36,
+          "y": 5,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "冷杯子的味道由谁决定",
+        "steps": [
+          {
+            "label": "烘焙度 · 酸的大头",
+            "color": "#5B4636"
+          },
+          {
+            "label": "萃取方式 · 萃出什么",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "稀释与温度 · 尝到多少",
+            "color": "#C4D3B5"
+          }
+        ]
+      },
+      "image": "images/2026-11-29.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4065,7 +4134,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Giant Steps 对照杯，基准配方不改）",
+    "label": "冰冲 · 今日（Giant Steps 基准，不改变量）",
     "bean": "giant-steps",
     "dose": 30,
     "water": 210,
@@ -4074,7 +4143,7 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:30–3:00（参考）",
     "ice": 140,
-    "why": "<b>今天不改变量。</b>这杯是 EX8 对照实验的对照组：它必须是已经定好的冰冲基准（S3 6.3 / 30 g / 140 g 冰 + 93 °C 热水 210 g），另一边才是变量（冷萃）。如果对照杯也动了，就分不清差别来自哪里。<br><br><b>换豆提醒</b>：今天用 Giant Steps，不是 Devoción，所以刻度从 5.9 回到 Giant Steps 的冰冲基准 6.3。深烘豆更容易萃取，刻度粗一点。目标总时间是参考值，这袋豆还没有冰冲记录，冲完记下实际读数。<br><br><b>看什么</b>：和冷萃那杯比苦、偏酸、醇厚度、香气；先盲喝，再揭晓。",
+    "why": "<b>今天不改变量。</b>11/21 之后没有新的在家冲煮记录，昨天对照实验的结果也还没报。没有新数据就不动配方：一次只改一个变量，得先有上一杯的读数。<br><br><b>看什么</b>：记下实际总时间（这袋豆还没有冰冲记录）和评分 1–5。苦就调粗到 6.5，淡就调细到 6.1。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 6.3</b>（Giant Steps 冰冲基准）。",
@@ -4451,6 +4520,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        "推送 Morning Gradient 第 56 课「第三阶段复盘：冰咖啡和冷萃」：11 课（EX5–EX8 等）收成「烘焙度 → 萃取方式 → 稀释与温度」三层（来源：Rao, Fuller & Grim 2020；Batali et al. 2022，当天复核）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-11-29.png。",
+        "今日冰冲沿用 Giant Steps 基准，不改变量：S3 6.3 / 30 g 粉 / 140 g 冰 / 93 °C 热水 210 g；11/21 后没有新的在家冲煮记录，对照实验结果待补。",
+        "新闻：DCN 11/27 周报：Chuck Mack Design 发布不锈钢螺旋滤器 Lefty（浸泡 + 滤滴二合一）；World Coffee Research 等开发 DNA 检测工具，加快阿拉比卡育种；据 Bloomberg，星巴克请花旗、摩根士丹利筹备可能出售日本业务。"
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [

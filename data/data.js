@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4113,6 +4113,80 @@ window.LR_DATA = {
       },
       "image": "images/2026-11-29.png",
       "tag": ""
+    },
+    {
+      "date": "2026-11-30",
+      "code": "FD2",
+      "branch": "滤杯与滤纸",
+      "level": "进阶",
+      "lesson_no": 57,
+      "title": "醇厚度从哪来：滤纸挡住了什么",
+      "summary": "醇厚度是嘴里的触觉，分两层：厚不厚（重量）和滑不滑（质地）。它来自溶解物的浓度、多糖和蛋白质这类大分子、油脂和悬浮的细粉。手冲的滤纸把油脂和细粉挡在外面，所以在你这套 Blue Bottle 滤杯上，「丝滑饱满」主要靠浓度和不涩，不靠油。",
+      "body": "**醇厚度不是味道，是触觉。** 舌头和口腔里有感受压力、振动的感受器，再加上舌头、下巴移动时用的力，大脑据此判断这口液体有多黏、多滑。Barista Hustle 把醇厚度拆成两件事：**重量**（厚不厚）和**质地**（滑还是粗、涩）；研究也发现，专业品鉴者是分开打这两项的（Alstrup 2018，BH 转引）。口腔很敏感：黏度差 1 mPa·s、颗粒小到 5 µm 都能察觉（Tyle 1993，BH 转引）。\n\n**第一层：溶解物的浓度，管「厚不厚」。** Gloess 等（2013）比较了 9 种冲法，仪器数据和感官对照后发现：总固形物越多，质地 / 醇厚度评分越高。BH 也转引了 Frost 2020、Batali 2020：浓度（TDS）和萃取率更高的咖啡，被评为更厚、更黏。黏度本身主要和多糖、蛋白质这类大分子有关。所以对滴滤来说，最直接的醇厚度变量是浓度：粉水比和萃取。\n\n**第二层：油脂和细粉，管「滑不滑」——滤纸在这里设卡。** 油脂会包住口腔、起润滑作用，带来奶油感（Mela 1988，BH 转引）。但油脂走到杯里要过两道关：\n- **第一道是热水本身。** 一项 2017 年的研究追踪了咖啡油脂里的 cafestol：滤纸留下 12.41%，粉渣留下 87.45%，进到咖啡里只有 0.15%。作者的结论是：大部分留在粉里，因为热水本来就萃不出多少脂质。\n- **第二道是滤纸。** Gloess（2013）里，滤纸滴滤的脂肪酸含量是 9 种冲法里最低的，法压壶最高、杯壁能看到一层油膜。他们转引的 Ratnayake 数据更直观：意式约 2,260 mg/L，金属网过滤约 335 mg/L，纸滤约 13 mg/L。另一项研究比较了 6 个国家的滤纸：带微孔的滤纸放过的 cafestol 更多，滤纸孔隙和研磨粗细是决定因素。\n\n**第三层：一些小分子，管「涩」和「包裹感」。** 俄亥俄州立大学的团队把咖啡逐级分离、让品鉴组逐段尝：类黑素（烘焙中美拉德反应产生的褐色物质）和涩感有关，绿原酸反而和「包裹口腔」的感觉有关。这项研究在 BH 报道时还没正式发表，只当方向，不当结论。\n\n**对你的意思。** 你用的是纸滤，油脂这条路基本被关掉了，所以想要丝滑饱满，能动的是两件事：**浓度**（粉水比更浓、萃取别不足）和**别萃出涩**（研磨别太细、别萃取过度）。11/21 那杯 Devoción 冰冲「收尾干苦」，那个「干」是质地问题，不是不够厚。今天的配方多给 20 g 热水、少放 20 g 冰：流过粉层的水更多，萃取多一点，杯里总量不变、浓度略高。**推论（没测 TDS）：** 这一步应该让杯子更厚；如果「干」更明显，说明涩比薄更是问题，下次就调粗。",
+      "takeaways": [
+        "醇厚度 = 重量（厚不厚）+ 质地（滑不滑、涩不涩），两项分开感受、分开调（BH；Alstrup 2018 转引）。",
+        "滴滤里，最可靠的醇厚度变量是浓度：总固形物越多，醇厚度评分越高（Gloess 2013）。",
+        "油脂大部分本来就留在粉里（87%），滤纸再挡一道：纸滤约 13 mg/L，金属网约 335 mg/L（Ratnayake，Gloess 2013 转引）。纸滤杯的「滑」要靠不涩，不靠油。"
+      ],
+      "try_today": "1. 冰冲 Devoción 第 2 杯（11/22 定的唯一改动：冰 140 → 120 g，热水 210 → 230 g）：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n2. 刷牙后至少等 30 分钟再喝。\n3. 醇厚度两步尝：先含一口，用舌头把咖啡压在上颚上，感受「厚不厚」；咽下后舌头在上颚来回蹭一下，感受「滑还是干、涩」。两项各给 1–5。\n4. 想喝热的：沿用昨天的热冲配方（S3 6.2 / 20 g / 93 °C / 320 g），同样做第 3 步。\n5. 语音发我：总时间、评分 1–5、厚度分、质地分。",
+      "try_big": "2 层触觉",
+      "sources": [
+        {
+          "label": "Barista Hustle · Molecular Targets for Coffee Body（2021-09-18）",
+          "url": "https://www.baristahustle.com/molecular-targets-for-coffee-body/",
+          "reliability": "中高 · 行业教育机构，引用文献清楚；俄亥俄州立大学小分子研究报道时未发表，只当方向"
+        },
+        {
+          "label": "Gloess et al. (2013) Comparison of nine common coffee extraction methods: instrumental and sensory analysis · Eur Food Res Technol",
+          "url": "https://link.springer.com/article/10.1007/s00217-013-1917-x",
+          "reliability": "高 · 同行评审全文；今天核对了「总固形物 ↔ 醇厚度」相关、纸滤脂肪酸最低，以及转引的 Ratnayake 2,260 / 335 / 13 mg/L"
+        },
+        {
+          "label": "Is cafestol retained on the paper filter in the preparation of filter coffee?（2017，PubMed 28873752）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28873752/",
+          "reliability": "高 · 同行评审；只读了摘要：滤纸 12.41% / 粉渣 87.45% / 咖啡 0.15%"
+        },
+        {
+          "label": "Physical characteristics of the paper filter and low cafestol content filter coffee brews（2018，PubMed 29735059）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29735059/",
+          "reliability": "高 · 同行评审；只读了摘要：6 国滤纸，微孔滤纸放过更多 cafestol；孔隙和研磨粗细是决定因素"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On a wooden kitchen counter, a pour-over dripper with a white paper filter acts like a friendly but strict doorman, its paper filter wrapped like an apron, gently holding back tiny round golden oil droplets with little worried faces and a few tiny dusty coffee fines specks, while clear amber coffee drips happily into a glass carafe below. Beside it, a small metal mesh filter character lounges with a relaxed grin, letting oil droplets and fines slide through into a cup that looks thick and cozy. A bag of coffee beans peeks from the side with a curious expression. Gentle humor, objects with expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers anywhere in the image.",
+      "image_alt": "手绘水彩漫画：木台面上，一只系着围裙的绿色滤杯像门卫一样，手里托着一排带表情的金色小油滴，不让它们下去，下面的玻璃壶里清澈的咖啡正在滴落；旁边一个金属滤网角色躺在咖啡杯里，笑着让油和细粉流进杯子；右边一袋咖啡豆探头偷看。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "油和细粉呢？\n怎么没下来？",
+          "x": 4,
+          "y": 5,
+          "tail": "left"
+        },
+        {
+          "text": "纸滤只放行溶解物：\n**厚靠浓度，滑靠不涩**",
+          "x": 40,
+          "y": 4,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "醇厚度从哪来",
+        "steps": [
+          {
+            "label": "溶解物浓度 · 厚不厚",
+            "color": "#5B4636"
+          },
+          {
+            "label": "油脂与细粉 · 滑不滑（滤纸设卡）",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "小分子 · 涩与包裹感",
+            "color": "#C4D3B5"
+          }
+        ]
+      },
+      "image": "images/2026-11-30.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4134,22 +4208,21 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Giant Steps 基准，不改变量）",
-    "bean": "giant-steps",
+    "label": "冰冲 · 今日（Devoción 第 2 杯，只改冰水比）",
     "dose": 30,
-    "water": 210,
-    "tempC": 93,
-    "grind": "6.3",
+    "water": 230,
+    "tempC": 95,
+    "grind": "5.9",
     "grindPrev": "5.9",
-    "target": "2:30–3:00（参考）",
-    "ice": 140,
-    "why": "<b>今天不改变量。</b>11/21 之后没有新的在家冲煮记录，昨天对照实验的结果也还没报。没有新数据就不动配方：一次只改一个变量，得先有上一杯的读数。<br><br><b>看什么</b>：记下实际总时间（这袋豆还没有冰冲记录）和评分 1–5。苦就调粗到 6.5，淡就调细到 6.1。",
+    "target": "2:50–3:10",
+    "ice": 120,
+    "why": "<b>今天只改一个变量：冰水比。</b>11/21 第 1 杯（140 g 冰 + 210 g 热水）「清新的酸、收尾干苦」，11/22 定下：冰减到 120 g，热水加到 230 g，其他不变。流过粉层的热水多 20 g，萃取多一点；杯里总量不变，浓度略高——这正是今天 FD2 说的「厚靠浓度」。<br><br><b>看什么</b>：总时间、评分 1–5，以及醇厚度两项：厚度（1–5）和质地（滑 / 干 / 涩）。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次再调细。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
-      "把外圈<b>逆时针转到 6.3</b>（Giant Steps 冰冲基准）。",
-      "磨 30 g Giant Steps。",
-      "把 Fellow 设到 <b>93 °C</b>。",
-      "分享壶里先放 <b>140 g 冰</b>。",
+      "把外圈<b>逆时针转到 5.9</b>。",
+      "磨 30 g Devoción House Blend Honey。",
+      "把 Fellow 设到 <b>95 °C</b>。",
+      "分享壶里先放 <b>120 g 冰</b>。",
       "把 Blue Bottle 滤纸放进滤杯，滤杯架在分享壶上。<b>不要在分享壶上预湿</b>，免得冰提前化。",
       "倒入粉，轻轻铺平，整套放上秤。",
       "按 <b>TARE</b> 归零：之后秤上读数只算热水。",
@@ -4164,48 +4237,45 @@ window.LR_DATA = {
       },
       {
         "t": "0:40–1:10",
-        "action": "第 2 段：注到 120 g，然后等。",
-        "total": "120 g",
+        "action": "第 2 段：注到 130 g，然后等。",
+        "total": "130 g",
         "kind": "pour"
       },
       {
         "t": "1:10–1:40",
-        "action": "第 3 段：注到 170 g，然后等。",
-        "total": "170 g",
+        "action": "第 3 段：注到 180 g，然后等。",
+        "total": "180 g",
         "kind": "pour"
       },
       {
         "t": "1:40 起",
-        "action": "第 4 段：注到 210 g，停止注水，等滴滤。",
-        "total": "210 g",
+        "action": "第 4 段：注到 230 g，停止注水，等滴滤。",
+        "total": "230 g",
         "kind": "pour"
       },
       {
-        "t": "2:30–3:00",
-        "action": "滴滤结束。<b>记下这时的计时器读数</b>，它就是总时间。晃匀，倒进放了冰块的杯子，和冷萃那杯一起等 3 分钟再盲喝。",
-        "total": "210 g + 140 g 冰",
+        "t": "2:50–3:10",
+        "action": "滴滤结束。<b>记下这时的计时器读数</b>，它就是总时间。晃匀，倒进杯里。刷牙后至少等 30 分钟再喝。",
+        "total": "230 g + 120 g 冰",
         "kind": "end"
       }
     ],
     "pourNote": "左列是<b>计时器上的时间段</b>，从按下 Timer 开始累计。每段开头先注到目标重量，其余时间是等待滴滤。秤上读数只算热水，冰在 TARE 前已经放好。",
     "ifThen": [
       {
-        "if": "盲喝分不出两杯",
-        "then": "对这袋深烘拼配，冲法不是主变量；以后按方便选，冰冲更快"
+        "if": "更厚了，但收尾更干、更涩",
+        "then": "涩比薄更是问题：下次调粗到 <b>6.1</b>，其他不变"
       },
       {
-        "if": "冷萃明显更柔、苦更少",
-        "then": "Giant Steps 剩下的豆优先做冷萃；1:0.5 和 1:1 哪杯更喜欢，就定哪个兑水比"
+        "if": "还是薄、偏酸",
+        "then": "萃取仍不足：下次调细到 <b>5.7</b>，其他不变"
       },
       {
-        "if": "冰冲那杯偏苦、干",
-        "then": "下次冰冲调粗到 <b>6.5</b>（ROUTINE 基准里的「苦就调粗」），其他不变"
-      },
-      {
-        "if": "冰冲那杯偏淡、水感",
-        "then": "下次冰冲调细到 <b>6.1</b>，其他不变"
+        "if": "厚度和质地都满意",
+        "then": "把这套记成 Devoción 冰冲的「最佳配方」"
       }
-    ]
+    ],
+    "bean": "devocion-house-honey"
   },
   "brews": [
     {
@@ -4520,6 +4590,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        "推送 Morning Gradient 第 57 课 FD2「醇厚度从哪来：滤纸挡住了什么」：第三阶段结束，回到滤杯与滤纸分支（来源：Barista Hustle 2021；Gloess et al. 2013；PubMed 28873752、29735059，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-11-30.png。",
+        "今日冰冲换成 Devoción 第 2 杯，只改冰水比：S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10。",
+        "新闻：近 48 小时 Daily Coffee News、Perfect Daily Grind、Sprudge 以节日礼物和促销清单为主，没有值得单独说的。"
+      ]
+    },
     {
       "date": "2026-11-29",
       "items": [

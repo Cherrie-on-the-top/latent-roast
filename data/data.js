@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4187,6 +4187,70 @@ window.LR_DATA = {
       },
       "image": "images/2026-11-30.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-01",
+      "code": "FD3",
+      "branch": "滤杯与滤纸",
+      "level": "进阶",
+      "lesson_no": 58,
+      "title": "滤纸要不要预湿：纸味、贴壁和冰冲的坑",
+      "summary": "预湿滤纸有三个目的：冲掉纸味、让滤纸贴住滤杯、预热器具。Coffee ad Astra 的测量里，白色漂白滤纸不预湿也几乎不往水里放东西（0 ppm），原色未漂白滤纸放 5 ppm，冲两三次水就基本洗掉。所以对你的冰冲，预湿真正的价值是贴壁和预热，前提是预湿水别落进装冰的分享壶。",
+      "body": "**纸味到底有多少。** Coffee ad Astra 的作者 Jonathan Gagné 用蒸馏水做了个直接的测量：干滤纸放进 Hario Switch，倒 200 g 热的蒸馏水，盖上泡 3 分钟，放出来用电导率仪测溶解物（TDS）。结果：Hario 漂白滤纸（有耳、无耳）都是 0 ppm，Cafec 1 ppm，Hario 原色未漂白滤纸 5 ppm。漂白这一步本来就是为了洗掉纸里的可溶物，它做到了。\n\n**冲几次能洗干净。** 他再拿最「脏」的未漂白滤纸，每次约 50 g 水连冲四次：第 1 次 5 ppm，第 2 次 3 ppm，第 3 次 1 ppm，第 4 次（热水）还是 1 ppm。也就是说，**前两三次水就带走了大部分纸里的东西**，之后剩下的 1 ppm 他自己也怀疑人能不能尝出来。Trade Coffee 的编辑用白色（氧漂）滤纸做过品尝对比，干纸和预湿过的纸过出来的水、冲出来的咖啡，都尝不出明显差别。\n\n**那为什么还要预湿。** Gagné 写得很清楚：纸味不是唯一理由，**让滤纸贴住滤杯、预热器具**同样重要，所以他不建议你停掉漂白纸的预湿。贴壁影响流速：滤纸贴得越好，空气越难从侧面往上逃，水只能穿过粉层和纸。他测过几种滤纸的清水流速，从 Cafec 的 5.79 mL/s 到 Hario 未漂白的 15.3 mL/s，差将近 3 倍。**推论**：换一个牌子的滤纸，就等于改了一个变量，总时间会跟着变。\n\n**对你的意思。** 你的冰冲有个特殊的坑：分享壶里先放了 120 g 冰。如果直接在分享壶上预湿，热水会化掉一部分冰、多出一份没计算的水，杯子变淡、变「水」。之前的做法是干脆不预湿。今天改成：滤杯先架在马克杯上，用热水冲透滤纸，倒掉，再移到冰壶上。这样贴壁和预热都有了，冰一点不动。",
+      "takeaways": [
+        "漂白白纸不预湿也几乎没有纸味：200 g 热水泡 3 分钟后 0 ppm；未漂白原色纸 5 ppm，冲两三次约 50 g 的水就基本洗掉（Coffee ad Astra 2019）。",
+        "预湿的另外两个目的是贴壁和预热；贴壁影响流速，不同滤纸的清水流速能差近 3 倍，所以换滤纸 = 换变量。",
+        "冰冲时预湿水不能进装冰的分享壶：在马克杯上预湿、倒掉，再移到冰壶上。"
+      ],
+      "try_today": "1. 30 秒小实验：干滤纸放进滤杯、架在马克杯上，注约 50 g 热水。先尝这口水，再尝手冲壶里的原水。尝不出差别，说明你这款滤纸不用担心纸味；尝出纸板味，以后预湿多冲一点。\n2. 冰冲 Devoción：配方和第 2 杯一样（昨天的结果我还没收到，配方先不动）：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n3. 唯一的新做法：滤杯先架在马克杯上，用约 100 g 热水冲透滤纸，倒掉这杯水，再把滤杯移到装好冰的分享壶上，倒粉、TARE。\n4. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n5. 醇厚度两步尝（厚度 1–5、质地滑 / 干 / 涩），语音发我：总时间、评分 1–5、厚度分、质地分。",
+      "try_big": "0 ppm",
+      "sources": [
+        {
+          "label": "Coffee ad Astra · An In-Depth Analysis of Coffee Filters（Jonathan Gagné，2019-08-04）",
+          "url": "https://coffeeadastra.com/2019/08/04/an-in-depth-analysis-of-coffee-filters-2/",
+          "reliability": "中高 · 物理学家的个人实验，方法和数据公开透明；样本小、非同行评审。今天核对了 0 / 1 / 5 ppm、四次冲洗 5 / 3 / 1 / 1 ppm 和清水流速数据"
+        },
+        {
+          "label": "Trade Coffee · The Counter：Should You Wet Paper Coffee Filters",
+          "url": "https://www.drinktrade.com/blogs/education/is-rinsing-paper-filters-necessary",
+          "reliability": "中 · 编辑个人品尝对比，不是规范盲测；只当旁证"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On a wooden kitchen counter, a flat-bottom ceramic pour-over dripper with a fresh white paper filter sits over a plain mug, and a gooseneck kettle with a cheerful face gently pours a thin stream of hot water to rinse the filter; steam curls up and the filter hugs the dripper walls snugly. A small wisp of faint brown 'papery' smell character with a tiny grumpy face drifts away out of the mug. To the right, a glass carafe filled with ice cubes that have sleepy, relieved faces waits untouched, staying cold. Gentle humor, objects with expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers anywhere in the image.",
+      "image_alt": "手绘水彩漫画：木台面上，绿色手冲壶笑着往架在马克杯上的滤杯里注热水预湿滤纸，滤杯和马克杯一脸不情愿；右边玻璃分享壶里装满冰块，冰块眯着眼一脸安心，没被热水碰到。上方中间和右侧留白给气泡。",
+      "bubbles": [
+        {
+          "text": "预湿是为了\n去纸味吗？",
+          "x": 36,
+          "y": 4,
+          "tail": "left"
+        },
+        {
+          "text": "白纸几乎没纸味：\n**预湿为贴壁和预热，水别进冰壶**",
+          "x": 58,
+          "y": 6,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "预湿滤纸的三个目的",
+        "steps": [
+          {
+            "label": "去纸味 · 漂白纸几乎为 0",
+            "color": "#5B4636"
+          },
+          {
+            "label": "贴壁 · 流速更稳",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "预热 · 别进冰壶",
+            "color": "#C4D3B5"
+          }
+        ]
+      },
+      "image": "images/2026-12-01.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4208,7 +4272,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 第 2 杯，只改冰水比）",
+    "label": "冰冲 · 今日（Devoción 第 2 杯配方不变，改在马克杯上预湿）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4216,14 +4280,14 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天只改一个变量：冰水比。</b>11/21 第 1 杯（140 g 冰 + 210 g 热水）「清新的酸、收尾干苦」，11/22 定下：冰减到 120 g，热水加到 230 g，其他不变。流过粉层的热水多 20 g，萃取多一点；杯里总量不变，浓度略高——这正是今天 FD2 说的「厚靠浓度」。<br><br><b>看什么</b>：总时间、评分 1–5，以及醇厚度两项：厚度（1–5）和质地（滑 / 干 / 涩）。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次再调细。",
+    "why": "<b>今天配方不动。</b>第 2 杯（120 g 冰 + 230 g 热水）的结果还没收到，所以先不改变量。<br><br><b>只加一个做法：在马克杯上预湿滤纸。</b>今天 FD3 讲到：白色漂白滤纸几乎没有纸味，预湿真正的价值是让滤纸贴住滤杯、预热器具。之前为了不让热水化冰，干脆不预湿；现在在马克杯上冲透滤纸、倒掉，再移到冰壶上，冰一点不动。<br><br><b>看什么</b>：总时间、评分 1–5，以及醇厚度两项：厚度（1–5）和质地（滑 / 干 / 涩）。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次调细到 5.7。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
       "把 Fellow 设到 <b>95 °C</b>。",
       "分享壶里先放 <b>120 g 冰</b>。",
-      "把 Blue Bottle 滤纸放进滤杯，滤杯架在分享壶上。<b>不要在分享壶上预湿</b>，免得冰提前化。",
+      "把 Blue Bottle 滤纸放进滤杯，<b>先架在马克杯上</b>，用约 100 g 热水冲透滤纸，倒掉这杯水，再把滤杯移到装好冰的分享壶上。<b>预湿水不能进分享壶</b>，免得冰提前化。",
       "倒入粉，轻轻铺平，整套放上秤。",
       "按 <b>TARE</b> 归零：之后秤上读数只算热水。",
       "<b>先按秤上的 Timer 键</b>，确认读数开始走动，再开始闷蒸。"
@@ -4590,6 +4654,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "items": [
+        "推送 Morning Gradient 第 58 课 FD3「滤纸要不要预湿：纸味、贴壁和冰冲的坑」（来源：Coffee ad Astra 2019；Trade Coffee，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-01.png。",
+        "今日冰冲：Devoción 第 2 杯配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），备料改成在马克杯上预湿滤纸再移到冰壶上。",
+        "新闻：Daily Coffee News 11/30 报道曼哈顿 Nolita 一带的 Park at Kims（119 Elizabeth St.），主打韩国烘焙商的多烘焙商咖啡馆；Sprudge 近 48 小时以 Cyber Monday 促销为主。"
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [

@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4251,6 +4251,70 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-01.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-02",
+      "code": "WA3",
+      "branch": "水",
+      "level": "进阶",
+      "lesson_no": 59,
+      "title": "碱度怎样吃掉酸：冰冲的「缓冲账」",
+      "summary": "杯里尝到的酸，大致等于萃出来的酸，减去水里碱度（碳酸氢根）能中和的那部分。Wellinger 还指出第二个变量：粉水比。同一种水，粉越多，每克粉分到的缓冲越少。你的冰冲是 30 g 粉配 350 g 水（230 g 热水 + 120 g 冰），按纽约平均碱度算，每克粉分到的缓冲比热冲基准少约 27%：这是冰冲更容易显酸的一条机制。",
+      "body": "**酸的账怎么算。** ZHAW 的咖啡化学研究者 Marco Wellinger 在 SCA《25》杂志第 9 期里说得很直：一杯咖啡感觉到的酸，对应的是「从咖啡里萃出来的酸」减去「水的碱度」。舌头尝到的酸和可滴定酸直接相关，不是看 pH 读数。他打了个比方：pH 像温度计读数，碱度像石凳里存着的热，它决定水能扛住多少酸。在 pH 6–8、碱度高于 20 ppm 的区间里，碱度对最终酸感的影响比 pH 大几百倍。\n\n**碱度在干什么。** Coffee ad Astra 的 Jonathan Gagné 解释：碱度主要就是碳酸氢根（HCO₃⁻）的量。它会抓住咖啡酸放出的氢离子，所以叫缓冲。碱度越高，酸越被「吃掉」；但吃过头，会连芳香的酸一起盖住，杯子发平、发闷。所以 SCA 把碱度目标收得很窄，约 40 ppm as CaCO₃。\n\n**第二个变量：粉水比。** Wellinger 的重点在后半段：浓缩（粉水比约 1:2）只有手冲（约 1:15）十分之一的水去面对同样多的粉，也就只有十分之一的碱度去中和同样多的酸。同一种水，冲得越浓，缓冲越不够分。\n\n**算你的账（推论）。** 按 WA2 学过的纽约 DEP 年报平均碱度 25 mg/L as CaCO₃ 算（你家龙头的实际值没测过）：热冲基准 20 g 粉 / 320 g 水，每克粉配 16 g 水，约 0.40 mg 缓冲；冰冲 30 g 粉 / 230 g 热水 + 120 g 冰 = 350 g 水，每克粉配 11.7 g 水，约 0.29 mg。**少了约 27%。** 前提是冰块也用同样的自来水：冰化开后，里面的碳酸氢根照样进杯，算在账里。如果冰是蒸馏水或 RO 水冻的，这 120 g 就不带碳酸氢根，缓冲账还要再少一截。\n\n**对你那杯的意思。** 11/21 那杯「比较清新的酸」，可能是几件事叠在一起：水洗哥伦比亚本身的酸质（OR5 讲过），冰冲粉水比更浓、缓冲变少（今天这条），再加上当时的冰水比和刚刷完牙。今天不改水、不加任何东西，一次只改一个变量。先弄清冰块和热水是不是同一种水；不是的话，下一杯先把冰换成同源的水。Wellinger 也提到，偏高的碱度可以用来柔化某支咖啡的酸，这条路留到以后再试。",
+      "takeaways": [
+        "感觉到的酸 ≈ 萃出来的酸 − 水的碱度（碳酸氢根）；看碱度，不看 pH（Wellinger，SCA《25》第 9 期）。",
+        "同一种水，粉水比越浓，每克粉分到的缓冲越少：你的冰冲 1:11.7 比热冲 1:16 少约 27%（推论，按纽约平均碱度 25 计）。",
+        "冰也是水：冰块和热水用同一种水，缓冲账才算得清；蒸馏水 / RO 水冻的冰不带碳酸氢根。"
+      ],
+      "try_today": "1. 先答一个问题：你的冰块用什么水冻的（自来水、滤壶水还是瓶装水）？手冲壶里烧的又是哪种？两者不同就告诉我。\n2. 冰冲 Devoción：配方不变（第 2 杯的结果我还没收到）：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。滤纸先在马克杯上预湿、倒掉，再移到冰壶上。\n3. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 喝的时候只分辨一件事：酸是圆的酸质（像橙子），还是让人皱眉的偏酸？\n5. 语音发我：总时间、评分 1–5、冰块用的水。",
+      "try_big": "−27%",
+      "sources": [
+        {
+          "label": "SCA《25》Magazine Issue 9 · Water and Coffee Acidity: How to Adapt Your Water for Different Extraction Methods（Marco Wellinger，ZHAW）",
+          "url": "https://sca.coffee/sca-news/25/issue-9/english/water-and-coffee-acidity-how-to-adapt-your-water-for-different-extraction-methods-25-magazine-issue-9-pxjby",
+          "reliability": "高 · SCA 官方刊物，作者是 ZHAW 咖啡化学与感官研究者；今天核对了「酸感 = 萃出的酸 − 碱度」、浓缩与手冲粉水比差约 10 倍、pH 6–8 且碱度 > 20 ppm 时碱度影响大几百倍"
+        },
+        {
+          "label": "Coffee ad Astra · Water for Coffee Extraction（Jonathan Gagné，2018-12-16）",
+          "url": "https://coffeeadastra.com/2018/12/16/water-for-coffee-extraction/",
+          "reliability": "中高 · 物理学家写的科普，引用 SCA 推荐值；今天核对了碳酸氢根的缓冲机制和约 40 ppm as CaCO₃ 的目标"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On a wooden kitchen counter, a glass carafe holds melting ice cubes and freshly dripped coffee; tiny round sour-faced acid droplet characters with puckered lips bounce around in the coffee, while small friendly bubble-shaped buffer characters (soft white round blobs with calm smiling faces, carried in from a tap-water ice cube and a gooseneck kettle) hug them and calm them down. A flat-bottom ceramic pour-over dripper sits above the carafe, and a green gooseneck kettle with a thoughtful face watches from the right. A small chalk-free balance scale on the side is drawn with one pan lightly tipped, suggesting a ledger being balanced. Gentle humor, objects with expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers anywhere in the image.",
+      "image_alt": "手绘水彩漫画：木台面上，绿色滤杯架在玻璃分享壶上，壶里是冰块和刚滴下的咖啡；几个圆滚滚的小酸滴和白色的「缓冲」小团子抱在一起，一个缓冲团子从壶边探头；右边绿色手冲壶在注水，旁边一架小天平微微倾斜，像在算账。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "冰冲为什么\n更容易显酸？",
+          "x": 6,
+          "y": 4,
+          "tail": "right"
+        },
+        {
+          "text": "粉多水少，缓冲不够分：\n**冰和热水用同一种水**",
+          "x": 2,
+          "y": 42,
+          "tail": "right"
+        }
+      ],
+      "gradient": {
+        "label": "酸的账",
+        "steps": [
+          {
+            "label": "萃出来的酸",
+            "color": "#5B4636"
+          },
+          {
+            "label": "水的碱度中和掉一部分",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "剩下的 = 尝到的酸",
+            "color": "#C4D3B5"
+          }
+        ]
+      },
+      "image": "images/2026-12-02.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4272,7 +4336,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 第 2 杯配方不变，改在马克杯上预湿）",
+    "label": "冰冲 · 今日（Devoción 第 2 杯配方不变，先确认冰块用什么水）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4280,7 +4344,7 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天配方不动。</b>第 2 杯（120 g 冰 + 230 g 热水）的结果还没收到，所以先不改变量。<br><br><b>只加一个做法：在马克杯上预湿滤纸。</b>今天 FD3 讲到：白色漂白滤纸几乎没有纸味，预湿真正的价值是让滤纸贴住滤杯、预热器具。之前为了不让热水化冰，干脆不预湿；现在在马克杯上冲透滤纸、倒掉，再移到冰壶上，冰一点不动。<br><br><b>看什么</b>：总时间、评分 1–5，以及醇厚度两项：厚度（1–5）和质地（滑 / 干 / 涩）。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次调细到 5.7。",
+    "why": "<b>今天配方不动。</b>第 2 杯（120 g 冰 + 230 g 热水）的结果还没收到，所以先不改变量。<br><br><b>只加一个确认：冰块和热水是不是同一种水。</b>今天 WA3 讲到：尝到的酸 ≈ 萃出来的酸 − 水的碱度；冰冲粉水比 1:11.7 比热冲 1:16 浓，每克粉分到的缓冲本来就少约 27%（推论，按纽约平均碱度 25 计）。冰如果是蒸馏水或 RO 水冻的，这 120 g 不带碳酸氢根，缓冲还要再少。不同源的话，下一杯先把冰换成同源的水。<br><br><b>看什么</b>：总时间、评分 1–5，以及酸是圆的酸质还是皱眉的偏酸。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次调细到 5.7。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
@@ -4673,6 +4737,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        "推送 Morning Gradient 第 59 课 WA3「碱度怎样吃掉酸：冰冲的「缓冲账」」：水分支进入进阶（来源：SCA《25》第 9 期 Wellinger；Coffee ad Astra 2018，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-02.png。",
+        "今日冰冲：Devoción 第 2 杯配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），新增一项确认：冰块和热水用同一种水。",
+        "新闻：Daily Coffee News 12/1 报道日本昭和药科大学的小样本研究（20 人、无对照组）：闻 5 分钟现煮咖啡香后，自评紧张、疲劳等负面情绪下降。"
+      ]
+    },
     {
       "date": "2026-12-01",
       "items": [

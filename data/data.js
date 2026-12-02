@@ -2233,7 +2233,7 @@ window.LR_DATA = {
     },
     {
       "date": "2026-11-03",
-      "code": "复习",
+      "code": "REV1",
       "branch": "复盘",
       "level": "入门",
       "lesson_no": 30,
@@ -3174,7 +3174,7 @@ window.LR_DATA = {
     },
     {
       "date": "2026-11-17",
-      "code": "复习",
+      "code": "REV2",
       "branch": "复盘",
       "level": "入门",
       "lesson_no": 44,
@@ -4047,7 +4047,7 @@ window.LR_DATA = {
     },
     {
       "date": "2026-11-29",
-      "code": "复习",
+      "code": "REV3",
       "branch": "复盘",
       "level": "入门",
       "lesson_no": 56,
@@ -4386,11 +4386,30 @@ window.LR_DATA = {
       "diagnosis": "",
       "next": "",
       "status": "planned"
+    },
+    {
+      "n": 4,
+      "date": "2026-11-21",
+      "bean": "devocion-house-honey",
+      "grind": "5.9",
+      "tempC": 95,
+      "dose": 30,
+      "water": 210,
+      "time": "未报",
+      "taste": "比较清新的酸；入口不平衡的怪，收尾干苦、平滑，无回甘",
+      "score": null,
+      "diagnosis": "冰冲：壶里 140 g 冰 + 210 g 热水，闷蒸 0:45。总时间和评分未报；喝前刚刷完牙，只作参考",
+      "next": "冰水比例改为 120 g 冰 + 230 g 热水，其余不变",
+      "status": "done"
     }
   ],
   "todos": [
     {
-      "text": "冲第 3 杯。先按 Timer。然后把真实总时间、热的时候和放凉后的口感发给我。",
+      "text": "Devoción 冰冲第 2 杯待报告：把总时间、评分 1–5、厚度和质地发给我。",
+      "done": false
+    },
+    {
+      "text": "11/29 热冲 Devoción 待报告：把总时间和评分 1–5 发给我。",
       "done": false
     },
     {
@@ -4422,7 +4441,7 @@ window.LR_DATA = {
         ],
         [
           "手冲区间",
-          "说明书范围 <b>5.0–8.0</b> · 当前刻度 <b>6.6</b>"
+          "说明书范围 <b>5.0–8.0</b> · 当前刻度 <b>冰冲 5.9 / 热冲 6.2</b>"
         ],
         [
           "每次装豆",
@@ -4657,6 +4676,7 @@ window.LR_DATA = {
     {
       "date": "2026-12-01",
       "items": [
+        "整理：冲煮记录补上 Devoción 冰冲 #1（11/21，来自 Coffee Log）；待办改成 Devoción 第 2 杯和 11/29 热冲待报告；S3 当前刻度改为冰冲 5.9 / 热冲 6.2；三节复盘课号改为 REV1–REV3。",
         "推送 Morning Gradient 第 58 课 FD3「滤纸要不要预湿：纸味、贴壁和冰冲的坑」（来源：Coffee ad Astra 2019；Trade Coffee，当天打开核对）。",
         "配图：方向 A 手绘水彩，路径 images/2026-12-01.png。",
         "今日冰冲：Devoción 第 2 杯配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），备料改成在马克杯上预湿滤纸再移到冰壶上。",

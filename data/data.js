@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4315,6 +4315,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-02.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-03",
+      "code": "RT5",
+      "branch": "比例与温度",
+      "level": "进阶",
+      "lesson_no": 60,
+      "title": "壶里 95 °C，粉层里没有 95 °C：萃取温度看的是「浆」",
+      "summary": "手冲壶上的 95 °C 不是萃取温度。真正起作用的是滤杯里水和粉混在一起的「浆」（slurry）的温度：热水要先加热冷粉，再一路把热量丢给滤杯和空气，所以浆温总比壶温低一大截。冰冲的冰在分享壶里，碰不到萃取，它只管冷却已经滴下来的咖啡。",
+      "body": "**壶温 ≠ 萃取温度。** Barista Hustle 说得直接：手冲里关键的温度不是壶里的水，而是滤杯里「咖啡粉 + 水」混合物，也就是浆的温度。热水是一点点加到冷粉上的，混合物又一直在向空气和滤杯散热，所以浆温总是明显低于壶温。他们引用了 Colin Runnion 的实测：96 °C 的水，闷蒸后一次长注（这是最能保温的注法），浆温的最高点仍不到 90 °C，大部分时间还更低。\n\n**热量都去哪了。** Coffee ad Astra 的 Jonathan Gagné 把账列出来：粉、滤杯和周围空气都比水冷得多，就算预热过，V60 的萃取温度也很难超过 93 °C。他拿温度计插在浆里比过不同材质，塑料滤杯明显比陶瓷、玻璃保温（Scott Rao 也推荐塑料）。第二个漏洞是注水节奏：注成很多很小的段，浆温会掉到 91 °C 以下很多，杯子更容易萃取不足、偏酸。\n\n**冰冲里的冰管不着萃取。** 你的冰在分享壶里，滤杯在上面。萃取发生在滤杯里的浆中，冰只冷却已经滴下来的咖啡。所以冰冲的温度账和热冲一样，都看浆。区别在水量（推论）：冰冲只有 230 g 热水，热冲基准是 320 g，每段注得少，浆的热容量小，更容易凉下来。你用的 Blue Bottle 滤杯是陶瓷的，本身也吸热。\n\n**温度到底改的是什么。** UC Davis 的 Batali、Ristenpart、Guinard（2020，Scientific Reports）用 87、90、93 °C 三个温度滴滤，同时调研磨和流速，把浓度（TDS）和萃取率（PE）固定住。12 位受训品鉴员盲测 31 项风味，结论是温度本身几乎没有可分辨的影响，风味主要由 TDS 和萃取率决定。也就是说：温度是推动萃取率的一个变量，不是一种单独的味道。\n\n**对你那杯的意思。** 想要低酸、丝滑、柔和，真正要瞄准的是萃取率和浓度，不是壶上的数字。温度、研磨、时间是三条路，研磨最好控制，所以我们继续用 S3 刻度来调，95 °C 先不动。今天只做两件省事的保温：预湿滤纸时让热水把陶瓷滤杯也烫透；每段注水之间不让粉层露出来。",
+      "takeaways": [
+        "萃取温度看浆，不看壶：96 °C 的水注下去，浆温最高也不到 90 °C（Barista Hustle 引 Runnion 实测）。",
+        "冰在分享壶里，不参与萃取；冰冲热水少（230 g）、滤杯是陶瓷，浆更容易凉（推论）。",
+        "在 TDS 和萃取率相同时，87–93 °C 的杯子盲测分不出来（Batali 等 2020）：温度是推萃取率的变量，调口感优先动研磨。"
+      ],
+      "try_today": "1. 冰冲 Devoción：配方不变（第 2 杯的结果我还没收到）：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n2. 预湿滤纸时多冲一会儿，让约 100 g 热水把陶瓷滤杯也烫热，水倒进马克杯再倒掉，不进分享壶。\n3. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 每段之间看一眼：粉层快露出来就该注下一段了，别让它干着凉。\n5. 语音发我：总时间、评分 1–5、酸是圆的酸质还是皱眉的偏酸。",
+      "try_big": "<90 °C",
+      "sources": [
+        {
+          "label": "Barista Hustle · The Ideal Temperature for French Press（2020-11-28，含 Slurry Temperature 一节与 Colin Runnion 实测）",
+          "url": "https://www.baristahustle.com/the-ideal-temperature-for-french-press/",
+          "reliability": "中高 · 专业咖啡师教育机构；今天核对了「浆温总比壶温低」和 96 °C 注水浆温最高不到 90 °C"
+        },
+        {
+          "label": "Coffee ad Astra · How to Brew Better Coffee with a V60（Jonathan Gagné，2018-11-30）§4.6 Brew temperature",
+          "url": "https://coffeeadastra.com/2018/11/30/brewing-better-coffee/",
+          "reliability": "中高 · 物理学家的实测与经验；今天核对了萃取温度难超 93 °C、塑料滤杯更保温、小段注水会让温度掉到 91 °C 以下"
+        },
+        {
+          "label": "Batali, Ristenpart & Guinard（2020）Brew temperature, at fixed brew strength and extraction, has little impact on the sensory profile of drip brew coffee · Scientific Reports",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7536440/",
+          "reliability": "高 · UC Davis 同行评审论文；今天核对了 87/90/93 °C、固定 TDS 与萃取率、受训品鉴员 31 项属性盲测无明显差异"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On a wooden kitchen counter, a green gooseneck kettle with a proud face pours a steaming stream into a flat-bottom ceramic pour-over dripper sitting on a glass carafe full of ice cubes. Inside the dripper, the wet coffee bed is drawn as a cozy bath where tiny coffee-ground characters sit; a small round thermometer character dipped into the coffee bed looks surprised and a little chilly, while wisps of steam escape upward and sideways from the dripper walls. The ice cubes below look calm and unbothered, clearly separated from the hot bath above. Gentle humor, objects with expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers anywhere in the image.",
+      "image_alt": "手绘水彩漫画：绿色手冲壶带着得意的表情往陶瓷滤杯里注水，滤杯里湿润的粉层像一缸热水澡，一个小圆温度计泡在里面，表情吃惊、有点冷；滤杯冒着热气，下面的玻璃分享壶里是冰块和咖啡。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "壶上明明是\n95 °C 啊？",
+          "x": 6,
+          "y": 4,
+          "tail": "right"
+        },
+        {
+          "text": "粉层里不到 90 °C：\n**温度看浆，不看壶**",
+          "x": 2,
+          "y": 42,
+          "tail": "right"
+        }
+      ],
+      "gradient": {
+        "label": "热量去哪了",
+        "steps": [
+          {
+            "label": "壶里 95 °C",
+            "color": "#5B4636"
+          },
+          {
+            "label": "加热冷粉 + 滤杯 + 空气",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "浆温 < 90 °C",
+            "color": "#C4D3B5"
+          }
+        ]
+      },
+      "image": "images/2026-12-03.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4336,7 +4405,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 第 2 杯配方不变，先确认冰块用什么水）",
+    "label": "冰冲 · 今日（Devoción 第 2 杯配方不变，烫透滤杯、段间别让粉层露出）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4344,7 +4413,7 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天配方不动。</b>第 2 杯（120 g 冰 + 230 g 热水）的结果还没收到，所以先不改变量。<br><br><b>只加一个确认：冰块和热水是不是同一种水。</b>今天 WA3 讲到：尝到的酸 ≈ 萃出来的酸 − 水的碱度；冰冲粉水比 1:11.7 比热冲 1:16 浓，每克粉分到的缓冲本来就少约 27%（推论，按纽约平均碱度 25 计）。冰如果是蒸馏水或 RO 水冻的，这 120 g 不带碳酸氢根，缓冲还要再少。不同源的话，下一杯先把冰换成同源的水。<br><br><b>看什么</b>：总时间、评分 1–5，以及酸是圆的酸质还是皱眉的偏酸。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次调细到 5.7。",
+    "why": "<b>今天配方不动。</b>第 2 杯（120 g 冰 + 230 g 热水）的结果还没收到，所以先不改变量。<br><br><b>加两个保温小动作。</b>今天 RT5 讲到：萃取温度看滤杯里的浆，不看壶。96 °C 的水注下去，浆温最高也不到 90 °C；冰在分享壶里，不参与萃取。冰冲热水只有 230 g，Blue Bottle 滤杯又是陶瓷的，浆更容易凉（推论）。所以预湿滤纸时顺手把滤杯烫透，每段之间别让粉层露出来。<br><br><b>看什么</b>：总时间、评分 1–5，以及酸是圆的酸质还是皱眉的偏酸。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次调细到 5.7。温度先不动：在浓度和萃取率相同时，87–93 °C 盲测分不出来（Batali 等 2020），调口感优先动研磨。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
@@ -4737,6 +4806,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        "推送 Morning Gradient 第 60 课 RT5「壶里 95 °C，粉层里没有 95 °C：萃取温度看的是「浆」」：比例与温度分支进入进阶（来源：Barista Hustle 2020；Coffee ad Astra 2018；Batali 等 2020 Scientific Reports，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-03.png。",
+        "今日冰冲：Devoción 第 2 杯配方仍不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），新增两条保温小动作：预湿时烫透陶瓷滤杯、段间不让粉层露出。",
+        "新闻：Daily Coffee News 12/2 报道本轮 El Niño 冲击小农，Solidaridad 估计哥伦比亚今年咖啡已减产约 20–30%。"
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [

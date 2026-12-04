@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4384,6 +4384,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-03.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-04",
+      "code": "PO4",
+      "branch": "注水",
+      "level": "进阶",
+      "lesson_no": 61,
+      "title": "壶嘴离粉多高：注水高度就是搅动的力度",
+      "summary": "同样的水量、同样的时间段，壶嘴抬高一点，水柱砸进粉层的力气就大一点，搅动也就多一点。搅动不够，萃取不足又不均；搅动太多，细粉被冲到滤纸上堵住孔，杯子变得又薄又涩。你 11/21 那杯「收尾干苦」，值得先从这里排查。",
+      "body": "**高度就是力度。** Barista Hustle（2021）本想证明手冲时壶上下晃（他们叫 yo-yo pour）会伤害咖啡，结果发现：晃不晃不重要，重要的是平均注水高度。他们固定高度做对照：注得越高，滴滤越慢、浓度（TDS）越高，说明搅动更多。注得太低，水没力气翻动粉层，萃取偏低、而且不均；注得太高，滤纸被堵，出来的杯子单薄、发涩，还有通道效应。最合适的高度随豆子变，只能自己试。\n\n**为什么太高会堵。** 搅动会把最细的那部分粉（细粉）卷起来，再随水流带到滤纸上，把纸上的孔糊住。水只好绕路，从阻力小的地方冲下去，这就是通道效应：一部分粉萃取过度，一部分萃取不足，杯里同时有涩和薄。Scott Rao 的建议是「只用必要的最少搅动」，因为搅动过多会让细粉堵住滤纸的孔。\n\n**水柱什么时候会碎。** Coffee ad Astra 的 Jonathan Gagné 从物理上解释：水柱刚离开壶嘴时是一根光滑的圆柱，往下落的过程中，表面张力会把小起伏放大，最后断成水滴（Plateau-Rayleigh 不稳定）。断开前的长度叫断裂长度，和壶嘴是否光滑、流速快慢有关。他还说，量好并稳住注水高度和流速，是让他的手冲更可重复的关键之一；注得太猛还会在粉层上冲出一个坑。\n\n**对你那杯的意思。** 11/21 那杯是「入口不平衡、收尾干苦」。干、涩常见的一条路就是细粉堵纸 → 通道效应（这是推论，那杯喝前刚刷牙，只作参考）。你要的是低酸、丝滑饱满、柔和，所以今天研磨、温度、水量都不动，只把注水高度压低、稳住：壶嘴靠近粉面，水柱落到粉上时还是一根连续的线，不碎、不溅。",
+      "takeaways": [
+        "注水越高，搅动越多：滴滤更慢、浓度更高（Barista Hustle 2021 对照实验）。",
+        "太低：萃取不足又不均；太高：细粉堵纸 → 通道效应 → 薄而涩。壶上下晃本身不是重点，平均高度才是。",
+        "稳定的高度和流速让每一杯可重复（Coffee ad Astra）；搅动只用必要的最少（Scott Rao）。"
+      ],
+      "try_today": "1. 冰冲 Devoción：配方不变（11/21 之后还没收到新的冲煮记录）：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n2. 今天只改注水高度：壶嘴尽量靠近粉面，水柱落到粉上时保持一根连续的线，不碎成水滴、不溅起来。每一段都用同样的高度和流速。\n3. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 滴滤结束后看一眼粉床：平的好；中间有坑、壁上挂着一圈深色细粉，说明冲得太猛。\n5. 发我：总时间、评分 1–5、收尾还干不干。",
+      "try_big": "低而稳",
+      "sources": [
+        {
+          "label": "Barista Hustle · The yo-yo pour（2021-03-27）",
+          "url": "https://www.baristahustle.com/post-yo-yo-pour/",
+          "reliability": "中高 · 专业咖啡师教育机构的对照实验；今天核对了「高度比晃动重要」「越高滴滤越慢、TDS 越高」「太高堵纸、发涩」"
+        },
+        {
+          "label": "Coffee ad Astra · The Physics of Kettle Streams（Jonathan Gagné，2020-05-23）",
+          "url": "https://coffeeadastra.com/2020/05/23/the-physics-of-kettle-streams/",
+          "reliability": "中高 · 物理学家的分析与实测；今天核对了断裂长度、Plateau-Rayleigh 不稳定、稳定高度和流速提升可重复性"
+        },
+        {
+          "label": "Scott Rao · Some Observations on Hand Pours（2016-10-08）",
+          "url": "https://www.scottrao.com/blog/2016/10/8/some-observations-on-hand-pours",
+          "reliability": "中高 · 资深咖啡顾问的经验文章；今天核对了「只用必要的最少搅动，过多会让细粉堵住滤纸」"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On a wooden kitchen counter, a green gooseneck kettle with a careful, focused face pours a thin smooth stream from a low height into a flat-bottom ceramic pour-over dripper sitting on a glass carafe filled with ice cubes. Inside the dripper the wet coffee bed swirls gently. To the right, a faded ghost version of the same kettle pours from far too high, its stream breaking into splashing droplets, and tiny dusty fine-particle characters tumble down in a panicked crowd and pile up against the paper filter like a traffic jam. Gentle humor, objects with expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers anywhere in the image.",
+      "image_alt": "手绘水彩漫画：左边绿色手冲壶神情专注，从低处把一根细而连续的水柱注进陶瓷滤杯，下面的分享壶里是冰块和咖啡；右边一个淡色的壶从很高处注水，水柱碎成水花，一群细粉小人慌张地挤成一团。中上方留白给气泡。",
+      "bubbles": [
+        {
+          "text": "抬高一点，\n冲得更有劲？",
+          "x": 30,
+          "y": 4,
+          "tail": "left"
+        },
+        {
+          "text": "太高会堵纸：\n**低而稳，水线不断**",
+          "x": 30,
+          "y": 30,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "注水高度",
+        "steps": [
+          {
+            "label": "太低：搅不动",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "低而稳：水线不断",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "太高：细粉堵纸",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-04.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4405,7 +4474,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 第 2 杯配方不变，烫透滤杯、段间别让粉层露出）",
+    "label": "冰冲 · 今日（Devoción 配方不变，只改注水高度：低而稳）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4413,7 +4482,7 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天配方不动。</b>第 2 杯（120 g 冰 + 230 g 热水）的结果还没收到，所以先不改变量。<br><br><b>加两个保温小动作。</b>今天 RT5 讲到：萃取温度看滤杯里的浆，不看壶。96 °C 的水注下去，浆温最高也不到 90 °C；冰在分享壶里，不参与萃取。冰冲热水只有 230 g，Blue Bottle 滤杯又是陶瓷的，浆更容易凉（推论）。所以预湿滤纸时顺手把滤杯烫透，每段之间别让粉层露出来。<br><br><b>看什么</b>：总时间、评分 1–5，以及酸是圆的酸质还是皱眉的偏酸。更厚但更干，下次调粗到 6.1；还是薄、偏酸，下次调细到 5.7。温度先不动：在浓度和萃取率相同时，87–93 °C 盲测分不出来（Batali 等 2020），调口感优先动研磨。",
+    "why": "<b>今天只改注水高度。</b>11/21 之后还没收到新的冲煮记录，所以研磨、温度、水量都不动。<br><br><b>为什么。</b>今天 PO4 讲到：注水越高，搅动越多。太高会把细粉冲到滤纸上堵住孔，杯子变薄、发涩（Barista Hustle 2021）。11/21 那杯「收尾干苦」，可能有这一层（推论）。所以壶嘴靠近粉面，水柱落到粉上时还是一根连续的线，不碎、不溅，每段高度一样。<br><br><b>看什么</b>：总时间、评分 1–5、收尾还干不干。还干、更涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
@@ -4806,6 +4875,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        "推送 Morning Gradient 第 61 课 PO4「壶嘴离粉多高：注水高度就是搅动的力度」：注水分支进阶补到第 2 课（来源：Barista Hustle 2021；Coffee ad Astra 2020；Scott Rao 2016，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-04.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），只改注水高度：低而稳，水柱不碎。",
+        "新闻：Daily Coffee News 12/3 报道格鲁吉亚 Shavi Coffee 在华盛顿 D.C. 开始烘焙，进入美国市场。"
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [

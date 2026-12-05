@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4453,6 +4453,80 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-04.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-05",
+      "code": "PR4",
+      "branch": "处理法",
+      "level": "进阶",
+      "lesson_no": 62,
+      "title": "叫 Honey，其实是水洗：发酵怎样给酸定调",
+      "summary": "你这袋 Devoción 叫 Honey，官网写的处理法却是水洗（Washed）：名字说的是风味，不是蜜处理。水洗的核心是泡水发酵，微生物吃掉豆子外面那层果胶，再冲洗干净；发酵越长，杯子越果香、越酸。你 11/21 尝到的「清新的酸」，很可能就是这袋豆的本色。",
+      "body": "**名字不是处理法。** Devoción 官网这款 Honey 的资料：处理法 Washed（水洗）；风味 Honey、Orange Blossom、Caramel、a hint of Eucalyptus；杯型写的是橙子和香草的甜、糖浆般的醇厚度；海拔 1,750–1,850 m（官网今天的写法，我们之前记的是 1,600–1,900 m）。「Honey」排在风味的第一个，所以名字多半取自风味（这是推论）。真正的蜜处理是把果胶留在豆上一起晒干，跟这袋不是一回事。\n\n**水洗在做什么。** 去掉果皮果肉后，豆子外面还裹着一层黏黏的果胶。把豆子泡进水槽，果胶不断往水里释放糖分，乳酸菌（以 Leuconostoc、Lactococcus 为主）吃糖、产酸，果胶就慢慢松脱（Zhang et al. 2019）。接着进冲洗渠道，把豆子外面带酸的发酵残留洗掉，同时再按密度把豆子挑一遍（Barista Hustle）。\n\n**发酵时间是最大的变量。** 云南一组大规模对照实验（Catimor 品种）：标准发酵到果胶去净为止（36 或 48 小时），延长组泡到 84 小时。在所有测试的参数里，发酵时间对生豆成分和杯测的影响最大：泡得越久，杯子越果香、越酸。发酵后再用清水泡 24 小时，会把发酵带来的差别拉平。作者也提醒：影响有多大，要看品种和当地条件。\n\n**酸是尝出来的，不是数出来的。** Barista Hustle 介绍的 2023 年研究发现：冲好的咖啡里，乳酸、醋酸、苹果酸的含量低到根本尝不出；处理法和烘焙度对酸含量的影响，比产地还大。感觉有多酸，跟「可滴定酸度」（要加多少碱才能把酸中和掉）更相关，而不是 pH。更关键的一句：冲煮参数对酸感的影响，几乎和烘焙度一样大（Batali et al. 2021）。\n\n**对你那杯的意思。** 处理法你改不了，酸感却有相当一部分握在冲法手里。11/21 那杯「比较清新的酸」，更像水洗、高海拔、浅烘豆的本色，不算缺陷（推论；那杯喝前刚刷过牙，只作参考）。你要低酸、丝滑饱满、柔和，昨天「低而稳」的注水还没收到结果，所以今天不再加新变量，先把这一处看清楚。",
+      "takeaways": [
+        "豆名 ≠ 处理法：Devoción Honey 官网写明是水洗，Honey 是风味。",
+        "水洗 = 泡水发酵去果胶 + 冲洗；发酵时间影响最大，越长越果香、越酸（Zhang et al. 2019）。",
+        "酸感看可滴定酸度，不看 pH；冲煮参数对酸感的影响几乎和烘焙度一样大（Barista Hustle 2023）。"
+      ],
+      "try_today": "1. 冰冲 Devoción，配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n2. 今天不加新变量，继续昨天的「低而稳」：壶嘴靠近粉面，水柱落到粉上时还是一根连续的线。\n3. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 第一口先分辨酸是哪一种：像橙子、清爽干净的，是水洗豆的本色；像醋、像酒、发酵味重的，才需要找原因。\n5. 发我：总时间、评分 1–5、酸是哪一种；昨天那杯热冲的结果也一起发。",
+      "try_big": "水洗",
+      "sources": [
+        {
+          "label": "Devoción · Honey 产品页（官网）",
+          "url": "https://www.devocion.com/products/coffee-colombia-honey",
+          "reliability": "高 · 烘焙商官方资料；今天核对了处理法 Washed、风味、杯型、海拔 1,750–1,850 m、建议烘焙后 30 天内喝完"
+        },
+        {
+          "label": "Zhang et al. 2019 · Frontiers in Microbiology（湿法处理参数对微生物、代谢物和杯测的影响）",
+          "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2019.02621/full",
+          "reliability": "高 · 同行评审的大规模对照实验；但只有云南一地、Catimor 一个品种；今天核对了 36/48 h vs 84 h、发酵时间影响最大、浸泡拉平差别"
+        },
+        {
+          "label": "Barista Hustle · PC 3.07 Washing",
+          "url": "https://www.baristahustle.com/lesson/pc-3-07-washing/",
+          "reliability": "中高 · 专业教育机构课程页；只读到公开的开头段落：冲洗去掉带酸的发酵残留、再按密度挑豆"
+        },
+        {
+          "label": "Barista Hustle · What We Taste When We Taste Acidity（2023-04-15）",
+          "url": "https://www.baristahustle.com/what-we-taste-when-we-taste-acidity/",
+          "reliability": "中高 · 转述同行评审研究（Birke Rune et al. 2023；Batali et al. 2021）；今天核对了有机酸低于阈值、处理法和烘焙度影响大于产地、可滴定酸度、冲煮参数影响接近烘焙度"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a small concrete fermentation tank full of clear water where a crowd of pale green coffee beans in parchment relax like bathers in a hot spring, while tiny round friendly microbe characters nibble away a sticky translucent jelly coat from the beans; a little wooden water channel flows off to the lower right washing beans clean. In the lower left foreground, a glass honey jar with a dripping honey dipper looks confused and surprised, standing next to a plain kraft coffee bag with no label and a cup of iced coffee with a calm smiling face. Gentle humor, objects with expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers, no labels anywhere in the image.",
+      "image_alt": "手绘水彩漫画：右边一个水泥发酵池里，一群咖啡豆像泡温泉一样泡在清水里，池边木水槽把豆子冲洗干净；左下角一罐蜂蜜一脸惊讶，旁边是一个没有标签的牛皮纸豆袋和一杯微笑的冰咖啡。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "叫 Honey，\n是蜜处理吧？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "名字说的是风味：\n**它是水洗豆**",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "水洗发酵时间",
+        "steps": [
+          {
+            "label": "短：干净、酸收敛",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "标准：果胶刚去净",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "加长：果香更多、更酸",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-05.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4469,12 +4543,12 @@ window.LR_DATA = {
       "name": "House Blend Honey",
       "roaster": "Devoción",
       "type": "拼配 · 水洗 · 烘焙度未标注",
-      "notes": "蜂蜜、橙花、焦糖、一点尤加利 · 产地：哥伦比亚，海拔 1,600–1,900 m",
+      "notes": "蜂蜜、橙花、焦糖、一点尤加利 · 产地：哥伦比亚，海拔 1,750–1,850 m（官网）",
       "roastDate": "2026-11-12"
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，只改注水高度：低而稳）",
+    "label": "冰冲 · 今日（Devoción 配方不变，不加新变量：继续低而稳）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4482,7 +4556,7 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天只改注水高度。</b>11/21 之后还没收到新的冲煮记录，所以研磨、温度、水量都不动。<br><br><b>为什么。</b>今天 PO4 讲到：注水越高，搅动越多。太高会把细粉冲到滤纸上堵住孔，杯子变薄、发涩（Barista Hustle 2021）。11/21 那杯「收尾干苦」，可能有这一层（推论）。所以壶嘴靠近粉面，水柱落到粉上时还是一根连续的线，不碎、不溅，每段高度一样。<br><br><b>看什么</b>：总时间、评分 1–5、收尾还干不干。还干、更涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
+    "why": "<b>今天不加新变量。</b>昨天开始的「低而稳」注水还没收到结果（12/4 那杯热冲也还没记录），先把这一处看清楚，再动下一个变量。<br><br><b>为什么。</b>今天 PR4 讲到：这袋 Devoción 是水洗豆，清新的酸有一部分是豆子本色；但冲煮参数对酸感的影响几乎和烘焙度一样大（Barista Hustle 2023）。所以先把搅动稳住，再决定往哪个方向调。<br><br><b>看什么</b>：总时间、评分 1–5、酸是哪一种。偏酸、单薄，下次调细到 5.7；收尾干、苦，下次调粗到 6.1。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
@@ -4875,6 +4949,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-05",
+      "items": [
+        "推送 Morning Gradient 第 62 课 PR4「叫 Honey，其实是水洗：发酵怎样给酸定调」：处理法分支进阶补到第 2 课（来源：Devoción 官网；Zhang et al. 2019；Barista Hustle 课程页与 2023 文章，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-05.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），不加新变量，继续低而稳的注水。",
+        "新闻：Perfect Daily Grind 12/4 周报：哥伦比亚咖啡种植者协会明年开始种低海拔品种 Fronterra；2026 世界爱乐压大赛 12/6 在墨西哥城举行。"
+      ]
+    },
     {
       "date": "2026-12-04",
       "items": [

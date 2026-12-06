@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4527,6 +4527,90 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-05.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-06",
+      "code": "IN4",
+      "branch": "行业与文化",
+      "level": "进阶",
+      "lesson_no": 63,
+      "title": "一袋 $25.25，生豆只占几块钱：C 价格、保底价和直采",
+      "summary": "全世界阿拉比卡生豆的基准价叫 C 价格，是纽约 ICE 期货给「交易所等级」普通水洗豆定的价；好豆子在它上面加差价，或者干脆另谈死价。按今天读到的数字粗算，你这袋 340 g 的 Devoción 用掉约 0.87–0.94 磅生豆，按每磅 $2–4.41 算，生豆只占约 $1.7–4.1，大头在烘焙、运输和人工（推论；Devoción 实际收购价没公开）。",
+      "body": "**C 价格是什么。** ICE 纽约的 Coffee C 期货是阿拉比卡的世界基准：一张合约 37,500 磅，交割的是「交易所等级」的生豆，要过分级和杯测。不同产地有固定的加减价：哥伦比亚 +1000 点（每磅 +10 美分），巴西 −600 点（−6 美分）。所以 C 价格衡量的是「合格的普通咖啡」，不是精品豆。\n\n**精品豆怎么定价。** 一批豆的价格通常写成「C ± 差价」，差价反映产地、等级、杯测分和可追溯性；分数高的豆常常不跟 C 挂钩，直接谈一个固定价（推论，依据 ICE 的分级逻辑）。Devoción 官网说它直接向哥伦比亚当季产区采购，在波哥大干磨后，用 FedEx 连夜运到布鲁克林，最快 10 天从产地到杯子。这条快速链条本身就是成本。\n\n**粗算你这袋。** 烘焙会让豆子失重 14–20%（Barista Hustle）。340 g 熟豆 ≈ 0.75 磅，要用 0.87–0.94 磅生豆。按 Fairtrade 新保底价每磅 $2 算，约 $1.7–1.9；按 2025 年期货峰值每磅 $4.41 算，约 $3.8–4.1（PDG）。官网标价 $25.25：生豆是小头。这只是量级，不是 Devoción 的真实账单。\n\n**保底价为什么「现在没用」。** Fairtrade International 12/1 起把水洗阿拉比卡保底价调到每磅 $2，Fair Trade USA 也跟进，2027-02-01 后签的合同生效（DCN）。但市价一直高于它，Fair Trade USA 自己说：「它的价值在价格下跌时才显出来」。保底价是一张保险，不是加薪。\n\n**今年的背景。** 巴西 2026/27 年收成创纪录 7,250 万袋，但收获后期大雨拖慢采摘和干燥，主要阿拉比卡产区品质下降，USDA 还大幅下调了期末库存（DCN 转述 USDA FAS）。PDG 引用 StoneX 的看法：认证库存紧、可能有厄尔尼诺，2027 年价格还会波动。\n\n**对你的意思。** 一杯 30 g 的冰冲，按官网标价算约 $2.23（不含 $7 运费）。在豆钱里，生豆只占一小部分；你多付的钱，主要买的是新鲜度、烘焙和挑选。所以挑下一袋时，先看烘焙日期和风味描述合不合你「低酸、丝滑饱满、柔和」的口味，再看价格。",
+      "takeaways": [
+        "C 价格是 ICE 给交易所等级普通水洗阿拉比卡的基准价；哥伦比亚 +10 美分/磅，巴西 −6 美分/磅。",
+        "粗算：340 g 熟豆约用 0.87–0.94 磅生豆；按 $2–4.41/磅，生豆只占约 $1.7–4.1（量级，不是真实账单）。",
+        "Fairtrade 保底价涨到 $2/磅，但市价高于它时不起作用：它是跌价时的保险。"
+      ],
+      "try_today": "1. 冰冲 Devoción，配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n2. 继续「低而稳」的注水：壶嘴靠近粉面，水柱落到粉上时还是一根连续的线。\n3. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 喝的时候算一笔账：这一杯约 $2.23。问自己：值不值？哪一口让你觉得值？\n5. 发我：总时间、评分 1–5、收尾是干苦还是顺；还剩多少豆子也说一声。",
+      "try_big": "$2.23",
+      "sources": [
+        {
+          "label": "ICE · Coffee C Futures 合约页（官方）",
+          "url": "https://www.ice.com/products/15/Coffee-C-Futures",
+          "reliability": "高 · 交易所官方合约说明；今天核对了世界基准、37,500 磅、分级与杯测、哥伦比亚 +1000 点、巴西 −600 点"
+        },
+        {
+          "label": "Daily Coffee News · Fair Trade USA Raising Minimum Coffee Prices（2026-11-18）",
+          "url": "https://dailycoffeenews.com/2026/11/18/fair-trade-usa-raising-minimum-coffee-prices-to-new-fairtrade-levels/",
+          "reliability": "中高 · 行业媒体，直接引述 Fair Trade USA 咖啡负责人；今天核对了 $1.40 → $2、2027-02-01、Fairtrade International 12/1 生效、「价格下跌时才显出价值」"
+        },
+        {
+          "label": "Daily Coffee News · Brazil's Record Coffee Harvest（2026-11-19）",
+          "url": "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
+          "reliability": "中高 · 转述 USDA FAS 报告；今天核对了 7,250 万袋、大雨降低品质、期末库存大幅下调"
+        },
+        {
+          "label": "Perfect Daily Grind · Coffee trends to watch out for in 2027（2026-12-01）",
+          "url": "https://perfectdailygrind.com/2026/12/coffee-trends-2027/",
+          "reliability": "中 · 行业媒体综述；今天核对了 2025 年阿拉比卡期货峰值 $4.41/磅、StoneX 对 2027 年波动的看法"
+        },
+        {
+          "label": "Barista Hustle · RS 3.05 Mass Loss",
+          "url": "https://www.baristahustle.com/lesson/rs-3-05-mass-loss/",
+          "reliability": "中高 · 专业教育机构课程页；只读到公开开头：烘焙失重通常 14–20%，深烘失重更多"
+        },
+        {
+          "label": "Devoción · Honey 产品页（官网）",
+          "url": "https://www.devocion.com/products/coffee-colombia-honey",
+          "reliability": "高 · 烘焙商官方资料；今天核对了 $25.25/12 oz、+$7 运费、直采当季产区、波哥大干磨、FedEx 运到布鲁克林、最快 10 天、建议烘焙后 30 天内喝完"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a plain kraft coffee bag with no label stands like a small market stall keeper next to an old-fashioned balance scale; on one pan sits a tiny modest pile of pale green coffee beans, on the other pan a stack of plain blank paper tickets and a little roaster drum, a tiny cargo airplane and a delivery box, showing the green beans are only a small part of the cost. In the lower left foreground, a cup of iced coffee with a curious face peers at the scale through a magnifying glass, and a small wavy line chart drawn as a hilly road with a tiny farmer walking on it sits in the background hills. Gentle humor, objects with expressions. Leave the top-left and top-center areas as empty cream paper for speech bubbles. No text, no letters, no numbers, no currency symbols, no labels anywhere in the image.",
+      "image_alt": "手绘水彩漫画：右边一个牛皮纸豆袋站在老式天平旁，一边托盘上只有一小堆生豆，另一边是小烘焙机、纸单、快递箱，远处一架小飞机和山路上的农夫；左下角一杯冰咖啡拿着放大镜看天平。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "一袋 $25.25，\n豆子占多少？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "生豆只占**几块钱**：\n大头在后面",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "一袋豆的价格层",
+        "steps": [
+          {
+            "label": "生豆：C 价格 ± 差价",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "运输、烘焙、人工",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "零售标价 $25.25",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-06.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4548,7 +4632,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，不加新变量：继续低而稳）",
+    "label": "冰冲 · 今日（Devoción 配方不变，继续低而稳，等反馈）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4556,7 +4640,7 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不加新变量。</b>昨天开始的「低而稳」注水还没收到结果（12/4 那杯热冲也还没记录），先把这一处看清楚，再动下一个变量。<br><br><b>为什么。</b>今天 PR4 讲到：这袋 Devoción 是水洗豆，清新的酸有一部分是豆子本色；但冲煮参数对酸感的影响几乎和烘焙度一样大（Barista Hustle 2023）。所以先把搅动稳住，再决定往哪个方向调。<br><br><b>看什么</b>：总时间、评分 1–5、酸是哪一种。偏酸、单薄，下次调细到 5.7；收尾干、苦，下次调粗到 6.1。",
+    "why": "<b>今天不加新变量。</b>12/4 开始的「低而稳」注水还没收到结果（12/4 那杯热冲和这两天的冰冲都还没记），所以研磨、温度、水量都不动。<br><br><b>为什么。</b>一次只改一个变量。上一个变量还没看到结果就加新的，下一杯变好或变差，就说不清是谁的功劳。今天 IN4 讲的是豆子的钱：一杯约 $2.23，值不值，要靠稳定的配方喝出来。<br><br><b>看什么</b>：总时间、评分 1–5、收尾还干不干。还干、更涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
     "prep": [
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
@@ -4949,6 +5033,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        "推送 Morning Gradient 第 63 课 IN4「一袋 $25.25，生豆只占几块钱：C 价格、保底价和直采」：行业与文化分支进阶第 1 课（来源：ICE 合约页；Daily Coffee News 11/18、11/19；Perfect Daily Grind 12/1；Barista Hustle；Devoción 官网，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-06.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），继续低而稳的注水，等反馈再动下一个变量。",
+        "新闻：Sprudge 12/4 Palatti 手冲电热壶在北美正式零售（$179.99；两种可换壶嘴，1 °C 调温，60 分钟保温）；Daily Coffee News 12/4 厄瓜多尔研究：咖啡果自然发酵里的酵母有益生菌潜力（只在实验室阶段）。"
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [

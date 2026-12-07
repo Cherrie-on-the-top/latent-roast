@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4611,6 +4611,90 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-06.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-07",
+      "code": "MA4",
+      "branch": "器具维护",
+      "level": "进阶",
+      "lesson_no": 64,
+      "title": "磨豆机里的旧粉：残粉、氧化的油和那一口陈味",
+      "summary": "每次磨完豆，总有一点细粉和油留在 S3 的磨盘齿缝里，下一次会混进新粉。磨碎的咖啡在室温空气里 24 小时内，油脂就开始氧化（Nestlé 研究测到己醛上升）。但还没有研究直接测过「残粉让下一杯变陈多少」，所以清理是一份 5 分钟的便宜保险，不是治干苦的药。",
+      "body": "**残粉是什么。** Barista Hustle 把残粉（grind retention）定义为：留在磨豆机里、从磨盘之间到出粉口的全部粉。Perfect Daily Grind 采访的 Fiorenzato 技术培训师说：咖啡油会粘在磨盘的齿上，放久了，陈咖啡的气味会影响新磨的豆。电动平刀机每次可能留 1–12 g；锥刀的粉靠重力往下落，留得少。S3 是锥刀手摇，残粉少得多，但细粉和油还是会挂在齿缝里。\n\n**为什么旧粉会变味：机制。** 熟豆里的油含不饱和脂肪酸。整豆的油大多锁在细胞里；磨碎后，表面积暴增，油直接碰到氧气。Nestlé 研究中心 Huynh-Ba 等人测过：研磨咖啡在室温空气里放 24 小时内，脂质就分两步氧化。先生成氢过氧化物，再分解出己醛这类有气味的挥发物（第二步较少）。己醛常被当作油脂氧化（「哈喇味」）的早期指标。齿缝里的残粉一直敞在空气里，离上次研磨可能已经好几天。\n\n**证据的边界。** Coffearium 的整理写得很直白：没有找到研究测过磨豆机里残粉的氧化程度、有多少会跑进下一份粉，或者会不会在杯里喝出哈喇味。所以「旧油让咖啡变陈」是从油脂化学推出来的，不是在磨豆机上测出来的。Fiorenzato 那句「至少三天清一次」说的是咖啡馆的电动机，不是手摇。\n\n**对你那杯的意思。** 11/21 那杯 Devoción 冰冲，你说「收尾干苦、无回甘」。最可能的原因还是萃取和研磨，这是我们一直在调的变量。残粉只是一个便宜、可以排除的嫌疑人：清一次，5 分钟，少一个说不清的因素。更大的「变老」在豆子本身：今天是养豆第 25 天，Devoción 官网建议烘焙后 30 天内喝完（推论：豆子的老化比残粉影响大）。\n\n**S3 怎么清。** 说明书很明确：只用刷子或气吹，**任何液体都不行，包括水**；小心锋利的磨盘；每次装豆不超过 30 g；底部的锁紧旋钮不是调研磨粗细用的，日常要拧紧。所以日常清理不拆底部：从上下两头刷磨盘和出粉口，再吹一吹就够。",
+      "takeaways": [
+        "残粉 = 留在磨盘到出粉口之间的粉。锥刀手摇（S3）比电动平刀留得少，但齿缝里还是会挂细粉和油。",
+        "磨碎的咖啡在室温空气里 24 小时内，油脂就开始氧化（己醛上升，Nestlé 研究）；齿缝里的残粉一直敞着。",
+        "没有研究直接测过残粉对下一杯的影响：清理是便宜的保险。S3 只能刷子 + 气吹，不能碰水；锁紧旋钮保持拧紧。"
+      ],
+      "try_today": "1. 磨豆之前先清 S3（约 5 分钟）：打开盖子、拿掉接粉杯，用干的软毛刷从上下两头刷磨盘齿缝和出粉口，再用气吹吹一遍（没有气吹就多刷几遍）。不用水、湿布或洗洁精；小心磨盘刃口。底部锁紧旋钮不拆、保持拧紧。\n2. 冰冲 Devoción，配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n3. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 喝第一口时专门留意收尾：还干、还苦吗？\n5. 发我：总时间、评分 1–5、收尾怎样；还剩多少豆子也说一声。",
+      "try_big": "5 分钟",
+      "sources": [
+        {
+          "label": "TIMEMORE Chestnut S3 用户说明书（ManualsLib 收录的官方说明书）",
+          "url": "https://www.manualslib.com/manual/4078852/Timemore-Chestnut-S3.html",
+          "reliability": "高 · 厂商官方说明书；今天核对了：只用刷子或气吹清洁、不能用任何液体包括水、小心锋利磨盘、每次不超过 30 g、锁紧旋钮日常拧紧"
+        },
+        {
+          "label": "Huynh-Ba et al. · Early Lipid Oxidation in Roasted and Ground Coffee（ASIC 摘要，Nestlé 研究中心）",
+          "url": "https://www.asic-cafe.org/pdf/abstract/PC767.pdf",
+          "reliability": "高 · 研究摘要；只用于它测的东西：研磨咖啡在室温空气中 24 小时内脂质分两步氧化、己醛上升"
+        },
+        {
+          "label": "Perfect Daily Grind · Cleaning and maintaining your coffee grinder（2021-11-24）",
+          "url": "https://perfectdailygrind.com/2021/11/cleaning-and-maintaining-your-coffee-grinder/",
+          "reliability": "中 · 行业媒体采访磨豆机厂商 Fiorenzato，有厂商立场；今天核对了：油粘在磨盘齿上、平刀每次残留 1–12 g、锥刀残留较少、咖啡馆至少三天清一次"
+        },
+        {
+          "label": "Coffearium · Grinder care",
+          "url": "https://coffearium.org/entries/grinder-care/",
+          "reliability": "中 · 带引用的整理站；今天核对了：没有研究测过磨豆机残粉的氧化程度、进入下一份粉的量或杯中影响"
+        },
+        {
+          "label": "Barista Hustle · Grind retention（术语表）",
+          "url": "https://www.baristahustle.com/glossary/grind-retention/",
+          "reliability": "中高 · 专业教育机构；只用了残粉的定义"
+        },
+        {
+          "label": "Devoción · Honey 产品页（官网）",
+          "url": "https://www.devocion.com/products/coffee-colombia-honey",
+          "reliability": "高 · 烘焙商官方资料；今天核对了：建议烘焙后 30 天内冲完"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a small cylindrical metal hand coffee grinder (manual burr grinder with a folding crank handle) sits on a wooden counter, its bottom section unscrewed and laid out beside it: a conical burr with a sleepy, slightly embarrassed face, a few tiny dusty clumps of old coffee grounds and a faint greasy sheen on its teeth drawn as little grey smudges. A cheerful soft-bristled cleaning brush and a little rubber air blower bulb with happy faces are sweeping and puffing the old grounds away in a small puff of brown dust. In the lower left foreground, a glass cup of iced coffee with ice cubes watches with a relieved smile. Upper left and top center left as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels anywhere in the image.",
+      "image_alt": "手绘水彩漫画：右边一台手摇磨豆机打着瞌睡，拆下的锥形磨盘上沾着旧粉，一把软毛刷和一个气吹球笑着把旧粉扫走、吹走；左下角一杯冰咖啡松了口气。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "磨盘齿缝里\n藏着上次的粉？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "刷一刷、吹一吹：\n**不碰水**",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "粉从新到旧",
+        "steps": [
+          {
+            "label": "刚磨好：香气最满",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "室温 24 小时内：油开始氧化",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "齿缝残粉：可能放了好几天",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-07.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4632,7 +4716,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，继续低而稳，等反馈）",
+    "label": "冰冲 · 今日（Devoción 配方不变，磨前先清一次 S3）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4640,8 +4724,9 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不加新变量。</b>12/4 开始的「低而稳」注水还没收到结果（12/4 那杯热冲和这两天的冰冲都还没记），所以研磨、温度、水量都不动。<br><br><b>为什么。</b>一次只改一个变量。上一个变量还没看到结果就加新的，下一杯变好或变差，就说不清是谁的功劳。今天 IN4 讲的是豆子的钱：一杯约 $2.23，值不值，要靠稳定的配方喝出来。<br><br><b>看什么</b>：总时间、评分 1–5、收尾还干不干。还干、更涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
+    "why": "<b>今天不动配方。</b>研磨、温度、水量、注水都和昨天一样；12/4 开始的「低而稳」注水还在等反馈。今天只加一件配方之外的小事：<b>磨豆前把 S3 刷干净、吹一吹</b>。<br><br><b>为什么。</b>MA4 讲残粉：齿缝里的旧粉和油一直敞在空气里，会混进新粉。它不太可能是 11/21 那杯「收尾干苦」的主因，但清一次只要 5 分钟，能排除一个说不清的因素。<br><br><b>看什么</b>：总时间、评分 1–5、收尾还干不干。还干、更涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
     "prep": [
+      "磨豆前先清 S3：用干的软毛刷从上下两头刷磨盘齿缝和出粉口，再用气吹吹一遍。<b>不碰水</b>，底部锁紧旋钮保持拧紧。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
@@ -5033,6 +5118,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        "推送 Morning Gradient 第 64 课 MA4「磨豆机里的旧粉：残粉、氧化的油和那一口陈味」：器具维护分支进阶第 1 课（来源：Timemore S3 说明书；Huynh-Ba et al. ASIC 摘要；Perfect Daily Grind 2021；Coffearium；Barista Hustle；Devoción 官网，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-07.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），磨豆前先刷干净 S3。",
+        "新闻：过去 48 小时没有值得说的。"
+      ]
+    },
     {
       "date": "2026-12-06",
       "items": [

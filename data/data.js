@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4695,6 +4695,70 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-07.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-08",
+      "code": "RO5",
+      "branch": "烘焙与养豆",
+      "level": "深入",
+      "lesson_no": 65,
+      "title": "第 26 天的豆子：香气不是一起变老的",
+      "summary": "烘好的豆子变老走两条路：最容易挥发的香气先跑掉，另一些香气分子自己慢慢反应掉。所以「陈」不是整体变淡，而是香气比例失衡。油脂氧化出的己醛要到很后面才明显；你这袋 Devoción 今天养豆第 26 天，主要在丢的是最轻的那批香气，还不是哈喇味。",
+      "body": "**第一层：变老是「失衡」，不是「变淡」。** ZHAW 的 Glöss、Yeretzian 等人（Chimia 2014）总结：新鲜度流失主要走两条路。一是高度挥发的香气分子直接跑掉；二是化学反应，可能是和氧气反应，也可能是咖啡里的成分之间自己反应（硫醇、二酮、醛类都会变）。有的分子变少，有的在顶空里反而相对变多。所以他们把变陈描述成「香气轮廓逐步失衡」。\n\n**第二层：怎么测出来——看两个分子的比值。** 单个分子的绝对量受拼配、烘焙度、研磨影响太大，所以研究用比值当「新鲜度指数」。最常用的是 2-丁酮 / 2-甲基呋喃：两者化学上都比较稳定，但 2-甲基呋喃是咖啡里最容易挥发的分子之一，包装只要能漏气，它就先跑。比值上升 = 最轻的香气在流失。实验把整豆 250 g 装进四种包装、室温放，最长 57 周：纸袋和普通塑料复合膜的比值一路上升，带铝层的包装几乎不变；**两周**时两组就已经显著拉开。另一个指数里的 2,3-丁二酮（奶油、黄油样的香气）即使在铝层袋里也慢慢下降。作者的解释是它本身活性高，**没有氧也会反应**。\n\n**第三层：哈喇味来得比你想的晚。** 文章回顾的早期研究发现：在空气中存放，要过大约 **7 周**的起始期，正己醛（油脂氧化的产物）才和变陈相关；而香气变弱、杯中质量下降，比这早得多就能察觉。昨天 MA4 讲的「24 小时内油就开始氧化」，说的是磨成粉、表面积暴增以后。整豆的油大多锁在细胞里。（推论：把两者连起来，整豆的前几周主要是「跑香」，不是「发哈喇」。）\n\n**第四层：对你这袋的意思。** Devoción 官网建议烘焙后 30 天内冲完；今天养豆第 26 天，还剩 4 天。它的风味描述是蜂蜜、橙花、焦糖，加一点桉树；花香一类通常在轻、易跑的那一端（推论，研究没有测这款豆）。研究测的是**没开封**的不同包装；开封后每天舀豆、空气进出，只会更快。Devoción 的存放建议是：原袋封紧或密封罐，放阴凉干燥处，不放冰箱和冷冻（温度变化会带进水汽）。所以今天的重点不是改配方，而是：剩下的豆子尽快、按原配方喝完，顺手用鼻子给这袋豆记一个「第 26 天」的香气基线。",
+      "takeaways": [
+        "豆子变老走两条路：最易挥发的香气先跑掉；另一些分子（硫醇、二酮、醛）自己反应掉。结果是香气比例失衡，不是整体变淡。",
+        "研究用 2-丁酮 / 2-甲基呋喃 的比值看新鲜度：没有铝层的包装两周就和铝层包装显著拉开；黄油样的 2,3-丁二酮没有氧也会慢慢变少。",
+        "油脂氧化的己醛要在空气中约 7 周后才和变陈相关；第 26 天主要在丢最轻的香气。Devoción 建议 30 天内冲完、封紧放阴凉处、不放冰箱。"
+      ],
+      "try_today": "1. 磨之前先闻：抓一把整豆闻 3 秒，再闻刚磨好的粉。各用一个词记下（例如「蜂蜜」「平」「纸板」）。这是这袋豆第 26 天的香气基线。\n2. 舀完豆，把袋里空气挤出、封紧，放阴凉干燥处，不放冰箱。\n3. 冰冲 Devoción，配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n4. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n5. 发我：总时间、评分 1–5、闻到的那两个词；还剩多少豆子也说一声。",
+      "try_big": "第 26 天",
+      "sources": [
+        {
+          "label": "Glöss, Schönbächler, Rast, Deuber, Yeretzian · Freshness Indices of Roasted Coffee（Chimia 2014, 68(3):179–182，ZHAW）",
+          "url": "https://www.chimia.ch/chimia/article/view/2014_179",
+          "reliability": "高 · 同行评审论文，今天打开全文 PDF 核对：两条变陈路径、2-丁酮/2-甲基呋喃指数、整豆 250 g 室温最长 57 周、无铝层两周即显著不同、2,3-丁二酮无氧也下降、引述早期研究的己醛约 7 周起始期"
+        },
+        {
+          "label": "Devoción · Honey 产品页（官网 FAQ）",
+          "url": "https://www.devocion.com/products/coffee-colombia-honey",
+          "reliability": "高 · 烘焙商官方资料；今天核对了：建议烘焙后 30 天内冲完；原袋封紧或密封罐、阴凉干燥、不放冰箱和冷冻；风味描述蜂蜜、橙花、焦糖、一点桉树"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a kraft-paper coffee bag with a one-way valve sits on a wooden counter, drawn with a slightly tired, wistful face; its top is loosely open and tiny delicate aroma wisps shaped like little orange blossoms and honey drops float up and drift away to the right, the lightest ones escaping first. A small cheerful bag clip with a determined face is about to pinch the bag shut, and a little glass jar with a lid watches nearby. A small hourglass with most of the sand already fallen stands beside the bag. In the lower left foreground, a glass of iced coffee with ice cubes looks up hopefully. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels anywhere in the image.",
+      "image_alt": "手绘水彩漫画：右边一只咖啡豆袋有点疲惫，袋口没封紧，几缕橙花和蜂蜜形状的香气往外飘走；一个夹子正准备把袋口夹紧，旁边有一个沙子快漏完的沙漏；左下角一杯冰咖啡抬头看着。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "橙花香\n怎么越来越淡？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "封紧、放阴凉：\n**30 天内**喝完",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "豆子变老的顺序（大致）",
+        "steps": [
+          {
+            "label": "最轻的香气先跑",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "活泼分子自己反应",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "约 7 周后：油脂氧化",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-08.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4716,7 +4780,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，磨前先清一次 S3）",
+    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 26 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4724,9 +4788,9 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>研磨、温度、水量、注水都和昨天一样；12/4 开始的「低而稳」注水还在等反馈。今天只加一件配方之外的小事：<b>磨豆前把 S3 刷干净、吹一吹</b>。<br><br><b>为什么。</b>MA4 讲残粉：齿缝里的旧粉和油一直敞在空气里，会混进新粉。它不太可能是 11/21 那杯「收尾干苦」的主因，但清一次只要 5 分钟，能排除一个说不清的因素。<br><br><b>看什么</b>：总时间、评分 1–5、收尾还干不干。还干、更涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
+    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>RO5 讲豆子变老：最易挥发的香气先跑，香气比例慢慢失衡；油脂氧化要更晚才明显。今天养豆第 26 天，离 Devoción 建议的 30 天还剩 4 天，重点是把剩下的豆子按稳定配方喝完，并用鼻子记一个香气基线。<br><br><b>看什么</b>：总时间、评分 1–5、整豆和粉各一个香气词。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
     "prep": [
-      "磨豆前先清 S3：用干的软毛刷从上下两头刷磨盘齿缝和出粉口，再用气吹吹一遍。<b>不碰水</b>，底部锁紧旋钮保持拧紧。",
+      "磨豆前先闻：整豆闻 3 秒、刚磨好的粉再闻一次，各记一个词。舀完豆把袋里空气挤出、封紧，放阴凉干燥处，<b>不放冰箱</b>。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
@@ -5118,6 +5182,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        "推送 Morning Gradient 第 65 课 RO5「第 26 天的豆子：香气不是一起变老的」：烘焙与养豆分支深入第 1 课（来源：Glöss et al. Chimia 2014；Devoción 官网，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-08.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；磨前先闻整豆和粉，记香气基线；豆袋挤空气封紧。",
+        "新闻：Daily Coffee News 12/7 厄瓜多尔农场基因检测：按 Sidra / Gesha 买的种子，四组里两组不符；Daily Coffee News 12/7 纽约新烘焙商 Earnest Pursuit 用带单向排气阀的可重复用铁罐装豆。"
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [

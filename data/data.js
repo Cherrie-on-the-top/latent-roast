@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4759,6 +4759,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-08.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-09",
+      "code": "WA4",
+      "branch": "水",
+      "level": "进阶",
+      "lesson_no": 66,
+      "title": "滤水壶里有两样东西：活性炭去氯，树脂会吃掉碱度",
+      "summary": "常见的白色滤水壶滤芯里装着两样东西。活性炭吸走氯味和有机物，不碰矿物质；离子交换树脂会把水里的钙、镁换掉，顺手把碱度也降下去。WA3 讲过，碱度是杯里的「酸缓冲」。纽约自来水碱度本来就偏低，再过一道会降碱度的滤芯，冰冲更容易显酸。",
+      "body": "**第一层：滤芯里分两段。** Barista Hustle 的解释：离子交换树脂是一粒粒聚合物小珠，水流过时，珠子抓住钙、镁这类正离子，换出别的离子；最后一段活性炭吸附氯和有机物，影响水的气味，**但不改变矿物质含量**。Brita 美国官网写的 Original（白色）滤芯也是这个结构：先网筛，再活性炭（减少氯味、汞），再离子交换树脂（官网写的用途是捕捉铜和镉）。\n\n**第二层：为什么会降碱度。** Home-Barista 论坛的水质老手 homeburrero 说明：除了 Elite / Longlast 这类长效滤芯，Brita 的壶用滤芯多含弱酸阳离子（WAC）树脂，用氢离子换走钙、镁。换出来的氢离子会和碳酸氢根反应，所以碱度和 pH 一起下降；而且滤芯越用越旧，效果会变，不可预测。论坛里一位新西兰用户自测：自来水硬度约 54、碱度约 38 mg/L；新换 6 天的 Brita 出水硬度不到 4.5、碱度约 22。\n\n**第三层：和你的杯子有什么关系。** WA3 讲过：杯里尝到的酸 ≈ 萃出来的酸 − 水里碱度能中和的部分。WA2 查过，纽约自来水碱度平均约 25 mg/L（as CaCO₃），本来就偏低。（推论）如果冲咖啡的水还要过一道会降碱度的滤芯，缓冲就更少，冰冲 30 g 粉配 350 g 水本来就「缓冲偏紧」，酸会更容易冒头。你要的是低酸、柔和，所以只想去掉氯味的话，**只要活性炭**就够：纯碳滤、长效型滤芯，或冷水静置过夜。\n\n**第四层：我还不知道你用的是哪种水。** 所以今天配方不动，先查一下：你冲咖啡用的是直接接的自来水，还是滤水壶？滤芯是什么颜色、什么型号？下一杯再决定要不要换水。",
+      "takeaways": [
+        "滤芯分两段：活性炭去氯味和有机物，不改变矿物质；离子交换树脂换走钙、镁等离子。",
+        "很多壶用滤芯里的弱酸阳离子树脂用氢离子换走钙镁，氢离子再中和碳酸氢根，所以碱度和 pH 一起降，而且随滤芯老化变得不可预测。",
+        "纽约自来水碱度本来偏低（平均约 25 mg/L）；想要低酸、柔和，只去氯就用纯活性炭，不要再降碱度。"
+      ],
+      "try_today": "1. 看一眼你冲咖啡用的水：直接接的自来水，还是滤水壶？滤水壶的话，拍一下滤芯（颜色、型号）发我。\n2. 今天水和配方都不换，只记下用的是哪种水。\n3. 冰冲 Devoción，配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n4. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n5. 发我：用的什么水、总时间、评分 1–5、酸感怎么样。",
+      "try_big": "只要活性炭",
+      "sources": [
+        {
+          "label": "Barista Hustle · How Do Ion Exchange Water Filters Work?（2018）",
+          "url": "https://www.baristahustle.com/how-do-ion-exchange-water-filters-work/",
+          "reliability": "中高 · 专业咖啡教育机构；今天打开核对：树脂换离子的机制、活性炭段去氯和有机物但不改变矿物质"
+        },
+        {
+          "label": "Brita 美国官网 · How Do Filters Work & What Brita Filters Do",
+          "url": "https://www.brita.com/why-brita/better-water/how-do-brita-filters-work/",
+          "reliability": "高（只限产品结构）· 厂商官方；今天核对：Original 滤芯 = 网筛 + 活性炭（氯味、汞）+ 离子交换树脂（铜、镉）。官网没写对碱度的影响"
+        },
+        {
+          "label": "Home-Barista 论坛 · Brita water - no hardness but alkalinity too low?（2024）",
+          "url": "https://www.home-barista.com/water/brita-water-no-hardness-but-alkalinity-too-low-t95449.html",
+          "reliability": "中 · 论坛帖；homeburrero 是长期答水质问题的老手，WAC 树脂降碱度、Elite / Longlast 无此树脂出自他；新西兰用户的自测数据只有一个人一套试剂，只作例子"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a clear water filter pitcher with a white filter cartridge stands on a wooden counter. Inside the cartridge, cut-away view: dark activated carbon granules on top and tiny round amber resin beads below. The resin beads have mischievous faces and are grabbing small round chalk-white mineral pebbles out of the water like little thieves. Next to the pitcher, a gooseneck kettle with a worried face looks on. In the lower left foreground, a small iced coffee glass makes a puckered sour face. A plain tap faucet in the background drips calmly. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：一只透明滤水壶，滤芯上层是黑色活性炭，下层几颗调皮的橙色树脂小珠正把水里白色的矿物小石子抢走；旁边的手冲壶一脸担心，左下角一杯冰咖啡酸得皱起了脸。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "滤过的水，\n怎么冲得更酸？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "去氯味：\n**只要活性炭**",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "水过滤芯的两段",
+        "steps": [
+          {
+            "label": "自来水：碱度约 25",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "活性炭：去氯，矿物不变",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "树脂：钙镁和碱度被换走",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-09.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4780,7 +4849,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 26 天）",
+    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 27 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4788,9 +4857,9 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>RO5 讲豆子变老：最易挥发的香气先跑，香气比例慢慢失衡；油脂氧化要更晚才明显。今天养豆第 26 天，离 Devoción 建议的 30 天还剩 4 天，重点是把剩下的豆子按稳定配方喝完，并用鼻子记一个香气基线。<br><br><b>看什么</b>：总时间、评分 1–5、整豆和粉各一个香气词。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
+    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>WA4 讲滤水壶：活性炭只去氯，离子交换树脂会把碱度也降下去，冰冲更容易显酸。我还不知道你用的是什么水，所以今天只记下用水，不换水。<br><br><b>看什么</b>：用的什么水、总时间、评分 1–5、酸感。收尾干、涩，下次调粗到 6.1；变薄、偏酸，先看是不是滤水壶的问题，再考虑调细到 5.7。",
     "prep": [
-      "磨豆前先闻：整豆闻 3 秒、刚磨好的粉再闻一次，各记一个词。舀完豆把袋里空气挤出、封紧，放阴凉干燥处，<b>不放冰箱</b>。",
+      "先看一眼冲咖啡用的水：直接接的自来水，还是滤水壶？记下来（滤水壶的话记下滤芯颜色、型号）。豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
@@ -5182,6 +5251,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        "推送 Morning Gradient 第 66 课 WA4「滤水壶里有两样东西：活性炭去氯，树脂会吃掉碱度」：水分支进阶第 2 课，补满这一格（来源：Barista Hustle；Brita 官网；Home-Barista 论坛，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-09.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；先记下冲咖啡用的是哪种水。",
+        "新闻：Daily Coffee News 12/8 印尼研究用 AI 电子鼻区分两组阿拉比卡，准确率 95%；Perfect Daily Grind 12/8 精品咖啡里的 omakase（交给咖啡师安排的品鉴套餐）。"
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [

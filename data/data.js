@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4828,6 +4828,80 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-09.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-10",
+      "code": "VA4",
+      "branch": "豆种",
+      "level": "进阶",
+      "lesson_no": 67,
+      "title": "哥伦比亚一半的咖啡是 Castillo：带罗布斯塔血统，就一定不好喝吗？",
+      "summary": "Castillo 是哥伦比亚咖啡研究所 Cenicafé 在 2005 年放出的抗叶锈病品种，亲本是卡杜拉 × 帝汶杂交种 1343；帝汶杂交种是 1920 年代东帝汶一棵阿拉比卡和一棵罗布斯塔自然杂交出来的。这类品种名声一直是「杯品质偏低」，可 2015 年一次 44 个样品的盲测里，Castillo 和卡杜拉的平均分都在 83 分上下，只差 0.3 分，不显著。分数一样，味道的方向不完全一样。",
+      "body": "**第一层：血统从哪来。** World Coffee Research（WCR）的品种目录写道：1920 年代，东帝汶岛上一棵阿拉比卡和一棵罗布斯塔（C. canephora）自然杂交，后代叫帝汶杂交种。它带着罗布斯塔的基因，所以抗咖啡叶锈病。育种家把它和矮株高产的卡杜拉杂交，得到 Catimor 这一组；和 Villa Sarchi 杂交，得到 Sarchimor 这一组。WCR 也直说：这类「渗入」品种**传统上被认为杯品质偏低**，但对受叶锈病威胁的农户来说是必需的。\n\n**第二层：Castillo 是什么。** Cenicafé 2018 年的技术资料写：2005 年放出 Castillo 通用版和七个地区版本，都是复合品种（几条抗病基因不同的品系混在一起），亲本是卡杜拉 × 帝汶杂交种 1343，用遗传多样性换取更持久的抗病力；到 2018 年，它们至少占哥伦比亚全国产量的 50%。\n\n**第三层：真的更难喝吗？** 天主教救济会（CRS）的 Coffeelands 2015 年报告了「哥伦比亚感官试验」：22 个 Castillo 样品、22 个卡杜拉样品。Intelligentsia 的 8 位 Q 杯测师按 Q 表打分，两边平均都在 83 分左右，差 0.3 分，统计上不显著。堪萨斯州立大学的感官小组用 WCR 风味词典的 36 个属性描述，两边 36 个属性都有，只是强弱不同：13 个差异显著，其中 10 个是 Castillo 更强。Castillo 更强的那一侧，既有焦糖、深色水果、可可，也有石油味、霉湿味和涩的尾韵。所以更准确的说法是：**一样好，但不一样**。\n\n**第四层：你这袋 Devoción。** 官网 Honey 页只写哥伦比亚当季产区、海拔 1,750–1,850 m、水洗，没写品种（Notion 里记的是 1,600–1,900 m，官网现在的写法更窄）。Devoción 全年按「当季采收」换产区，所以今天这袋里有没有 Castillo，**未知**。（推论）全国一半产量是 Castillo，它出现在拼配里的可能不低。11/21 那杯「收尾干苦」，先查萃取，不要先怪品种：品种给的是方向，萃取决定你喝到哪一侧。",
+      "takeaways": [
+        "帝汶杂交种是 1920 年代东帝汶的阿拉比卡 × 罗布斯塔自然杂交，带来抗叶锈病基因；Castillo = 卡杜拉 × 帝汶杂交种 1343，2005 年由 Cenicafé 放出。",
+        "到 2018 年 Castillo 系列至少占哥伦比亚产量一半；它是复合品种，靠几条品系的遗传多样性让抗病更持久。",
+        "2015 年盲测：Castillo 和卡杜拉平均都约 83 分（差 0.3，不显著），但风味强弱有 13 项显著不同，好坏两侧都有。"
+      ],
+      "try_today": "1. 冰冲 Devoción，配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n2. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. 喝的时候分两侧找：焦糖、可可、深色水果（好的一侧）；收尾的涩、干（坏的一侧）。只记哪一侧更明显。\n4. 发我：总时间、评分 1–5、哪一侧更明显。收尾涩、干，下次调粗到 6.1。",
+      "try_big": "找两侧",
+      "sources": [
+        {
+          "label": "World Coffee Research · History of Arabica（品种目录）",
+          "url": "https://varieties.worldcoffeeresearch.org/arabica-2/history-of-arabica",
+          "reliability": "高 · 品种研究机构官方目录；今天打开核对：帝汶杂交种起源、Catimor / Sarchimor 来历、「传统上杯品质偏低」的说法"
+        },
+        {
+          "label": "Cenicafé · Variedades Castillo® Zonales（2018 技术资料）",
+          "url": "https://publicaciones.cenicafe.org/index.php/avances_tecnicos/article/download/221/197/228",
+          "reliability": "高 · 培育方本身的技术出版物；今天打开核对：2005 年放出、通用版 + 七个地区版、卡杜拉 × 帝汶杂交种 1343、至少占全国产量 50%"
+        },
+        {
+          "label": "Coffeelands（CRS）· Castillo and Caturra. Equal. Different.（2015）",
+          "url": "https://coffeelands.crs.org/2015/06/equal-different/",
+          "reliability": "中高 · 试验主办方的报告，数据完整但非同行评审；今天打开核对：22 vs 22 样品、平均约 83 分差 0.3 不显著、36 个属性中 13 个显著差异"
+        },
+        {
+          "label": "Devoción 官网 · Honey",
+          "url": "https://www.devocion.com/products/honey",
+          "reliability": "高（只限产品信息）· 烘焙商官方；今天核对：水洗、哥伦比亚当季产区、海拔 1,750–1,850 m、未写品种、建议烘焙后 30 天内喝完"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, two small coffee seedlings in terracotta pots stand side by side on a wooden table like twins: one tall elegant plant with glossy leaves (the classic parent) and one sturdy plant wearing a tiny knight's shield, with a few rust-orange spotted leaves bouncing off its shield harmlessly. Both have friendly faces. Between them sit two identical white cupping bowls of coffee, each with a little score card that is blank. A cheerful cupping spoon with a face peers at both bowls, looking surprised that they taste the same. In the lower left foreground, a small iced coffee glass looks on curiously. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：木桌上两盆咖啡幼苗像双胞胎，一盆修长，一盆举着小盾牌，锈色斑点的叶子从盾牌上弹开飘走；中间两碗杯测用的咖啡，旁边各放一张空白评分卡，一把杯测勺惊讶地看着两碗；左下角一杯冰咖啡好奇地探头。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "抗病的品种，\n是不是更难喝？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "盲测都约 83 分：\n**一样好，不一样**",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "Castillo 的来历",
+        "steps": [
+          {
+            "label": "1920 年代：帝汶杂交种",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "× 卡杜拉 → 2005 Castillo",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "2018：占哥伦比亚一半",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-10.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4849,7 +4923,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 27 天）",
+    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 28 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4857,9 +4931,9 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>WA4 讲滤水壶：活性炭只去氯，离子交换树脂会把碱度也降下去，冰冲更容易显酸。我还不知道你用的是什么水，所以今天只记下用水，不换水。<br><br><b>看什么</b>：用的什么水、总时间、评分 1–5、酸感。收尾干、涩，下次调粗到 6.1；变薄、偏酸，先看是不是滤水壶的问题，再考虑调细到 5.7。",
+    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>VA4 讲 Castillo：抗病品种和卡杜拉盲测分数一样，风味强弱不同，好的一侧是焦糖、可可，坏的一侧是涩的尾韵。今天喝的时候分两侧找，看这袋更偏哪边。<br><br><b>看什么</b>：总时间、评分 1–5、哪一侧更明显。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。养豆第 28 天，Devoción 官网建议烘焙后 30 天内喝完，这袋快到尾声了。",
     "prep": [
-      "先看一眼冲咖啡用的水：直接接的自来水，还是滤水壶？记下来（滤水壶的话记下滤芯颜色、型号）。豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 28 天，Devoción 官网建议烘焙后 30 天内喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
@@ -5251,6 +5325,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        "推送 Morning Gradient 第 67 课 VA4「哥伦比亚一半的咖啡是 Castillo：带罗布斯塔血统，就一定不好喝吗？」：豆种分支进阶第 2 课，补满这一格（来源：World Coffee Research；Cenicafé 2018；Coffeelands 2015；Devoción 官网，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-10.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；喝时分辨焦糖可可一侧和涩干一侧。",
+        "新闻：Daily Coffee News 12/9 Caffree 融资 600 万美元，用酶把冲好的咖啡里的咖啡因转成可可碱；Daily Coffee News 12/9 实验处理法的隐性成本：墨西哥 Chiapas 约 1,000 kg 鲜果实验失败，最后进了速溶合同。"
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [

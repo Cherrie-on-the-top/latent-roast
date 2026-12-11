@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4902,6 +4902,80 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-10.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-11",
+      "code": "IN5",
+      "branch": "行业与文化",
+      "level": "进阶",
+      "lesson_no": 68,
+      "title": "「83 分」是谁打的：SCA 把一张总分表拆成了四张",
+      "summary": "昨天 VA4 里的「83 分」，来自 SCA 2004 年那张杯测表，一个总分把很多东西搅在一起。SCA 新推的 Coffee Value Assessment（CVA）把评估拆成四种：物理、描述、情感、外在。核心变化只有一句：「这杯里有什么」和「我喜不喜欢」分开记。",
+      "body": "**第一层：旧表的毛病。** Sprudge 2023 年的长文写：2004 年那张表用了约 20 年，它把很多属性搅进一个分数；杯测师的主观笔记可以写，但不影响最后的分；生产者是否付得起生活工资这类价值，表上也没地方算。业内习惯在 80 分画一条「精品」线。\n\n**第二层：CVA 拆成四张。** SCA 官网写，CVA 由四种评估组成，可以只做一种，也可以都做：① 物理评估：生豆颜色、瑕疵、含水率、大小，基于 2004 年的生豆分级；② 描述评估（SCA-103）：用统一词汇**客观**记录香气、风味、质地、尾韵；③ 情感评估（SCA-104）：记录评估者对品质的**印象**，跟个人偏好或目标市场的偏好有关；④ 外在评估（SCA-105）：杯子以外的信息，如认证、产地可追溯、处理法。SCA 标准页现在把 SCA-102 到 105 列为已发布标准。\n\n**第三层：为什么要拆。** SCA 2021 年改了精品咖啡的定义：因为有独特属性、在市场上有明显额外价值的咖啡。重点是：不同市场看重的东西不一样。Sprudge 引 Royal Coffee 的 Chris Kornman：新系统不再让一个强势杯测师借「校准」之名，宣布哪杯天生更好。也有保留意见：CQI 当时致信 Q 杯测师，说用旧表的 Q 认证仍会很重要。\n\n**第四层：你的杯子。** 你 11/21 那条记录写的是「清新的酸、入口不平衡、收尾干苦」，这是描述；评分那栏空着，这是情感。低酸、丝滑、柔和是你的偏好，不是这杯咖啡的「品质」。两栏分开记，下次改变量时就知道：是这杯真变了，还是你的心情变了。",
+      "takeaways": [
+        "SCA 2004 杯测表一个总分包办一切；CVA 拆成物理、描述（SCA-103）、情感（SCA-104）、外在（SCA-105）四种评估，可单做可合做。",
+        "描述评估记「有什么、多强」，尽量客观；情感评估记「喜不喜欢」，承认它跟人和市场有关。",
+        "SCA 2021 年的新定义：精品 = 有独特属性 + 市场上有明显额外价值。80 分线不再是唯一答案。"
+      ],
+      "try_today": "1. 冰冲 Devoción，配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。\n2. 先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. 分两栏记。描述栏：酸、甜、醇厚度、尾韵，各给强度 0–5（只写多强，不写好坏）。情感栏：评分 1–5。\n4. 发我：总时间 + 两栏。收尾涩、干，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
+      "try_big": "分两栏",
+      "sources": [
+        {
+          "label": "SCA 官网 · The Coffee Value Assessment",
+          "url": "https://sca.coffee/value-assessment",
+          "reliability": "高 · 标准制定方官方页；今天打开核对：四种评估的定义、SCA-103/104/105 编号、物理评估基于 2004 年生豆分级"
+        },
+        {
+          "label": "SCA 官网 · SCA Standards",
+          "url": "https://sca.coffee/research/coffee-standards",
+          "reliability": "高 · 官方标准目录；今天核对：SCA-102 到 105 列在已发布标准里"
+        },
+        {
+          "label": "SCA 官网 · What is Specialty Coffee",
+          "url": "https://sca.coffee/what-is-specialty-coffee",
+          "reliability": "高 · 官方定义页；今天核对：精品咖啡新定义，同时看内在和外在属性"
+        },
+        {
+          "label": "Sprudge · Coffee Value Assessment: Exploring The SCA's New Tool（2023-06-29）",
+          "url": "https://sprudge.com/coffee-value-assessment-exploring-the-scas-new-tool-for-coffee-evaluation-209528.html",
+          "reliability": "中高 · 行业媒体长文，有业内人士直接引语；写于 beta 阶段，进度以 SCA 官网为准；今天打开核对：旧表的问题、Kornman 与 CQI 的观点"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half of a wooden table, a single glass of iced pour-over coffee with ice cubes sits in the middle with a friendly face. Behind it stand two small clipboards with characters' faces, side by side: the left clipboard holds a pencil and looks calm and analytical, with small blank bar-shaped marks and tiny drawn icons of a lemon, a sugar cube and a drop of honey next to empty lines; the right clipboard holds a little heart and smiles warmly. A large old single sheet of paper, crumpled and tired-looking, rests on the floor to the right, being gently retired. A cheerful cupping spoon with a face points between the two clipboards. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：木桌上一杯带冰块的冰手冲咖啡在笑；后面两块写字板并排站着，左边那块拿铅笔，旁边画着柠檬、方糖、蜜滴的小图标（描述栏），右边那块画着小爱心（喜好栏）；一把杯测勺指向两块板之间；右下角一张皱巴巴的旧表格躺在桌上。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "一个总分，\n说得清这杯吗？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "拆开记：\n**有什么** / **喜不喜欢**",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "杯测表的变化",
+        "steps": [
+          {
+            "label": "2004：一张表，一个总分",
+            "color": "#C4D3B5"
+          },
+          {
+            "label": "2021：精品新定义",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "CVA：四种评估分开记",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-11.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4923,7 +4997,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 28 天）",
+    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 29 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -4931,9 +5005,9 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>VA4 讲 Castillo：抗病品种和卡杜拉盲测分数一样，风味强弱不同，好的一侧是焦糖、可可，坏的一侧是涩的尾韵。今天喝的时候分两侧找，看这袋更偏哪边。<br><br><b>看什么</b>：总时间、评分 1–5、哪一侧更明显。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。养豆第 28 天，Devoción 官网建议烘焙后 30 天内喝完，这袋快到尾声了。",
+    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>IN5 讲 SCA 的 CVA：「这杯有什么」和「我喜不喜欢」分开记。今天就练这个：描述栏写酸、甜、醇厚度、尾韵各多强（0–5），情感栏只写评分 1–5。<br><br><b>看什么</b>：总时间 + 两栏。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。养豆第 29 天，Devoción 官网建议烘焙后 30 天内喝完，这袋到尾声了。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 28 天，Devoción 官网建议烘焙后 30 天内喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 29 天，Devoción 官网建议烘焙后 30 天内喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
@@ -5325,6 +5399,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        "推送 Morning Gradient 第 68 课 IN5「「83 分」是谁打的：SCA 把一张总分表拆成了四张」：行业与文化分支进阶第 2 课，补满这一格（来源：SCA 官网 CVA / Standards / What is Specialty Coffee；Sprudge 2023，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-11.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；描述和喜好分两栏记。",
+        "新闻：Sprudge 12/9 气候研究：危地马拉 17 个农场 2015–2021 年杯测分平均降 0.9 分，对应价格降 13.6%；Sprudge 12/10 首尔与 Ediya 等签约，回收咖啡馆咖啡渣（全市约 19,000 家店，每天约 57 吨）。"
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [

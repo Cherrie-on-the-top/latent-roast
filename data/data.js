@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -4976,6 +4976,80 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-11.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-12",
+      "code": "RT6",
+      "branch": "比例与温度",
+      "level": "进阶",
+      "lesson_no": 69,
+      "title": "粉水比没变，粉层变薄了：配方为什么不能直接除以 2",
+      "summary": "粉水比只管一笔账：多少粉、多少水、杯里多浓。它不管水怎么穿过粉。粉重一变，粉层厚度跟着变：粉层浅，水走得快，容易萃取不足；通道也更容易一路通到底，把涩的东西带进杯里。今天 Devoción 养豆第 30 天，袋底可能不够 30 g，正好用上。",
+      "body": "**第一层：粉水比管什么，不管什么。** Scott Rao 2020 年写：每一组浓度（TDS）和萃取率（EY）只对应一个粉水比。所以粉水比是一笔「账」：粉多少、水多少、最后杯里多浓。它不管水在粉层里走多久、走哪条路。这部分由粉层厚度、研磨粗细和注水决定。\n\n**第二层：粉层厚度有个舒适区。** Barista Hustle 引《The Coffee Brewing Handbook》作者 Ted Lingle 的经验值：粉层约 2.5–5 cm。浅于 2.5 cm，通道效应风险上升；深于 5 cm，接触时间容易拖得太长。同一个滤杯，粉重一少，粉层就浅：水穿过的路短，滴滤快，总时间缩短，萃取不足的风险上升。\n\n**第三层：浅粉层为什么更容易涩。** Rao 2025 年那篇写：几乎每杯都会形成通道，关键是通道能不能通到粉层底部。粉层深，很多通道半路被密的地方挡住，没有害处；粉层浅，更多通道直通到底，把较大的、发涩的物质带进杯里。他的经验：V60 用 20–25 g 比较稳；2020 年他写的是 15–22 g，自己的数字也往上挪了。他注明这些数字针对浅烘、密度高的豆，深一点的烘焙他不下结论。\n\n**第四层：你的杯子。** 你冰冲 30 g、热冲 20 g，用的是同一个 Blue Bottle 滤杯，热冲的粉层体积只有冰冲的三分之二。（推论）11/21 那杯收尾干苦，那天是 30 g，所以不是粉层太浅。今天如果袋底不够 30 g，就按比例缩，但**刻度先不动**，只看总时间：缩短、变薄，下次调细；变涩，下次别再减粉。",
+      "takeaways": [
+        "粉水比决定「账」（浓度和萃取率的对应），不决定水怎么穿过粉；后者看粉层厚度、研磨粗细和注水。",
+        "经验舒适区：粉层约 2.5–5 cm（Ted Lingle）。粉重变少 → 粉层变浅 → 滴滤更快、通道更容易通到底。",
+        "缩配方：粉水比照抄，刻度先不动，用总时间判断；浅粉层的两个风险是变薄和变涩。"
+      ],
+      "try_today": "1. 先称一下袋里还剩多少豆。\n2. **够 30 g**：冰冲配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。先按秤上的 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. **只剩约 25 g**：粉水比照抄，刻度不动：S3 5.9 / 粉重 25 g / 100 g 冰 / 95 °C 热水共 190 g。\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 50 g，然后等。\n   - 0:40–1:10 第 2 段：注到 110 g，然后等。\n   - 1:10–1:40 第 3 段：注到 150 g，然后等。\n   - 1:40 起第 4 段：注到 190 g，等滴滤结束，记下总时间。\n4. 不到 20 g：粉层太浅，不建议单独冲冰冲。\n5. 发我：用了多少克、总时间、评分 1–5。总时间明显缩短、变薄，下次调细到 5.7；收尾涩、干，下次调粗到 6.1。",
+      "try_big": "缩粉不缩比",
+      "sources": [
+        {
+          "label": "Scott Rao · Bed depth: why it matters（2025-11-11）",
+          "url": "https://www.scottrao.com/blog/2025/11/11/bed-depth-why-it-matters",
+          "reliability": "中高 · 资深咖啡作者的经验文章，非对照实验；今天打开核对：通道通到底才致涩、浅粉层更易涩、V60 20–25 g、只针对浅烘高密度豆"
+        },
+        {
+          "label": "Scott Rao · What are the best dose and brewing ratio?（2020）",
+          "url": "https://www.scottrao.com/blog/2020/2/4/how-to-choose-a-dose-and-brewing-ratio",
+          "reliability": "中高 · 同一作者经验文章；今天打开核对：一组 TDS + EY 只对应一个粉水比、V60 15–22 g（5–6 cm）"
+        },
+        {
+          "label": "Barista Hustle · P 3.02 Bed Depth",
+          "url": "https://www.baristahustle.com/lesson/p-3-02-bed-depth/",
+          "reliability": "中高 · 专业培训课程，引 Ted Lingle 的经验值；今天打开核对：粉层约 2.5–5 cm，浅于 2.5 cm 通道风险上升"
+        },
+        {
+          "label": "Devoción 官网 · Honey",
+          "url": "https://www.devocion.com/products/honey",
+          "reliability": "高（只限产品信息）· 烘焙商官方；今天核对：建议烘焙后 30 天内喝完、不放冰箱或冷冻"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, two cutaway flat-bottom coffee drippers sit side by side on a wooden table like a before-and-after pair. The left dripper holds a deep, cozy, thick bed of ground coffee shown in cross-section; tiny cheerful water-drop characters wander slowly through it, and some little paths stop harmlessly halfway down. The right dripper holds a thin, shallow bed of grounds; the water-drop characters zoom straight down through narrow tunnels like playground slides and splash out the bottom, looking a bit too excited. In the lower left foreground, an almost empty coffee bag with a sleepy face slumps over, a small scoop with only a few beans beside it, and an iced coffee glass looks on curiously. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：木桌上两个剖开的滤杯。左边粉层厚，小水滴慢慢在粉里走；右边粉层浅，小水滴像滑滑梯一样直冲到底溅出来。左下角一个快空的豆袋没精打采地趴着，旁边量勺里只剩几颗豆，一杯冰咖啡好奇地看着。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "豆子只剩 25 g，\n配方直接缩？",
+          "x": 6,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "粉水比照抄，刻度先不动：\n**看总时间**",
+          "x": 30,
+          "y": 26,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "粉层厚度（经验值）",
+        "steps": [
+          {
+            "label": "< 2.5 cm：快、易通道",
+            "color": "#D9BE55"
+          },
+          {
+            "label": "2.5–5 cm：舒适区",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "> 5 cm：慢、易堵",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-12.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -4997,7 +5071,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 29 天）",
+    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 30 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5005,7 +5079,7 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>IN5 讲 SCA 的 CVA：「这杯有什么」和「我喜不喜欢」分开记。今天就练这个：描述栏写酸、甜、醇厚度、尾韵各多强（0–5），情感栏只写评分 1–5。<br><br><b>看什么</b>：总时间 + 两栏。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。养豆第 29 天，Devoción 官网建议烘焙后 30 天内喝完，这袋到尾声了。",
+    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>RT6 讲粉层厚度：粉水比只管账，不管水怎么穿过粉。今天养豆第 30 天，到了 Devoción 官网建议的 30 天线，袋底可能不够 30 g。不够就按比例缩（25 g：100 g 冰 + 190 g 热水，注水 50/110/150/190），<b>刻度先不动</b>。<br><br><b>看什么</b>：用了多少克 + 总时间。总时间明显缩短、变薄，下次调细到 5.7；收尾干、涩，下次调粗到 6.1。不到 20 g 就别单独冲冰冲。",
     "prep": [
       "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 29 天，Devoción 官网建议烘焙后 30 天内喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
@@ -5399,6 +5473,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        "推送 Morning Gradient 第 69 课 RT6「粉水比没变，粉层变薄了：配方为什么不能直接除以 2」：比例与温度分支进阶第 2 课，补满这一格（来源：Scott Rao 2025 / 2020；Barista Hustle P 3.02；Devoción 官网，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-12.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；袋底不够 30 g 时给出 25 g 缩比版本。",
+        "新闻：Perfect Daily Grind 12/11 引 ICO：2025-26 全球生豆出口创纪录 1.2391 亿袋，罗布斯塔 +12.3%、阿拉比卡 −5%，四年短缺后回到约 300 万袋过剩；Daily Coffee News 12/11 引 Reuters：哥伦比亚 2027 年开始种耐热新阿拉比卡品种 fronterra，适合海拔 800–1,200 m。"
+      ]
+    },
     {
       "date": "2026-12-11",
       "items": [

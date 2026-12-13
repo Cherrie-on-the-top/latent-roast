@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5050,6 +5050,70 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-12.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-13",
+      "code": "FD4",
+      "branch": "滤杯与滤纸",
+      "level": "进阶",
+      "lesson_no": 70,
+      "title": "滤纸也是一道阀门：孔有多大，会不会被细粉堵住",
+      "summary": "滤纸上的孔不是打出来的，是纸纤维之间的缝，大小不一。不同滤纸只倒清水，流速就能差近 3 倍；冲咖啡时，细粉还会卡进孔里，而且堵得不均匀，水就绕路形成通道，带来发干的涩。今天配方不变，只多量一个数：你这张滤纸的空杯基线。",
+      "body": "**第一层：孔是纤维之间的缝。** Coffee ad Astra 的 Jonathan Gagné 2019 年用显微镜看滤纸：孔不是圆的，也不是冲压出来的，是纸纤维堆叠时自然留下的缝。孔大小不一，水主要走大孔：他按孔径算流量，20 微米以上的孔贡献了大部分流量。\n\n**第二层：同样是纸，空杯流速能差近 3 倍。** 他在 Hario Switch 里放滤纸、不放粉，用室温蒸馏水测流速：Cafec 5.79 mL/s，Hario 无耳 6.89，Hario 有耳 11.03，Hario 未漂白 15.3。所以总时间不只由研磨粗细决定，滤纸本身也是一道阀门。他也提醒：真冲咖啡时，研磨、细粉都会改变流速，这些数只适合互相比较。\n\n**第三层：细粉堵孔为什么会涩。** 细粉会随水往下走，卡进滤纸的孔。堵塞通常不均匀：一部分孔先堵，水就绕到还通的地方走，形成通道效应。通道上的粉被冲得太多，萃取过度，杯里出现发干的涩感。他的经验是：锥刀、小磨盘的磨豆机，细粉通常更多。S3 正是锥刀手摇。他还发现漂白滤纸的孔分布更乱，但也说明这是有限实验，实际冲煮差多少还没证实。\n\n**第四层：你的滤杯和你的杯子。** Blue Bottle 滤杯是平底，侧壁和底部有 40 条肋，汇到正中一个出水孔。Coffee Compass 的评测者用很浅的烘焙豆冲 360 ml，总时间很难压到 4 分钟以内，说明这套滤杯 + 滤纸本身偏慢。你这张滤纸的空杯流速，我们还没有数据。11/21 那杯「收尾干苦」，可能是整体萃取过度，也可能有一部分来自细粉堵孔后的通道（推论，没测过）。所以今天不改变量，先量基线：以后总时间突然变慢，才分得清是研磨的问题，还是滤纸和细粉的问题。",
+      "takeaways": [
+        "滤纸的孔是纤维之间的缝，水主要走 20 微米以上的大孔；不同滤纸只倒清水，流速能差近 3 倍（5.79 vs 15.3 mL/s）。",
+        "细粉堵孔通常不均匀 → 水改走没堵的地方 → 通道效应 → 发干的涩。锥刀磨豆机（S3 就是）细粉通常更多。",
+        "先量自己滤纸的空杯基线。以后总时间变慢，先对照基线，再决定是调粗还是查细粉。"
+      ],
+      "try_today": "1. 冰冲配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。豆子不够 30 g，就用昨天的 25 g 版本（100 g 冰 / 热水共 190 g，刻度不动）。\n2. 预湿滤纸时顺便量基线：滤杯架在马克杯上、还没放粉，按秤上的 Timer，约 10 秒内注完 100 g 热水。水流从连续的水线变成一滴一滴时，记下计时器读数。这就是空杯基线。倒掉这杯水。\n3. 正式冲，先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 滴滤最后 30 秒看一眼：流速突然变成很慢的滴、粉床表面有一层细泥，就是细粉堵孔的迹象。\n5. 发我：空杯基线秒数、总时间、评分 1–5。收尾涩、干，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
+      "try_big": "先量空杯",
+      "sources": [
+        {
+          "label": "Coffee ad Astra · An In-Depth Analysis of Coffee Filters（Jonathan Gagné，2019）",
+          "url": "https://coffeeadastra.com/2019/08/04/an-in-depth-analysis-of-coffee-filters-2/",
+          "reliability": "中高 · 物理学家的家庭实验，方法和数据公开，非同行评审，作者自称有限实验；今天打开核对：孔是纤维缝、20 微米以上孔贡献大部分流量、各滤纸流速、堵孔致通道和涩、锥刀细粉更多"
+        },
+        {
+          "label": "The Coffee Compass · Blue Bottle Coffee Dripper 评测（2021）",
+          "url": "https://www.thecoffeecompass.com/product-review-the-blue-bottle-coffee-dripper/",
+          "reliability": "中 · 单人使用评测；今天打开核对：40 条肋、正中单孔、浅烘冲 360 ml 难压到 4 分钟内"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a large magnified cutaway view of a coffee paper filter drawn like a woven net of soft paper fibers, with irregular gaps between fibers. Tiny cheerful water-drop characters slip easily through the bigger gaps. A few small round dark coffee-fine characters with grumpy faces sit stuck in some gaps like corks, so the water drops behind them queue up and squeeze sideways toward the open gaps in a single hurried stream. Below it, a white porcelain flat-bottom pour-over dripper with many radial ridges and a single center hole, with a sleepy expression, dripping into a glass server holding ice cubes. In the lower left foreground, a small conical hand grinder character looks a little guilty, a few fine particles drifting from it. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：右边一张放大的滤纸像纤维织成的网，小水滴在网里穿行，几颗皱着眉的深色细粉卡在网眼里；下面一个有很多放射状肋、正中单孔的白瓷平底滤杯睡眼惺忪，往装着冰块的分享壶里滴咖啡。左下角一个锥刀手摇磨豆机有点心虚，底下飘出细粉。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "收尾又干又涩……\n是磨太细了吗？",
+          "x": 4,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "也可能是细粉\n**堵了滤纸**",
+          "x": 24,
+          "y": 30,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "滤纸空杯流速（Gagné 2019，清水，mL/s）",
+        "steps": [
+          {
+            "label": "Cafec 5.79：慢",
+            "color": "#5B4636"
+          },
+          {
+            "label": "Hario 有耳 11.03",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "Hario 未漂白 15.3：快",
+            "color": "#D9BE55"
+          }
+        ]
+      },
+      "image": "images/2026-12-13.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -5071,7 +5135,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 30 天）",
+    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 31 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5079,15 +5143,16 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>为什么。</b>RT6 讲粉层厚度：粉水比只管账，不管水怎么穿过粉。今天养豆第 30 天，到了 Devoción 官网建议的 30 天线，袋底可能不够 30 g。不够就按比例缩（25 g：100 g 冰 + 190 g 热水，注水 50/110/150/190），<b>刻度先不动</b>。<br><br><b>看什么</b>：用了多少克 + 总时间。总时间明显缩短、变薄，下次调细到 5.7；收尾干、涩，下次调粗到 6.1。不到 20 g 就别单独冲冰冲。",
+    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>只多量一个数。</b>FD4 讲滤纸也是一道阀门：不同滤纸只倒清水，流速能差近 3 倍；细粉堵孔不均匀，会形成通道、带来发干的涩。预湿滤纸时，按 Timer、约 10 秒注完 100 g 热水，记下水流变成一滴一滴的读数，这就是<b>空杯基线</b>。<br><br><b>看什么</b>：空杯基线秒数 + 总时间 + 最后 30 秒粉床表面有没有一层细泥。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。豆子不够 30 g，就用 25 g 版本（100 g 冰 + 190 g 热水，刻度不动）。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 29 天，Devoción 官网建议烘焙后 30 天内喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 31 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
       "把 Fellow 设到 <b>95 °C</b>。",
       "分享壶里先放 <b>120 g 冰</b>。",
       "把 Blue Bottle 滤纸放进滤杯，<b>先架在马克杯上</b>，用约 100 g 热水冲透滤纸，倒掉这杯水，再把滤杯移到装好冰的分享壶上。<b>预湿水不能进分享壶</b>，免得冰提前化。",
+      "<b>今天顺便量空杯基线</b>：预湿时按 Timer，约 10 秒注完 100 g 热水，水流变成一滴一滴时记下读数，然后倒掉这杯水。",
       "倒入粉，轻轻铺平，整套放上秤。",
       "按 <b>TARE</b> 归零：之后秤上读数只算热水。",
       "<b>先按秤上的 Timer 键</b>，确认读数开始走动，再开始闷蒸。"
@@ -5473,6 +5538,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        "推送 Morning Gradient 第 70 课 FD4「滤纸也是一道阀门：孔有多大，会不会被细粉堵住」：滤杯与滤纸分支进阶第 2 课，补满这一格（来源：Coffee ad Astra 2019 滤纸分析；The Coffee Compass Blue Bottle 滤杯评测，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-13.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；预湿时加量一个空杯基线。",
+        "新闻：Perfect Daily Grind 12/11 周报：Terres de Café 在巴黎 Légendes 开放咖啡 omakase（每场最多 6 人、90 分钟、手冲 / ibrik / 冷冻浓缩玛奇朵 / 意式四段）；Starbucks 抹茶销售额超 10 亿美元，三年翻三倍，带动下午客流。"
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [

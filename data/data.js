@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5114,6 +5114,80 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-13.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-14",
+      "code": "MA5",
+      "branch": "器具维护",
+      "level": "进阶",
+      "lesson_no": 71,
+      "title": "壶底那层白：水垢怎么来，会不会让 95 °C 不准",
+      "summary": "水垢主要是碳酸钙。水里本来溶着钙和碳酸氢根，一加热，二氧化碳跑掉，碳酸钙就析出来，水凉了也不再溶回去。纽约自来水很软，结得慢，但不是不结。Fellow 说垢积多了，温度显示会变迟钝、读数不准，等于偷偷改了你配方里的 95 °C。今天配方不变，只做一件事：拿手电照一眼壶底。",
+      "body": "**第一层：水垢是从水里「析出」的。** 自来水里溶着钙离子（Ca²⁺）和碳酸氢根（HCO₃⁻）。它们和碳酸钙、二氧化碳之间是一个可逆的平衡：CaCO₃ + CO₂ + H₂O ⇌ Ca²⁺ + 2HCO₃⁻。加热时碳酸氢根分解，二氧化碳从水里跑掉，平衡被推向左边，碳酸钙就析出来，贴在最热的表面上。碳酸钙很难溶（溶度积约 2.8 × 10⁻⁹），所以水凉了它也不会溶回去。这种「一烧就析出」的硬度叫暂时硬度。\n\n**第二层：纽约的水很软，所以结得慢。** NYC DEP 2025 年水质报告：配水管网 313 个样本，硬度平均 32 mg/L（以碳酸钙计），约 2 grains/加仑，范围 18–100 mg/L；报告注明 3 grains 以下算软水。碱度平均 25 mg/L，钙平均 9 mg/L。在自来水的 pH 下，碱度大部分就是碳酸氢根。钙和碳酸氢根都少，每烧一壶能析出的碳酸钙就少。如果你在用 WA4 讲过的滤水壶，树脂会再吃掉一部分碱度，结垢应该更慢（推论，没测过你家的水）。\n\n**第三层：垢长在哪里，为什么温度会不准。** Fellow 官方说，水垢是加热水的必然结果，只是快慢取决于水里的矿物质多少；结垢的症状包括温度显示反应变慢、过度沸腾、温度不准、加热效率变差。可以这样理解：垢是一层不太导热的矿物壳，盖在加热面和测温的位置附近，热要先穿过这层壳，读数就会落后于水的真实温度（机制是推论，Fellow 只列了症状）。对手冲来说，95 °C 是你配方里的一个变量；壶不准，就等于在你不知道的时候改了变量。\n\n**第四层：除垢就是用酸把碳酸钙溶回去。** 酸里的氢离子和碳酸钙反应，生成溶在水里的钙离子、二氧化碳和水，所以除垢时会冒小气泡。Fellow 给的方法：500 mL 水 + 2 勺柠檬酸，或白醋和水各一半，烧开，放至少 30 分钟，倒掉，冲洗干净，再烧一壶清水倒掉。柠檬酸比醋强一点，也不留味。不要用钢丝球或硬刷：划伤内壁反而更容易结垢，甚至生锈。频率：Fellow 建议软水地区每 2–3 个月一次，硬水地区每月一次。",
+      "takeaways": [
+        "水垢 = 碳酸钙：加热赶走二氧化碳，钙和碳酸氢根变成碳酸钙析出，凉了也不溶回去。",
+        "纽约自来水硬度平均 32 mg/L（约 2 grains/加仑，属软水），碱度平均 25 mg/L，所以结得慢；按 Fellow 的建议，每 2–3 个月查一次就够。",
+        "垢积多了，温度显示会迟钝、不准，95 °C 可能不是 95 °C。除垢用柠檬酸或白醋，不用钢丝球。"
+      ],
+      "try_today": "1. 冲之前，壶里没水时，用手机手电照一眼壶底：有没有白色或米白色的斑点、薄膜（Fellow 说它可能像水渍，也可能像锈迹）。\n2. 壶底干净：发我一句「干净」，我记下日期，2–3 个月后再提醒你看。有白斑：周末按 Fellow 的方法除垢一次：500 mL 水 + 2 勺柠檬酸（没有就用白醋和水各一半），烧开，放 30 分钟，倒掉，冲净，再烧一壶清水倒掉。\n3. 冰冲配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n4. 12/20 出门前，把壶里剩的水倒干，开盖晾干（我的建议：免得存水放干后留下一圈矿物）。\n5. 发我：壶底干净还是有白斑；冲了的话，再加总时间和评分 1–5。",
+      "try_big": "看壶底",
+      "sources": [
+        {
+          "label": "Chemistry LibreTexts · Hard Water",
+          "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Main_Group_Reactions/Hard_Water",
+          "reliability": "中高 · 大学化学开放教材；今天打开核对：暂时硬度、加热使碳酸氢根分解并析出碳酸钙、平衡式、溶度积 2.8 × 10⁻⁹"
+        },
+        {
+          "label": "NYC DEP · 2025 Drinking Water Supply and Quality Report（PDF）",
+          "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf",
+          "reliability": "高 · 纽约市供水部门官方年报；今天打开核对：硬度平均 32 mg/L（313 个样本，范围 18–100）、2 grains/加仑、3 grains 以下算软水、碱度平均 25 mg/L、钙平均 9 mg/L"
+        },
+        {
+          "label": "Fellow 帮助中心 · How do I clean, maintain and descale my Fellow electric kettle?",
+          "url": "https://help.fellowproducts.com/hc/en-us/articles/115001707911-How-do-I-clean-maintain-and-descale-my-Fellow-electric-kettle",
+          "reliability": "高（只限自家产品）· 厂商官方说明；今天打开核对：水垢主要是碳酸钙、结垢症状（温度显示迟钝、过度沸腾、温度不准）、柠檬酸 / 白醋配方、不用钢丝球"
+        },
+        {
+          "label": "Fellow 博客 · Is Descaling Necessary? How Often to Descale a Kettle",
+          "url": "https://fellowproducts.com/blogs/learn/is-descaling-necessary-how-often-to-descale-a-kettle",
+          "reliability": "中高 · 厂商博客，自家也卖除垢剂；今天打开核对：软水每 2–3 个月、硬水每月一次，除垢后再烧一壶清水倒掉"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream watercolor washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a matte black gooseneck electric pour-over kettle character with a slim curved spout stands on its round base, wearing a slightly worried expression. Its body is drawn as a cutaway so we can see inside: the flat bottom heating plate is covered with a thin chalky white crust of limescale, with a few tiny grumpy white mineral-crystal characters huddled together on it like a blanket, and a small round thermometer-probe character underneath peeking out, sweating and confused. Small bubbles rise from the water. In the lower left foreground, a cheerful little lemon character and a small glass jar of white citric acid crystals with a happy face carry a tiny sponge, ready to help; a few of the white crystal characters are fizzing and dissolving into small bubbles near them. A glass pour-over server with ice cubes sits calmly in the background. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：右边一只黑色细嘴手冲壶愁眉苦脸，壶身剖开能看到壶底加热盘上结了一层白色水垢，几个白色矿物小人挤在上面，下面一个测温小家伙满头汗。左下角一颗柠檬和一罐柠檬酸笑着准备帮忙，旁边几粒水垢正冒泡溶掉。背景是装着冰的分享壶。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "壶上写着 95 °C……\n可我总觉得没那么热？",
+          "x": 4,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "可能是壶底\n**长了一层垢**",
+          "x": 24,
+          "y": 30,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "水的硬度（NYC DEP 2025 分级，grains/加仑）",
+        "steps": [
+          {
+            "label": "2：纽约平均（软）",
+            "color": "#D9BE55"
+          },
+          {
+            "label": "3：软水上限",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "9：中等硬度上限",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-14.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -5135,7 +5209,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 31 天）",
+    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 32 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5143,16 +5217,16 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>只多量一个数。</b>FD4 讲滤纸也是一道阀门：不同滤纸只倒清水，流速能差近 3 倍；细粉堵孔不均匀，会形成通道、带来发干的涩。预湿滤纸时，按 Timer、约 10 秒注完 100 g 热水，记下水流变成一滴一滴的读数，这就是<b>空杯基线</b>。<br><br><b>看什么</b>：空杯基线秒数 + 总时间 + 最后 30 秒粉床表面有没有一层细泥。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。豆子不够 30 g，就用 25 g 版本（100 g 冰 + 190 g 热水，刻度不动）。",
+    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>只查一样东西：壶。</b>MA5 讲水垢：加热让碳酸钙析出，积在壶底；Fellow 说垢多了温度显示会迟钝、不准。95 °C 是配方里的变量，先确认它可信。纽约水软（硬度平均 32 mg/L），多半还干净，但没看过就不知道。<br><br><b>看什么</b>：壶底有没有白斑 + 总时间 + 评分 1–5。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。豆子不够 30 g，就用 25 g 版本（100 g 冰 + 190 g 热水，刻度不动）。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 31 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 32 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "磨 30 g Devoción House Blend Honey。",
       "把 Fellow 设到 <b>95 °C</b>。",
       "分享壶里先放 <b>120 g 冰</b>。",
       "把 Blue Bottle 滤纸放进滤杯，<b>先架在马克杯上</b>，用约 100 g 热水冲透滤纸，倒掉这杯水，再把滤杯移到装好冰的分享壶上。<b>预湿水不能进分享壶</b>，免得冰提前化。",
-      "<b>今天顺便量空杯基线</b>：预湿时按 Timer，约 10 秒注完 100 g 热水，水流变成一滴一滴时记下读数，然后倒掉这杯水。",
+      "<b>今天先看一眼壶底</b>：壶里没水时用手电照一下，有白色或米白色斑点、薄膜，就是水垢，周末按 Fellow 的方法用柠檬酸除垢。",
       "倒入粉，轻轻铺平，整套放上秤。",
       "按 <b>TARE</b> 归零：之后秤上读数只算热水。",
       "<b>先按秤上的 Timer 键</b>，确认读数开始走动，再开始闷蒸。"
@@ -5538,6 +5612,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        "推送 Morning Gradient 第 71 课 MA5「壶底那层白：水垢怎么来，会不会让 95 °C 不准」：器具维护分支进阶第 2 课，补满这一格（来源：Chemistry LibreTexts Hard Water；NYC DEP 2025 水质报告；Fellow 帮助中心与博客，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-14.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；冲前看一眼壶底有没有水垢。",
+        "新闻：48 小时内没有值得说的。"
+      ]
+    },
     {
       "date": "2026-12-13",
       "items": [

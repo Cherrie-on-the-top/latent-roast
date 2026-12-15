@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5188,6 +5188,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-14.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-15",
+      "code": "GR5",
+      "branch": "研磨",
+      "level": "深入",
+      "lesson_no": 72,
+      "title": "磨豆时的静电：粉为什么乱飞、抱团，喷一下水为什么管用",
+      "summary": "研磨时豆子被压碎、和刀盘摩擦，粉就带上了电。俄勒冈大学 2023 年的研究发现，带多少电主要看豆子里还剩多少水：烘得越深、水分越少，越容易带电、抱团。研磨前喷一点水，电荷几乎消掉，粉不再乱飞。今天配方不变，只加这一个变量。",
+      "body": "**第一层：电是磨出来的。** 研磨就是把豆子压碎。豆子裂开的一瞬间、碎粒和刀盘互相摩擦的时候，电荷会在颗粒表面重新分配，这叫断裂起电和摩擦起电。磨完的粉于是带着电：同号的互相推开，所以粉会从出粉口「喷」出来；和杯壁带的电相反，就粘在杯壁和刀盘上。\n\n**第二层：带多少电，看豆子里的水。** 俄勒冈大学的 Hendon 团队借用了测火山灰电荷的仪器（法拉第杯），测了很多种豆子、烘焙度和研磨粗细。结论：豆子内部的含水量影响最大。深烘豆烘得久，水分少，带负电，抱团更严重；浅烘豆水分多一点，带正电。Clive Coffee 转述论文：含水量低于约 2% 时，粉整体带负电。研磨前加一点水，表面电荷就大幅下降。\n\n**第三层：静电不只是弄脏台面，它会让萃取不均。** Hendon 团队 2020 年就发现，磨得细的时候，粉会结成肉眼看不见的小团。团里面的粉碰不到水，萃取率就降下来，每杯也不稳定。这次研究里，研磨前喷水去掉静电、减少抱团，意式的萃取率提高了约 10%；Hoffmann 的复现也看到：喷水后的意式流得更慢，萃取更高。\n\n**第四层：放到你的冰冲上。** 你为了冰冲把 S3 磨到 5.9（EX5 讲过：冰会稀释，所以要磨细），细粉更多，正是最容易抱团的区间。不过要说清楚：这些数据来自意式，意式靠压力把水挤过粉饼；手冲靠重力，手冲风味会变多少，没有人给过数据（推论）。比较确定的收益是三样：粉不乱飞；粘在磨豆机里的旧粉更少（接 MA4）；倒进滤杯的粉重更接近你称的 30 g。另外，纽约冬天室内开暖气，空气很干，静电往往更明显（我的推测，研究没测湿度）。",
+      "takeaways": [
+        "静电是磨出来的：豆子碎裂和刀盘摩擦让粉带电，所以粉会乱飞、粘杯壁。",
+        "带多少电看豆子里的水：烘得越深、水分越少，越容易带电、抱团（俄勒冈大学 2023，发表于 Matter）。",
+        "研磨前喷一点水几乎消掉静电，意式萃取率提高约 10%；手冲风味会变多少还没有数据，但残粉更少、粉重更准是确定的。"
+      ],
+      "try_today": "1. 称好 30 g 豆子，放进小碗或杯子里。豆子不够 30 g，就用 25 g 版本（100 g 冰 / 热水共 190 g，刻度不动）。\n2. 研磨前喷水：用喷雾瓶在约 20 cm 外对豆子喷 4–5 下，晃一晃让每颗豆都沾一点湿。Clive Coffee 的量是 18–20 g 豆喷 3–4 下；没有喷雾瓶，就把勺柄沾湿，在豆子里搅几圈（我的替代做法）。宁少勿多，豆子表面微微发亮就够。\n3. 喷完马上磨，不要把湿豆倒回袋子里（我的建议：免得袋里其他豆受潮）。\n4. 磨完看一眼：粉有没有往外喷、接粉杯壁上粘了多少。\n5. 冰冲配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g / 目标总时间 2:50–3:10。先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:10 第 2 段：注到 130 g，然后等。\n   - 1:10–1:40 第 3 段：注到 180 g，然后等。\n   - 1:40 起第 4 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n6. 发我：粉还飞不飞、总时间、评分 1–5。抱团少了，水可能走得慢一点：总时间超过 3:10、收尾发干发涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。",
+      "try_big": "喷 4–5 下",
+      "sources": [
+        {
+          "label": "University of Oregon News · If your next cup of espresso tastes a bit better, you can thank volcanology（2023-12-11）",
+          "url": "https://news.uoregon.edu/content/if-your-next-cup-espresso-tastes-bit-better-you-can-thank-volcanology",
+          "reliability": "高 · 大学官方新闻稿，转述同行评审论文（Méndez Harper, Hendon 等，Matter 2023-12-06）；今天打开核对：内部水分影响最大、深烘带负电且抱团多、浅烘带正电、研磨前加水去静电减少抱团、意式萃取多约 10%、2020 年研究发现细磨时的微小抱团降低萃取率"
+        },
+        {
+          "label": "Clive Coffee · Analysis of James Hoffmann's RDT Experiment",
+          "url": "https://clivecoffee.com/blogs/learn/james-hoffmann-rdt-test",
+          "reliability": "中 · 器材零售商博客，有自家立场；今天打开核对：18–20 g 喷 3–4 下、摩擦起电与断裂起电、含水量低于 2% 时带净负电、喷水后意式流得更慢萃取更高"
+        },
+        {
+          "label": "论文原文 · Moisture-controlled triboelectrification during coffee grinding（Matter, 2023）",
+          "url": "https://doi.org/10.1016/j.matt.2023.11.005",
+          "reliability": "高 · 同行评审论文；今天原文页面打开超时，内容以上两条转述为准，这里只列出处"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream watercolor washes on warm paper texture close to #F4EEE1, 16:9 landscape. On the right half, a compact upright conical burr coffee grinder character with a small round catch cup at its base, looking flustered: dark coffee grounds are clinging to the outside of its catch cup and to its spout, and a little puff of brown grounds and papery chaff is flying out in the air with tiny zigzag static sparks around the particles, some particles stuck together in small clumps. In front of the grinder, a small dish of roasted coffee beans with sleepy faces. In the lower left foreground, a cheerful small fine-mist spray bottle character gives the beans one gentle spritz, tiny water droplets sparkle; next to it the beans look calm and the sparks fade away, and a neat smooth little pile of grounds rests quietly. A glass pour-over server with ice cubes sits calmly in the background. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：右边一台绿色磨豆机愁眉苦脸，出粉口喷出咖啡粉，上方飘着粉和豆壳，周围有小小的静电折线。左下一个喷雾瓶笑着往空中喷水雾，旁边一碗咖啡豆个个笑眯眯。背景是装着冰的分享壶和滤杯。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "磨完粉到处飞，\n杯壁上还粘一圈……",
+          "x": 4,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "磨之前\n**喷一下水**",
+          "x": 24,
+          "y": 30,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "豆子里的水分 → 研磨时的静电（俄勒冈大学 2023）",
+        "steps": [
+          {
+            "label": "深烘、水分少：带负电、抱团多",
+            "color": "#5B4636"
+          },
+          {
+            "label": "浅烘、水分多一点：带正电",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "研磨前喷一点水：电荷大幅下降",
+            "color": "#D9BE55"
+          }
+        ]
+      },
+      "image": "images/2026-12-15.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -5209,7 +5278,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变，养豆第 32 天）",
+    "label": "冰冲 · 今日（Devoción 配方不变 + 研磨前喷水，养豆第 33 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5217,16 +5286,16 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不动配方。</b>11/21 之后还没有新的冲煮记录，没有数据就不改变量：研磨、温度、水量、注水（60/130/180/230）都和昨天一样。<br><br><b>只查一样东西：壶。</b>MA5 讲水垢：加热让碳酸钙析出，积在壶底；Fellow 说垢多了温度显示会迟钝、不准。95 °C 是配方里的变量，先确认它可信。纽约水软（硬度平均 32 mg/L），多半还干净，但没看过就不知道。<br><br><b>看什么</b>：壶底有没有白斑 + 总时间 + 评分 1–5。收尾干、涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。豆子不够 30 g，就用 25 g 版本（100 g 冰 + 190 g 热水，刻度不动）。",
+    "why": "<b>今天只加一个变量：研磨前喷水。</b>11/21 之后还没有新的冲煮记录，研磨、温度、水量、注水（60/130/180/230）都不动。<br><br><b>为什么加它</b>：GR5 讲静电：研磨时豆子碎裂、和刀盘摩擦让粉带电，水分越少越容易带电、抱团。俄勒冈大学 2023 年的研究里，研磨前加一点水去掉静电、减少抱团，意式萃取率提高约 10%。手冲风味会变多少没有数据，但残粉更少、粉重更准是确定的。<br><br><b>看什么</b>：粉还飞不飞 + 总时间 + 评分 1–5。抱团少了水可能走得慢：总时间超过 3:10、收尾干涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。豆子不够 30 g，就用 25 g 版本（100 g 冰 + 190 g 热水，刻度不动）。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 32 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 33 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
+      "<b>今天研磨前先喷水</b>：豆子放进小碗，喷雾瓶在约 20 cm 外喷 4–5 下，晃匀，马上磨。没有喷雾瓶就用沾湿的勺柄搅几圈。湿豆不要倒回袋子。",
       "磨 30 g Devoción House Blend Honey。",
       "把 Fellow 设到 <b>95 °C</b>。",
       "分享壶里先放 <b>120 g 冰</b>。",
       "把 Blue Bottle 滤纸放进滤杯，<b>先架在马克杯上</b>，用约 100 g 热水冲透滤纸，倒掉这杯水，再把滤杯移到装好冰的分享壶上。<b>预湿水不能进分享壶</b>，免得冰提前化。",
-      "<b>今天先看一眼壶底</b>：壶里没水时用手电照一下，有白色或米白色斑点、薄膜，就是水垢，周末按 Fellow 的方法用柠檬酸除垢。",
       "倒入粉，轻轻铺平，整套放上秤。",
       "按 <b>TARE</b> 归零：之后秤上读数只算热水。",
       "<b>先按秤上的 Timer 键</b>，确认读数开始走动，再开始闷蒸。"
@@ -5612,6 +5681,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        "推送 Morning Gradient 第 72 课 GR5「磨豆时的静电：粉为什么乱飞、抱团，喷一下水为什么管用」：研磨分支第一节深入课（来源：University of Oregon 新闻稿转述 Matter 2023 论文；Clive Coffee 对 Hoffmann RDT 实验的分析，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-15.png。",
+        "今日冰冲：配方不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），只加研磨前喷水 4–5 下。",
+        "新闻：Daily Coffee News 12/14：Frontiers in Plant Science 研究用危地马拉 Antigua 7 年杯测数据推算，高升温情景下咖啡平均价值最多降 15.6%。"
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [

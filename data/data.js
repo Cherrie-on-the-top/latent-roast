@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5257,6 +5257,65 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-15.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-16",
+      "code": "PO5",
+      "branch": "注水",
+      "level": "深入",
+      "lesson_no": 73,
+      "title": "粉层上那摊水有多高：一段注多少，决定多少水绕过咖啡",
+      "summary": "注水时积在粉层上面的那摊水，有一部分会顺着滤纸壁绕过粉层流下去，不参与萃取，这叫旁路。Coffee ad Astra 的 Jonathan Gagné 指出：磨得越细，穿过粉层的水越少，旁路占的比例就越大，杯子容易又淡又涩。今天把 230 g 拆成 5 段，每段少注一点，让水面一直保持得很浅。",
+      "body": "**第一层：水有两条路。** 一条穿过粉层，带走风味，这是萃取。另一条贴着滤纸壁绕过粉层，直接滴进壶里，Gagné 把它叫作旁路（bypass）。旁路的水听起来只是兑水，但他认为问题更大：它常常擦着粉层外缘流过，干净的水不停冲刷那一圈粉，容易把外缘萃取过度，带出不好的味道。\n\n**第二层：旁路有多少，主要看水面多高，不看研磨。** Gagné 的推理是：同一张滤纸、同样高的水柱，绕过去的水量大致固定；但穿过粉层的水量很看研磨粗细。他举了一个示意（他自己说数字是编的，只为说明比例）：水柱 5 cm 时旁路约 1 g/秒。磨得粗，粉层每秒过 5 g，旁路只占 17%；磨得细，粉层每秒只过 0.5 g，旁路就超过 66%。结果是一杯又淡又涩的咖啡。他认为这是 V60 这类滤杯很难再磨细的主要障碍之一。\n\n**第三层：往中间注救不了，分小段可以。** 常听说「往中心注就不会旁路」，Gagné 说这不对：只要粉层上能积水，水就能流到边缘绕下去。用力冲中心会冲出一个坑，上层的粉反而萃取不足。真正有效的做法之一是把水拆成更多小段，水柱始终不高，旁路一定减少。代价有两个：浆的温度会下降，而且不好控制；总时间会变长，因为上面压着的水变少了。他也提到，较低的浆温可能更适合烘得深一些的豆子。\n\n**第四层：放到你的冰冲上。** 你为冰冲把 S3 磨到 5.9（EX5：冰会稀释，所以磨细），正落在「穿过粉层的水变少、旁路占比变大」的区间。11/21 那杯「入口不平衡、收尾干苦」，旁路冲刷外缘是可能的原因之一，但那天刚刷完牙，也没测总时间，所以这只是推论。今天只改分段：4 段变 5 段，每段 40–45 g。要盯的是两件事：收尾的干苦有没有少；总时间会不会拖过 3:10。浆温下降会让萃取略少，如果反而变薄、偏酸，就说明你的这套器具不缺这一步，回到 4 段。",
+      "takeaways": [
+        "旁路：积在粉层上的水有一部分贴着滤纸壁绕过粉层，不参与萃取，还会冲刷外缘，带出不好的味道。",
+        "旁路的量主要看水面多高；磨得越细，穿过粉层的水越少，旁路占比越大，杯子容易又淡又涩（Coffee ad Astra）。",
+        "往中心注救不了旁路；拆成更多小段、让水面保持很浅可以，代价是浆温下降、总时间变长。"
+      ],
+      "try_today": "1. 冰冲配方不变：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g。昨天开始研磨前喷水的话，今天照旧喷，让今天只有注水这一个变量。\n2. 只改一处：热水从 4 段拆成 5 段，每段只注 40–45 g，粉层上的水面一直保持得很浅。注水用细水流，绕小圈，不要冲出坑。先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:05 第 2 段：注到 105 g，然后等。\n   - 1:05–1:30 第 3 段：注到 150 g，然后等。\n   - 1:30–1:55 第 4 段：注到 190 g，然后等。\n   - 1:55 起第 5 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. 每段注之前看一眼：上一段的水面是不是已经降到接近粉层。还没降下去，就晚几秒再注，别让水越积越高。\n4. 发我：总时间、收尾还干不干苦、评分 1–5。目标总时间 2:50–3:10，水压得少，可能会稍慢：超过 3:10 而且收尾发干发涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
+      "try_big": "5 段",
+      "sources": [
+        {
+          "label": "Coffee ad Astra · The Four Rules of Optimal Coffee Percolation（Jonathan Gagné，2021-03-04）",
+          "url": "https://coffeeadastra.com/2021/03/04/the-four-rules-of-optimal-coffee-percolation/",
+          "reliability": "中高 · 天体物理学家、《The Physics of Filter Coffee》作者的个人博客，推理清楚但不是同行评审；今天打开核对：旁路定义、旁路量与研磨无关而与水柱高度有关、1 g/秒与 17% / 66% 的示意（作者注明数字是编的）、往中心注不能避免旁路、分多段可减少旁路但浆温下降、总时间变长、较低浆温可能更适合深烘"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream watercolor washes on warm paper texture close to #F4EEE1, 16:9 landscape. Center-right: a cone pour-over dripper with a paper filter sitting on a glass server full of ice cubes, seen in cutaway so we can see a bed of coffee grounds inside the filter. Above the grounds sits a tall deep puddle of water; little cheeky water droplet characters are sneaking down along the inside of the paper filter wall, slipping around the edge of the coffee bed instead of going through it, grinning mischievously. To the right, a gooseneck kettle character pours a thin gentle stream, only a shallow layer of water above the grounds in a smaller inset vignette, where the droplets walk politely straight down through the coffee bed. The coffee grounds have small calm faces. Upper left and top center left kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：中间一个锥形滤杯架在装满冰块的分享壶上，粉层上积着一大摊水，几颗笑嘻嘻的小水滴从上方往下跳。右边一只有表情的手冲壶用细水流往另一个小滤杯里注水，那个滤杯里水面很浅，粉层笑眯眯。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "磨细了，\n怎么反而又淡又涩？",
+          "x": 4,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "每段少注一点，\n**水面别太高**",
+          "x": 24,
+          "y": 30,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "粉层上的水面高度 → 旁路占比（Coffee ad Astra）",
+        "steps": [
+          {
+            "label": "水面高、磨得细：旁路占比大，又淡又涩",
+            "color": "#5B4636"
+          },
+          {
+            "label": "分小段、水面浅：旁路少",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "段数太多：浆温下降、总时间变长",
+            "color": "#D9BE55"
+          }
+        ]
+      },
+      "image": "images/2026-12-16.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -5278,7 +5337,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 配方不变 + 研磨前喷水，养豆第 33 天）",
+    "label": "冰冲 · 今日（Devoción 改成 5 段注水，养豆第 34 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5286,12 +5345,12 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天只加一个变量：研磨前喷水。</b>11/21 之后还没有新的冲煮记录，研磨、温度、水量、注水（60/130/180/230）都不动。<br><br><b>为什么加它</b>：GR5 讲静电：研磨时豆子碎裂、和刀盘摩擦让粉带电，水分越少越容易带电、抱团。俄勒冈大学 2023 年的研究里，研磨前加一点水去掉静电、减少抱团，意式萃取率提高约 10%。手冲风味会变多少没有数据，但残粉更少、粉重更准是确定的。<br><br><b>看什么</b>：粉还飞不飞 + 总时间 + 评分 1–5。抱团少了水可能走得慢：总时间超过 3:10、收尾干涩，下次调粗到 6.1；变薄、偏酸，下次调细到 5.7。豆子不够 30 g，就用 25 g 版本（100 g 冰 + 190 g 热水，刻度不动）。",
+    "why": "<b>今天只改一个变量：4 段注水改成 5 段。</b>11/21 之后还没有新的冲煮记录，研磨、温度、水量、冰量都不动；昨天开始研磨前喷水的话就照旧喷。<br><br><b>为什么改它</b>：PO5 讲旁路：积在粉层上的水有一部分会贴着滤纸壁绕过粉层，不参与萃取，还会冲刷外缘。磨得越细，穿过粉层的水越少，旁路占比越大，杯子容易又淡又涩（Coffee ad Astra）。你为冰冲磨到 5.9，正在这个区间。每段只注 40–45 g，水面保持很浅，旁路就少。<br><br><b>看什么</b>：收尾的干苦有没有少 + 总时间 + 评分 1–5。水压得少，可能会稍慢：超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 33 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 34 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
-      "<b>今天研磨前先喷水</b>：豆子放进小碗，喷雾瓶在约 20 cm 外喷 4–5 下，晃匀，马上磨。没有喷雾瓶就用沾湿的勺柄搅几圈。湿豆不要倒回袋子。",
+      "<b>研磨前喷水（昨天开始的话今天照旧）</b>：豆子放进小碗，喷雾瓶在约 20 cm 外喷 4–5 下，晃匀，马上磨。没有喷雾瓶就用沾湿的勺柄搅几圈。湿豆不要倒回袋子。",
       "磨 30 g Devoción House Blend Honey。",
       "把 Fellow 设到 <b>95 °C</b>。",
       "分享壶里先放 <b>120 g 冰</b>。",
@@ -5308,20 +5367,26 @@ window.LR_DATA = {
         "kind": "pour"
       },
       {
-        "t": "0:40–1:10",
-        "action": "第 2 段：注到 130 g，然后等。",
-        "total": "130 g",
+        "t": "0:40–1:05",
+        "action": "第 2 段：注到 105 g，然后等。",
+        "total": "105 g",
         "kind": "pour"
       },
       {
-        "t": "1:10–1:40",
-        "action": "第 3 段：注到 180 g，然后等。",
-        "total": "180 g",
+        "t": "1:05–1:30",
+        "action": "第 3 段：注到 150 g，然后等。",
+        "total": "150 g",
         "kind": "pour"
       },
       {
-        "t": "1:40 起",
-        "action": "第 4 段：注到 230 g，停止注水，等滴滤。",
+        "t": "1:30–1:55",
+        "action": "第 4 段：注到 190 g，然后等。",
+        "total": "190 g",
+        "kind": "pour"
+      },
+      {
+        "t": "1:55 起",
+        "action": "第 5 段：注到 230 g，停止注水，等滴滤。",
         "total": "230 g",
         "kind": "pour"
       },
@@ -5681,6 +5746,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        "推送 Morning Gradient 第 73 课 PO5「粉层上那摊水有多高：一段注多少，决定多少水绕过咖啡」：注水分支第一节深入课（来源：Coffee ad Astra · The Four Rules of Optimal Coffee Percolation，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-16.png。",
+        "今日冰冲：只改注水分段，4 段改 5 段（60/105/150/190/230 g，每段 40–45 g），其余不变（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）。",
+        "新闻：Sprudge 12/14：Communal Space（Pasadena）的 Aaron Zhao 赢得 2027 美国烘焙师锦标赛（Kona 举办），将代表美国参加 2027 年 4 月新奥尔良的世界赛；Perfect Daily Grind 12/15：Simonelli 集团与 Camerino 大学的联合研究中心 RICH 办了首届 Science-Driven Coffee Cup，130 多人、来自 16 个国家。"
+      ]
+    },
     {
       "date": "2026-12-15",
       "items": [

@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5316,6 +5316,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-16.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-17",
+      "code": "PR5",
+      "branch": "处理法",
+      "level": "深入",
+      "lesson_no": 74,
+      "title": "豆子晒太阳时还活着：日晒和水洗的差别，一部分是种子自己长出来的",
+      "summary": "同一批咖啡果分成两半，一半水洗、一半日晒，喝起来还是不一样，所以差别不只来自外面的果肉。德国 Selmar 团队测到：处理期间咖啡种子还活着，会启动发芽、应对缺水，而日晒和水洗走的是两条时间不同的代谢路线。今天冰冲配方不变，先把昨天的 5 段测完。",
+      "body": "**第一层：种子不是一颗死豆子。** 我们说「处理法改变风味」，常想到的是果肉发酵、微生物。Selmar 团队（Plant Biology，2006）做了一个关键对照：把同一份咖啡样品分开，平行用水洗和日晒处理，风味差别依然存在。原料一样，差别就只能来自豆子自己的代谢。他们用两个指标证明种子在处理期间已经启动发芽：一种只在发芽时出现的酶（异柠檬酸裂合酶）开始表达，细胞分裂也重新开始。\n\n**第二层：两条路线，时间表不一样。** Bytof 等（Annals of Botany，2007）跟踪了整个处理过程：水洗豆的发芽活性在开始处理后约第 2 天达到最高；日晒豆要到约 1 周后才到最高。2005 年的会议论文里，他们推测去掉果肉本身就像一个开关，触发了水洗豆的发芽；日晒豆没有去果肉，发芽是种子内部自己触发的，所以慢。\n\n**第三层：日晒豆留下了更多单糖和 GABA。** 同一篇 2005 年论文测到：日晒豆的葡萄糖和果糖约是水洗豆的 5–10 倍。新鲜种子和日晒豆的含量差不多，是水洗过程中这两种糖降了下来。另一个差别是 GABA（γ-氨基丁酸），这是植物缺水时的典型反应：日晒要在果子里连晒好几天，缺水胁迫持续，GABA 大量积累；水洗豆的胁迫代谢在积累起来之前就结束了，所以几乎没有。作者把处理法造成的成分差异，归因于这些代谢的不同。\n\n**第四层：放到你的杯子上。** 你在喝的 Devoción House Blend Honey 名字叫 Honey，实际是水洗（PR4）。按这组研究，水洗豆生豆里的葡萄糖、果糖更少，风味通常更「干净」、酸更清楚。葡萄糖和果糖是烘焙时褐变反应的原料之一，但要注意：论文测的是生豆成分，没有测杯里的醇厚度和甜感，「日晒豆单糖多 → 喝起来更甜更厚」是我的推论，不是论文结论。Devoción 今天是养豆第 35 天，已经过了官网建议的 30 天线。下一袋如果想验证这个推论，可以挑一支日晒豆，和水洗豆对照着喝，看你的舌头认不认这个差别。",
+      "takeaways": [
+        "同一份咖啡平行用水洗和日晒处理，风味差别仍在：差别有一部分来自种子自己的代谢，不只是果肉和微生物（Selmar 2006）。",
+        "处理期间种子会启动发芽：水洗约第 2 天活性最高，日晒约 1 周后才最高（Bytof 2007）。",
+        "日晒豆的葡萄糖、果糖约为水洗豆 5–10 倍，并积累缺水胁迫产物 GABA；它们会不会让杯子更甜更厚，论文没测，要靠对照杯自己验证。"
+      ],
+      "try_today": "1. 冰冲配方和昨天完全一样：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g，5 段注水。昨天的 5 段还没有回报，今天不再加新变量，先把这一杯测完。\n2. 先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:05 第 2 段：注到 105 g，然后等。\n   - 1:05–1:30 第 3 段：注到 150 g，然后等。\n   - 1:30–1:55 第 4 段：注到 190 g，然后等。\n   - 1:55 起第 5 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. 喝的时候多留意一件事：甜感从哪来、有多少。这是水洗豆的「基线」，以后换日晒豆时拿来对照。\n4. 发我：总时间、收尾还干不干苦、甜感一句、评分 1–5。超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
+      "try_big": "照旧 5 段",
+      "sources": [
+        {
+          "label": "Bytof 等 · Transient occurrence of seed germination processes during coffee post-harvest treatment（Annals of Botany，2007；PubMed 摘要）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17478545/",
+          "reliability": "高 · 同行评审植物学期刊；今天打开核对摘要：水洗发芽活性约第 2 天最高，日晒约 1 周后最高；处理法造成的成分差异被归因于发芽代谢的不同"
+        },
+        {
+          "label": "Selmar 等 · Germination of coffee seeds and its significance for coffee quality（Plant Biology，2006；PubMed 摘要）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16547871/",
+          "reliability": "高 · 同行评审期刊；今天打开核对摘要：同一份样品平行用两种方法处理，风味差别仍在，所以差别来自豆子自身的代谢"
+        },
+        {
+          "label": "Selmar 等 · Biochemical insights into coffee processing（ASIC 会议论文，2005；Sweet Maria's 资料库 PDF）",
+          "url": "https://library.sweetmarias.com/wp-content/uploads/2020/08/Biochemical-Insights-into-Coffee-Processing-Quality-and-Nature-of-Green-Coffees-are-Interconnected-with-an-Active-Seed-Metabolism.pdf",
+          "reliability": "中高 · 同一研究团队的会议论文全文，未经期刊同行评审；今天打开核对：日晒豆葡萄糖和果糖约为水洗豆 5–10 倍、水洗过程中这两种糖下降、GABA 只在日晒豆中积累"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn watercolor comic in sketchbook style: ink linework with soft sage green and cream watercolor washes on warm paper texture close to #F4EEE1, 16:9 landscape. Right half: a sunny drying scene on a coffee farm — a raised wooden drying bed with whole red coffee cherries spread out under the sun; one plump red cherry is cut open in cutaway, showing two pale green coffee seeds inside that are clearly alive: tiny sleepy faces, one stretching its arms and sprouting a tiny green shoot as if waking up, little sweat drops showing it is hot and thirsty. Next to it, a small washing tank with bare seeds without fruit skin, splashing water, looking busy and fresh. Lower right corner: a cozy small home pour-over dripper with an iced glass server watching the farm scene curiously. Sun with soft rays in upper right. Upper left and top center kept as empty plain paper space for speech bubbles. Gentle humor, cozy, no text, no letters, no numbers, no labels, no brand names anywhere in the image.",
+      "image_alt": "手绘水彩漫画：晒架上铺满红色咖啡果，中间一颗大咖啡果被剖开，里面两粒浅绿的种子闭着眼，果子顶上冒出一株嫩芽，额头冒汗，像在太阳下慢慢醒来。右上是太阳，右边一个水槽里去了果皮的种子在水花里跳，右下一只有表情的滤杯架在分享壶上好奇地看着。左上和中上留白给气泡。",
+      "bubbles": [
+        {
+          "text": "同一批果子，\n日晒和水洗\n怎么喝起来不一样？",
+          "x": 4,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "种子还活着，\n**晒的那几天**它在变",
+          "x": 24,
+          "y": 32,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "处理期间种子的代谢（Selmar / Bytof）",
+        "steps": [
+          {
+            "label": "水洗：去掉果肉，约第 2 天发芽最活跃",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "日晒：带果晒，约 1 周后才最活跃",
+            "color": "#D9BE55"
+          },
+          {
+            "label": "日晒豆：单糖约 5–10 倍，积累 GABA",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-17.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -5337,7 +5406,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 改成 5 段注水，养豆第 34 天）",
+    "label": "冰冲 · 今日（Devoción 照旧 5 段，养豆第 35 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5345,12 +5414,12 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天只改一个变量：4 段注水改成 5 段。</b>11/21 之后还没有新的冲煮记录，研磨、温度、水量、冰量都不动；昨天开始研磨前喷水的话就照旧喷。<br><br><b>为什么改它</b>：PO5 讲旁路：积在粉层上的水有一部分会贴着滤纸壁绕过粉层，不参与萃取，还会冲刷外缘。磨得越细，穿过粉层的水越少，旁路占比越大，杯子容易又淡又涩（Coffee ad Astra）。你为冰冲磨到 5.9，正在这个区间。每段只注 40–45 g，水面保持很浅，旁路就少。<br><br><b>看什么</b>：收尾的干苦有没有少 + 总时间 + 评分 1–5。水压得少，可能会稍慢：超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
+    "why": "<b>今天不改变量：照昨天的 5 段再冲一次。</b>11/21 之后还没有新的冲煮记录，昨天的 5 段也还没有回报。一次只改一个变量，所以先把这一杯测完，再决定下一步。<br><br><b>今天的课 PR5 和这杯的关系</b>：Devoción House Blend Honey 实际是水洗。Selmar 团队测到日晒豆的葡萄糖、果糖约是水洗豆的 5–10 倍。今天多留意这杯的甜感，当作水洗豆的基线，以后换日晒豆时对照。<br><br><b>看什么</b>：收尾的干苦有没有少 + 总时间 + 甜感一句 + 评分 1–5。超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 34 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 35 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
-      "<b>研磨前喷水（昨天开始的话今天照旧）</b>：豆子放进小碗，喷雾瓶在约 20 cm 外喷 4–5 下，晃匀，马上磨。没有喷雾瓶就用沾湿的勺柄搅几圈。湿豆不要倒回袋子。",
+      "<b>研磨前喷水（开始喷了的话今天照旧）</b>：豆子放进小碗，喷雾瓶在约 20 cm 外喷 4–5 下，晃匀，马上磨。没有喷雾瓶就用沾湿的勺柄搅几圈。湿豆不要倒回袋子。",
       "磨 30 g Devoción House Blend Honey。",
       "把 Fellow 设到 <b>95 °C</b>。",
       "分享壶里先放 <b>120 g 冰</b>。",
@@ -5746,6 +5815,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        "推送 Morning Gradient 第 74 课 PR5「豆子晒太阳时还活着：日晒和水洗的差别，一部分是种子自己长出来的」：处理法分支第一节深入课（来源：Bytof 2007 / Selmar 2006 PubMed 摘要、Selmar 2005 ASIC 论文，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-17.png。",
+        "今日冰冲：配方不变，照旧 5 段（60/105/150/190/230 g；S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10），先测完昨天的改动。",
+        "新闻：Daily Coffee News 12/16：印尼研究用两种乳酸菌发酵 72 小时，把一支利比里卡的杯测分从 77.71 提到 87.57（Heliyon，2026 年 10 月）；Daily Coffee News 12/16：首届 Best of Canephora Brazil 拍卖，冠军批次每公斤 $700（每磅 $317.51）。"
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [

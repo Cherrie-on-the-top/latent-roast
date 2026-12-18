@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5385,6 +5385,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-17.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-18",
+      "code": "WA5",
+      "branch": "水",
+      "level": "深入",
+      "lesson_no": 75,
+      "title": "镁、钙、钠都是矿物质，为什么只有镁和钙能把风味「抓」出豆子",
+      "summary": "硬水里能帮咖啡萃取的，主要是带 2 个正电荷的镁（Mg²⁺）和钙（Ca²⁺），而只带 1 个正电荷的钠（Na⁺）几乎不管用。Hendon 团队用量子化学计算量化了这些离子和咖啡风味分子的结合能：电荷更强的 2 价离子能钻进粉里，把有机酸和芳香分子「拽」出来。今天冰冲配方不变，先把 5 段这杯测完。",
+      "body": "**第一层：关键在「几个正电荷」。** 矿物质溶在水里会拆成带电离子。Barista Hustle 指出，能构成「硬度」的离子至少带 2 个正电荷——日常饮用水里主要是镁离子（Mg²⁺）和钙离子（Ca²⁺），而食盐里的钠离子（Na⁺）只带 1 个正电荷。电荷越强，对咖啡里极性分子的吸引力就越强，这就是 2 价离子既能和肥皂结垢、又能把风味拉出咖啡粉的同一套物理机制。\n\n**第二层：离子怎么把风味「抓」出来。** 咖啡粉里的风味物质，既有不带电的芳香分子（如丁香酚），也有各种有机酸和咖啡因。Hendon、Colonna-Dashwood 等（2014，*J. Agric. Food Chem.*）用密度泛函理论（DFT）量化了 Na⁺、Mg²⁺、Ca²⁺ 与五种常见咖啡酸、咖啡因及丁香酚的热力学结合能：这些阳离子会与咖啡分子上富电子的亲核位点配位结合，改变萃取速率和被萃出来的成分组合。Coffee ad Astra 概括得很直白：Mg²⁺ 和 Ca²⁺ 钻进豆子的纤维素细胞壁，把风味分子带回水里；Na⁺ 的作用弱得多。\n\n**第三层：镁拉果香、钙拉醇厚——先别当铁律。** 精品咖啡圈常说「镁出果香、钙出奶油醇厚」，但 Jonathan Gagné（Coffee ad Astra）明确提醒：目前缺少公开的实验室对照数据来实锤镁和钙在杯中风味上的细微差异，实操上大家通常直接用镁和钙的组合。比纠结镁钙比例更稳的抓手，还是把总硬度控制在 SCA 建议的 17–85 ppm as CaCO₃（目标约 68 ppm），并把总碱度（HCO₃⁻）守在约 40 ppm 附近，让碱度温和缓冲多余的尖酸。\n\n**第四层：放到你的纽约自来水和这杯 Devoción 上。** 纽约自来水硬度平均约 32 mg/L、碱度约 25 mg/L（WA2），都贴在 SCA 下沿。冰冲 30 g 粉配 230 g 热水 + 120 g 冰，不仅每克粉分到的酸缓冲少（WA3），水里能「抓」风味分子的 2 价离子总量也偏紧，杯子就更容易显单薄、偏酸。今天还是先不改变量，把 5 段注水测完；以后如果想在不动豆子的前提下让口感更丝滑饱满，换一瓶中等矿物质水做一次对照，就是直接调这套底层机制。",
+      "takeaways": [
+        "硬度离子（Mg²⁺、Ca²⁺）带 2 个正电荷，能与咖啡分子的亲核位点配位，把风味「抓」进水里；1 价的 Na⁺ 结合力弱得多（Hendon 2014；Barista Hustle）。",
+        "「镁出果香、钙出醇厚」目前缺乏充分的实验室盲测实锤；先把总硬度落在 17–85 ppm、总碱度落在 ~40 ppm as CaCO₃ 更实在（Coffee ad Astra）。",
+        "纽约自来水硬度约 32 mg/L、碱度约 25 mg/L，贴近 SCA 下沿；冰冲高粉水比下更容易显酸、单薄，日后可用中等矿物质水做一次对照验证。"
+      ],
+      "try_today": "1. 冰冲配方照旧，不加新变量：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g，5 段注水。先把 5 段这杯测完。\n2. 先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:05 第 2 段：注到 105 g，然后等。\n   - 1:05–1:30 第 3 段：注到 150 g，然后等。\n   - 1:30–1:55 第 4 段：注到 190 g，然后等。\n   - 1:55 起第 5 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. 顺手看一眼家里常喝的瓶装水（或下次在超市看矿泉水标签）上的 Ca / Mg / HCO₃ 含量，心里先对「2 价离子有多少」有个概念。\n4. 发我：总时间、收尾还干不干苦、醇厚度一句、评分 1–5。超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
+      "try_big": "照旧 5 段",
+      "sources": [
+        {
+          "label": "Hendon, Colonna-Dashwood & Colonna-Dashwood · The Role of Dissolved Cations in Coffee Extraction（J. Agric. Food Chem. 62:4947–4950, 2014；PubMed 24802110）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24802110/",
+          "reliability": "高 · 同行评审期刊论文；今天打开核对摘要：用 DFT 量化 Na⁺、Mg²⁺、Ca²⁺ 与五种咖啡酸、咖啡因及丁香酚的结合能，说明阳离子与亲核位点配位决定萃取速率与成分"
+        },
+        {
+          "label": "Coffee ad Astra（Jonathan Gagné, 2018）· Water for Coffee Extraction",
+          "url": "https://coffeeadastra.com/2018/12/16/water-for-coffee-extraction/",
+          "reliability": "高 · 天体物理学家撰写的精品咖啡水质深度综述；今天打开核对：Mg²⁺/Ca²⁺ 进细胞壁抓风味、SCA 硬度 17–85 ppm 与碱度 ~40 ppm 目标，以及镁钙风味分工尚缺实验室实锤"
+        },
+        {
+          "label": "Barista Hustle（2020）· Water Hardness",
+          "url": "https://www.baristahustle.com/water-hardness/",
+          "reliability": "中高 · 专业咖啡教育机构文章；今天打开核对：2 价阳离子（Ca²⁺/Mg²⁺）与 1 价离子（Na⁺）电荷差异，以及暂时硬度与永久硬度"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn editorial comic illustration in ink linework and soft sage-green and warm cream watercolor wash on textured #F4EEE1 sketchbook paper, 16:9 landscape. Generous clean empty cream paper space in the upper-left and upper-center for dialogue bubbles. Lower and right portions: a cozy cross-section of a pour-over coffee bed inside a ceramic dripper. Two cheerful little round mineral-droplet characters with two tiny strong arms each (divalent magnesium and calcium ions) happily pulling glowing golden-amber aroma swirls and tiny flavor sparkles out of the coffee grounds. Beside them, one tiny sleepy droplet character (monovalent sodium ion) sits helplessly without grabbing anything. No text, no letters, no numbers, no speech bubbles drawn in the image.",
+      "image_alt": "手绘水彩漫画：一只浅灰绿色陶瓷滤杯里装着深棕色咖啡粉层。两颗表情开心的圆润小矿物质团子伸出双臂，正从咖啡粉里拉出金色香气丝带和小星星；右边一颗困倦发愁的小团子泡在粉层边，什么也没抓出来。左上和中上大面积奶油纸色留白给气泡。",
+      "bubbles": [
+        {
+          "text": "水里都是矿物质，\n怎么有的管用、\n有的不管用？",
+          "x": 4,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "镁和钙带 **2 个正电荷**，\n抓风味才有力气",
+          "x": 22,
+          "y": 34,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "水中阳离子的「抓风味」能力",
+        "steps": [
+          {
+            "label": "Na⁺（1 价）：结合力弱，几乎不帮萃取",
+            "color": "#C8C2B4"
+          },
+          {
+            "label": "纽约自来水：硬度约 32 mg/L，贴近 SCA 下沿",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "Mg²⁺ / Ca²⁺（2 价）：配位抓风味，SCA 目标 17–85 ppm",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-18.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -5406,7 +5475,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 照旧 5 段，养豆第 35 天）",
+    "label": "冰冲 · 今日（Devoción 照旧 5 段，养豆第 36 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5414,9 +5483,9 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不改变量：照昨天的 5 段再冲一次。</b>11/21 之后还没有新的冲煮记录，昨天的 5 段也还没有回报。一次只改一个变量，所以先把这一杯测完，再决定下一步。<br><br><b>今天的课 PR5 和这杯的关系</b>：Devoción House Blend Honey 实际是水洗。Selmar 团队测到日晒豆的葡萄糖、果糖约是水洗豆的 5–10 倍。今天多留意这杯的甜感，当作水洗豆的基线，以后换日晒豆时对照。<br><br><b>看什么</b>：收尾的干苦有没有少 + 总时间 + 甜感一句 + 评分 1–5。超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
+    "why": "<b>今天不改变量：照昨天的 5 段再冲一次。</b>11/21 之后还没有新的冲煮记录，5 段注水也还没有回报。一次只改一个变量，先把这一杯测完再决定下一步。<br><br><b>今天的课 WA5 和这杯的关系</b>：纽约自来水硬度平均约 32 mg/L、碱度约 25 mg/L，都贴在 SCA 下沿。冰冲 30 g 粉配 230 g 热水 + 120 g 冰，能「抓」出风味分子的 2 价离子（Mg²⁺/Ca²⁺）总量偏紧，杯子容易显得单薄、偏酸。今天先不动水、把 5 段测完；以后想让口感更丝滑饱满，可以拿中等矿物质水做一次对照。<br><br><b>看什么</b>：收尾的干苦有没有少 + 总时间 + 醇厚度一句 + 评分 1–5。超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 35 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 36 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "<b>研磨前喷水（开始喷了的话今天照旧）</b>：豆子放进小碗，喷雾瓶在约 20 cm 外喷 4–5 下，晃匀，马上磨。没有喷雾瓶就用沾湿的勺柄搅几圈。湿豆不要倒回袋子。",
@@ -5815,6 +5884,10 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-18",
+      "text": "新增第 75 课 WA5（水 · 深入）：《镁、钙、钠都是矿物质，为什么只有镁和钙能把风味「抓」出豆子》+ 手绘配图；Devoción 养豆第 36 天，冰冲配方照旧 5 段。"
+    },
     {
       "date": "2026-12-17",
       "items": [

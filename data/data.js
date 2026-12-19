@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5453,6 +5453,75 @@ window.LR_DATA = {
         ]
       },
       "image": "images/2026-12-18.png",
+      "tag": ""
+    },
+    {
+      "date": "2026-12-19",
+      "code": "RT7",
+      "branch": "比例与温度",
+      "level": "深入",
+      "lesson_no": 76,
+      "title": "水温不直接决定风味？87 °C 和 93 °C 冲出同一终点，尝起来几乎一样",
+      "summary": "UC Davis 团队（Batali、Ristenpart、Guinard，2020）在《Scientific Reports》做了一项反直觉的对照：分别用 87 °C、90 °C、93 °C 滴滤，通过调整研磨粗细和总时间把浓度（TDS）和萃取率（EY）拉到完全一致，结果品鉴者几乎尝不出水温的差别。水温的本质不是「挑出不同风味」的开关，而是同时改溶解速率和水的黏度的「萃取速度油门」。今天冰冲配方照旧，先把 5 段这杯测完。",
+      "body": "**第一层：水温改的是「路」，决定风味的是「终点」。** 精品咖啡圈常把 93 °C 当成黄金水温，甚至认为高温会「烫出焦苦」、低温才「保住果香」。UC Davis 咖啡中心在 2020 年发表于 *Scientific Reports* 的论文里，系统测试了 87 °C、90 °C、93 °C 三档水温，横跨经典萃取控制图上的多个目标点——每档水温都通过调整研磨粗细和总时间，让最终落点的浓度（TDS）与萃取率（EY）完全对齐。结果出乎意料：TDS 和 EY 显著改变了风味轮廓，但在这三档水温之间，感官差异几乎不存在。首席研究者 William Ristenpart 在 SCA 访谈里一句话点透：**决定杯子味道的是终点（TDS 和 EY），不是你走哪条路（水温）到的终点。**\n\n**第二层：那为什么平时换水温，味道变化这么大？** 因为你在家只调水温、不动研磨粗细和总时间，相当于只踩了油门，终点当然会跑偏。水温同时撬动两套物理机制：一边是**溶解动力学**——水越热，分子热运动越快，可溶物从咖啡粉里溶进水里的速率越高；另一边是**水的黏度**——Jonathan Gagné（Coffee ad Astra）按达西定律与 IAPWS 数据算过，沸水的动力黏度比室温水低约 70%（而密度只差约 4%），所以更热的水穿过粉层时阻力更小、流得更快。也就是说，提高水温往往让总时间略微缩短，但更快的溶解速率还是会把萃取率往上推。\n\n**第三层：为什么分段越多，反而越需要高起始水温？** Gagné 同时提醒，真正决定流速和溶解的不是壶里显示的温度，而是粉层里**浆的温度**（RT5 讲过）。除了滤杯材质和室温，**分段次数越多，粉层暴露在空气里散热的机会越多，浆温往往掉得更低**。\n\n**第四层：落回你的 Devoción 冰冲。** 你的冰冲配方用 30 g 粉，只配 230 g 热水（按热水算粉水比只有 1:7.7），再加上现在要测 5 段注水，浆温本来就比少段热冲掉得更快。这里把壶温定在 **95 °C**，不是为了「烫出厚重感」，而是给这 230 g 热水足够的溶解速率，让它在 2:50–3:10 内稳稳走到足够的萃取率，不至于掉进偏酸、单薄的萃取不足区。今天配方不加新变量，先把 5 段这杯测完。",
+      "takeaways": [
+        "UC Davis（2020，Scientific Reports）证实：当浓度（TDS）与萃取率（EY）固定时，87 °C、90 °C、93 °C 滴滤出的咖啡在感官上几乎无差别。",
+        "平时换水温觉得味道大变，是因为研磨粗细和总时间没跟着动，最终的 EY 和 TDS 跑到了不同位置；水温还通过降低水的黏度（沸水比室温水低约 70%）加快穿透粉层的流速（Coffee ad Astra）。",
+        "分段越多，粉层浆温掉得越快；Devoción 冰冲只用 230 g 热水且分 5 段，维持 95 °C 是为了保证足够的萃取速率，守住低酸、饱满的落点。"
+      ],
+      "try_today": "1. 冰冲配方照旧，不加新变量：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g，5 段注水。先把 5 段这杯测完，再决定下一步调刻度还是调段数。\n2. 先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:05 第 2 段：注到 105 g，然后等。\n   - 1:05–1:30 第 3 段：注到 150 g，然后等。\n   - 1:30–1:55 第 4 段：注到 190 g，然后等。\n   - 1:55 起第 5 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. 注水间隙记得把水壶放回底座保温，别让第 4、5 段时水温掉太多——5 段本身散热就比 4 段快。\n4. 喝完发我：总时间、收尾还干不干苦、醇厚度一句、评分 1–5。超过 3:10 且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次退回 4 段。",
+      "try_big": "照旧 5 段",
+      "sources": [
+        {
+          "label": "Batali, Ristenpart & Guinard · Brew temperature, at fixed brew strength and extraction, has little impact on the sensory profile of drip brew coffee（Scientific Reports 10:16450, 2020；PubMed 33020560）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33020560/",
+          "reliability": "高 · 同行评审期刊论文；今天打开核对摘要：87 °C / 90 °C / 93 °C 固定 TDS 与 EY 对照，水温本身对感官轮廓几乎无显著影响，TDS 与 EY 才是决定因素"
+        },
+        {
+          "label": "Specialty Coffee Association（Peter Giuliano 访谈 William Ristenpart, 2020-10-05）· Just Published: Brewing Temperature and the Sensory Profile of Brewed Coffee",
+          "url": "https://sca.coffee/sca-news/read/just-published-brewing-temperature-and-the-sensory-profile-of-brewed-coffee-37dt6",
+          "reliability": "高 · 精品咖啡协会官方深度访谈；今天打开核对：Ristenpart 明确解释水温影响萃取快慢，但感官由终点（TDS 与 EY）决定而非路径"
+        },
+        {
+          "label": "Coffee ad Astra（Jonathan Gagné, 2019-10-20）· What Affects Brew Time",
+          "url": "https://coffeeadastra.com/2019/10/20/what-affects-brew-time/",
+          "reliability": "高 · 天体物理学家撰写的萃取物理学文章；今天打开核对：达西定律、沸水相对室温水黏度低约 70%（密度差约 4%），以及分段越多浆温往往越低"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn editorial comic illustration in ink linework and soft sage-green and warm cream watercolor wash on textured #F4EEE1 sketchbook paper, 16:9 landscape. Generous clean empty cream paper space in the upper-left and upper-center for dialogue bubbles. Lower and right portions: two cute hand-drawn gooseneck kettle characters with expressive eyes—one warm terracotta-tinted steaming kettle walking briskly on a short steeper winding pebble path, and one calm sage-green kettle strolling steadily on a longer gentler path—both arriving together at the exact same cozy smiling ceramic coffee cup waiting at a small garden finish line with a tiny waving flag. Gentle coffee aroma swirls rising from the cup. Playful editorial sketchbook style, ink lines with soft watercolor washes. Strictly no text, no letters, no numbers, no speech bubbles drawn in the image.",
+      "image_alt": "手绘水彩漫画：两只带笑脸的细嘴手冲壶——左边暖陶土色热壶、右边灰绿色温壶——沿着两条不同的鹅卵石小路往上走，最后同时到达山坡顶上同一只冒着金色香气、插着小红旗的陶瓷咖啡杯。左上和中上大面积奶油纸色留白给气泡。",
+      "bubbles": [
+        {
+          "text": "93 °C 和 87 °C 冲咖啡，\n风味真会走两条路？",
+          "x": 4,
+          "y": 6,
+          "tail": "left"
+        },
+        {
+          "text": "只要 **TDS 和萃取率** 落到同一点，\n终点几乎尝不出差别",
+          "x": 22,
+          "y": 34,
+          "tail": "left"
+        }
+      ],
+      "gradient": {
+        "label": "水温在手冲里的真实角色",
+        "steps": [
+          {
+            "label": "87 °C：黏度略高、溶解稍慢 → 需更细研磨或更长时间",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "93–95 °C：黏度更低、溶解更快 → 适合少热水 / 多分段冰冲",
+            "color": "#C58962"
+          },
+          {
+            "label": "同一终点（TDS & EY）：感官轮廓几乎一致（UC Davis 2020）",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-19.png",
       "tag": ""
     }
   ],

@@ -3,13 +3,11 @@
  * 课程总表在 Notion「Morning Gradient · Lessons」。这里只放已推送 / 当天要推的课。
  * 冲煮记录：更新 brews / recipe。其他页面不用改。
  * 所有文字都要遵循 ROUTINE.md 里的写作规则和术语表。
- * 注意：这是 JS 文件。最外层是 window.LR_DATA = {...};
- */
-window.LR_DATA = {
+ * 注意：这是 JS 文件。最外层是 window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5523,6 +5521,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-19.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-20",
+      "code": "FD5",
+      "branch": "滤杯与滤纸",
+      "level": "深入",
+      "lesson_no": 77,
+      "title": "平底滤杯为什么更容易甜？滤杯形状改的不是流速，是整块粉层的受水均匀度",
+      "summary": "UC Davis 咖啡中心（Frost 等，2019）发现，平底和半锥形滤篮冲出的咖啡在感官上差异显著——半锥形浓度（TDS）更高、容易放大烟熏与焦木味，平底滤篮则更甜；影响甚至不亚于小幅调研磨粗细。Jonathan Gagné 进一步把 V60 和平底滤杯拉到同一浆温（88 °C）、同一浓度（1.34% TDS）与同一平均萃取率（19.9% EY），平底依然更甜少灰苦——秘密在于粉层厚薄均匀、半路旁路更少。你手上的 Blue Bottle 滤杯正是平底结构，天生偏向你喜欢的低酸、饱满、柔和。今天配方不加新变量，继续把 5 段冰冲测完。",
+      "body": "**第一层：UC Davis 的实证——滤杯形状的权重，不亚于小幅调研磨粗细。** 1908 年 Melitta 发明平底滤杯，1937 年又推出主打更快的锥形滤杯，两派争了快一百年。2019 年，UC Davis 咖啡中心的 Scott Frost 等人在 *Journal of Food Science* 发表对照研究（PubMed 31269246；SCA Coffee Decoded 2026-11-09 解读），把平底与半锥形滤篮、烘焙度、研磨粗细放在一起，用专业感官团队和 85 名消费者测试。结果很直接：单靠滤杯形状就能喝出显著差异（P < 0.05，N = 45），有时甚至大于小幅调整研磨粗细的差别；半锥形冲出的浓度（TDS）显著更高，容易放大烟熏、烟草等尖锐气息，而**平底滤篮整体更甜**。此外，滤杯形状还和烘焙度（在酸感、苦感、浆果、柑橘等 6 项风味上）以及研磨粗细（苦感、花香）存在显著交互。\n\n**第二层：底层物理——为什么同 TDS、同萃取率，平底还是更甜？** 天体物理学家 Jonathan Gagné（Coffee ad Astra，2020）做过一次极其干净的对照：同一支豆子、1:17 粉水比、同注水节奏，通过微调壶温把 V60 和平底滤杯（Stagg [X]）的粉层浆温都稳在 88 °C。最后折光仪测得两杯的浓度（1.34% TDS）和平均萃取率（19.9% EY）完全一模一样，但 V60 喝起来几乎没有甜感、尾韵发灰，平底滤杯却甜润顺口。核心差别不在“平均萃取率”，而在**萃取均匀度**：\n- **锥形滤杯**：粉层上宽下尖。水还没穿过底部厚粉，就可以从半腰的斜壁滤纸提前逃走（半路旁路）。结果是上层和边缘被过度冲刷（局部萃取过度、带出干涩灰苦），最底端尖角处的粉反而受水不足（局部萃取不足、带出尖酸）。哪怕平均数字相同，杯里其实是“一部分过萃 + 一部分欠萃”的混合。\n- **平底滤杯**：粉层是一块厚薄接近的圆柱饼，水从上往下走过的路径长度更一致，半路从侧壁逃走的比例更低，整块粉层的受水均匀度高得多——于是甜感更干净，尾韵少干苦。\n\n**第三层：落回你的 Blue Bottle 滤杯和今天这杯冰冲。** 你手上的 Blue Bottle 滤杯就是平底结构，天生站在你喜欢的「低酸、丝滑饱满、柔和」这一边。想把平底的优势吃满，关键只有两件小事：倒粉后轻轻铺平（让圆柱饼厚薄一致），以及用你现在正在测的 5 段低水位注水（别让水位淹过粉层太高、减少侧壁旁路）。\n\n**第四层：今天这杯怎么冲？** 11/21 之后还没有新的冲煮记录，今天继续不加新变量，把 Devoción 冰冲 5 段照旧测完（S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标总时间 2:50–3:10）。今天已经是这袋豆子养豆第 38 天，风味和甜感会慢慢往下走，尽快喝完，也可以顺手想想下一袋想试什么豆。",
+      "takeaways": [
+        "UC Davis（Frost 等，2019，Journal of Food Science）实测：平底与半锥形滤篮的感官差异显著（P < 0.05），半锥形 %TDS 更高且放大烟熏味，平底滤篮整体更甜。",
+        "Coffee ad Astra（Gagné，2020）在同浆温（88 °C）、同 TDS（1.34%）、同平均 EY（19.9%）下对比发现平底依然更甜少灰苦——因为平底粉层厚薄一致、半路旁路更少，萃取更均匀。",
+        "Blue Bottle 平底滤杯天生契合低酸、饱满、柔和的口味；铺平粉层 + 5 段低水位注水能把平底均匀萃取的优势发挥出来。"
+      ],
+      "try_today": "1. 冰冲配方照旧，不加新变量：S3 刻度 5.9 / 粉重 30 g / 分享壶里 120 g 冰 / 95 °C 热水共 230 g，5 段注水。倒粉后轻轻晃平粉层，让平底滤杯里的粉饼厚薄一致。\n2. 先按 Timer：\n   - 0:00–0:40 闷蒸：开头约 10 秒注到 60 g，然后等。\n   - 0:40–1:05 第 2 段：注到 105 g，然后等。\n   - 1:05–1:30 第 3 段：注到 150 g，然后等。\n   - 1:30–1:55 第 4 段：注到 190 g，然后等。\n   - 1:55 起第 5 段：注到 230 g，等滴滤结束，记下总时间，摇匀。\n3. 注水时尽量绕中心温和画圈，不要直接把水流冲在滤纸侧壁上，减少侧壁旁路。\n4. 喝完发我：总时间、收尾还干不干苦、醇厚度一句、评分 1–5。超过 3:10 且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次退回 4 段。",
+      "try_big": "照旧 5 段",
+      "sources": [
+        {
+          "label": "Frost, Ristenpart & Guinard · Effect of Basket Geometry on the Sensory Quality and Consumer Acceptance of Drip Brewed Coffee（Journal of Food Science, 2019；PubMed 31269246）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31269246/",
+          "reliability": "高 · 同行评审期刊论文；今天打开核对摘要：半锥形与平底滤篮感官差异显著（P < 0.05，N = 45），半锥形 %TDS 更高，平底更甜，且与烘焙度（6 项风味）、研磨粗细（苦感、花香）存在显著交互"
+        },
+        {
+          "label": "Specialty Coffee Association（Laurel Carmichael / Peter Giuliano, 2026-11-09）· Coffee Decoded: Flat vs. Conical Coffee Filters: Does Basket Shape Change Taste?",
+          "url": "https://sca.coffee/sca-news/coffee-decoded-24-filter-basket-brewing-shape-flavor",
+          "reliability": "高 · 精品咖啡协会官方专栏；今天打开核对：梳理 1908 平底 / 1937 锥形滤杯历史，解读 UC Davis 85 人消费者测试——平底偏甜、锥形浓度更高且放大烟熏/烟草味"
+        },
+        {
+          "label": "Coffee ad Astra（Jonathan Gagné, 2020-12-09）· Brewing with the Fellow Stagg [X] Dripper",
+          "url": "https://coffeeadastra.com/2020/12/09/brewing-with-the-fellow-stagg-x-dripper/",
+          "reliability": "高 · 天体物理学家撰写的萃取物理学实测；今天打开核对：V60 与平底滤杯同浆温（88 °C）、同 TDS（1.34%）、同 EY（19.9%）对照下，平底仍更甜少灰苦，源于粉层厚度更均匀、半路旁路更少"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn editorial comic illustration in ink linework and soft sage-green and warm cream watercolor wash on textured #F4EEE1 sketchbook paper, 16:9 landscape. Generous clean empty cream paper space across the entire upper-left and upper-center area for overlaid dialogue bubbles. Lower and right portions: two cute hand-drawn pour-over coffee dripper characters side by side in playful cutaway view—a flustered conical V-shaped dripper with water droplets slipping out halfway down its sloped sides leaving the pointy bottom tip dry, next to a calm smiling white flat-bottom ceramic dripper with an even flat coffee bed and gentle water streams flowing straight through into a glowing amber glass server. Strictly no text, no letters, no numbers, no speech bubbles drawn in the image.",
+      "image_alt": "手绘水彩漫画：左侧是略显慌张的锥形滤杯，水珠从斜壁半腰偷跑、底部尖角堆积；右侧是微笑的白色平底陶瓷滤杯，平坦均匀的咖啡粉层被水流笔直穿过，落入下方暖琥珀色发光的玻璃分享壶。左侧大面积奶油纸色留白给气泡。",
+      "bubbles": [
+        {
+          "text": "同一支豆、同套参数，\n平底和锥形真会差很多？",
+          "x": 3,
+          "y": 12,
+          "tail": "right"
+        },
+        {
+          "text": "平底让粉层 **厚薄均匀**，\n水不偷跑，甜感更稳！",
+          "x": 3,
+          "y": 46,
+          "tail": "right"
+        }
+      ],
+      "gradient": {
+        "label": "滤杯几何怎么改变一杯咖啡",
+        "steps": [
+          {
+            "label": "锥形滤杯：上宽下尖、半路旁路多 → 浓度略高但易两极分化",
+            "color": "#C58962"
+          },
+          {
+            "label": "平底滤杯：粉层厚薄一致、路径均匀 → 局部过萃/欠萃少",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "杯中落点：甜感更干净、尾韵少干涩（UC Davis 2019 & Gagné 2020）",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-20.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -5544,7 +5611,7 @@ window.LR_DATA = {
     }
   ],
   "recipe": {
-    "label": "冰冲 · 今日（Devoción 照旧 5 段，养豆第 36 天）",
+    "label": "冰冲 · 今日（Devoción 照旧 5 段，养豆第 38 天）",
     "dose": 30,
     "water": 230,
     "tempC": 95,
@@ -5552,9 +5619,9 @@ window.LR_DATA = {
     "grindPrev": "5.9",
     "target": "2:50–3:10",
     "ice": 120,
-    "why": "<b>今天不改变量：照昨天的 5 段再冲一次。</b>11/21 之后还没有新的冲煮记录，5 段注水也还没有回报。一次只改一个变量，先把这一杯测完再决定下一步。<br><br><b>今天的课 WA5 和这杯的关系</b>：纽约自来水硬度平均约 32 mg/L、碱度约 25 mg/L，都贴在 SCA 下沿。冰冲 30 g 粉配 230 g 热水 + 120 g 冰，能「抓」出风味分子的 2 价离子（Mg²⁺/Ca²⁺）总量偏紧，杯子容易显得单薄、偏酸。今天先不动水、把 5 段测完；以后想让口感更丝滑饱满，可以拿中等矿物质水做一次对照。<br><br><b>看什么</b>：收尾的干苦有没有少 + 总时间 + 醇厚度一句 + 评分 1–5。超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次回到 4 段。",
+    "why": "<b>今天不改变量：继续把 5 段这杯测完。</b>11/21 之后还没有新的冲煮记录，一次只改一个变量，先测完 5 段再决定调刻度还是调段数。<br><br><b>今天的课 FD5 和这杯的关系</b>：你手上的 Blue Bottle 滤杯正是平底结构，天生偏向低酸、甜润、饱满。倒粉后轻轻晃平粉层，加上 5 段低水位注水（别直接冲侧壁滤纸），能把平底均匀萃取的优势发挥到最好。<br><br><b>看什么</b>：收尾的干苦有没有少 + 总时间 + 醇厚度一句 + 评分 1–5。超过 3:10 而且收尾干涩，下次调粗到 6.1；变薄、偏酸，下次退回 4 段。",
     "prep": [
-      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 36 天，已过 Devoción 官网建议的 30 天线，尽快喝完。",
+      "豆袋舀完挤出空气、封紧，放阴凉干燥处，<b>不放冰箱</b>。今天是养豆第 38 天，已过 Devoción 官网建议的 30 天线一周多，风味会慢慢往下走，尽快喝完。",
       "S3 归零：把外圈顺时针转到底，让“0”对准红标。",
       "把外圈<b>逆时针转到 5.9</b>。",
       "<b>研磨前喷水（开始喷了的话今天照旧）</b>：豆子放进小碗，喷雾瓶在约 20 cm 外喷 4–5 下，晃匀，马上磨。没有喷雾瓶就用沾湿的勺柄搅几圈。湿豆不要倒回袋子。",
@@ -5953,6 +6020,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        "推送 Morning Gradient 第 77 课 FD5「平底滤杯为什么更容易甜？滤杯形状改的不是流速，是整块粉层的受水均匀度」：滤杯与滤纸分支第一节深入课（来源：Frost 等 2019 PubMed 31269246、SCA Coffee Decoded 2026-11-09、Coffee ad Astra 2020，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-20.png。",
+        "今日冰冲：配方不变，照旧 5 段（60/105/150/190/230 g；S3 5.9 / 30 g 粉 / 120 g 冰 / 95 °C 热水 230 g，目标 2:50–3:10）；Devoción 养豆第 38 天。",
+        "新闻：Sprudge 12/18：布鲁克林 Partners Coffee（Bedford 店）12/23 10:00–15:00 办免费客座咖啡师活动（2027 韩国手冲冠军 Kun Park 等，带来首尔 Felt Coffee 多支豆子）；Daily Coffee News 12/18：ICO 报告 2025/26 全球生豆出口创 1.2391 亿袋新高（罗布斯塔涨 12.3% 首破 5000 万袋）；Sprudge 12/18：第 18 届 Sprudgie Awards 入围公布，纽约 Coffee Project NY 入围 Notable Roaster。"
+      ]
+    },
     {
       "date": "2026-12-18",
       "text": "新增第 75 课 WA5（水 · 深入）：《镁、钙、钠都是矿物质，为什么只有镁和钙能把风味「抓」出豆子》+ 手绘配图；Devoción 养豆第 36 天，冰冲配方照旧 5 段。"

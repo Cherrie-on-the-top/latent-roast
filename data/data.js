@@ -3,7 +3,9 @@
  * 课程总表在 Notion「Morning Gradient · Lessons」。这里只放已推送 / 当天要推的课。
  * 冲煮记录：更新 brews / recipe。其他页面不用改。
  * 所有文字都要遵循 ROUTINE.md 里的写作规则和术语表。
- * 注意：这是 JS 文件。最外层是 window.LR_DATA = {
+ * 注意：这是 JS 文件。最外层是 window.LR_DATA = {...};
+ */
+window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",

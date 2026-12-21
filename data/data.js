@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -5592,6 +5592,75 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-20.png",
       "tag": ""
+    },
+    {
+      "date": "2026-12-21",
+      "code": "RO6",
+      "branch": "烘焙与养豆",
+      "level": "深入",
+      "lesson_no": 78,
+      "title": "把豆子冻进冰箱，到底冻住了什么？低温按下的不是「冰冻」，是老化时钟的慢放键",
+      "summary": "烘焙豆在室温下本来就是固体，放进冷冻室并不是把它「冻成冰」，而是用低温把氧化与脱气的化学时钟大幅放慢：Christopher Hendon 指出温度每降 10 °C，豆内多数老化反应速率约减半；按阿伦尼乌斯方程推算，−18 °C 家用冷冻下 90 天才约等于 25 °C 室温 1 天（SCA 研究也证实 −25 °C 显著放缓脱气）。更有意思的是，Uman 与 Hendon 等人（2016，Scientific Reports）实测发现，降温到 −19 °C 会让豆子研磨后的粒径分布明显变窄、众数粒径更小——20 °C 到 −19 °C 正是变化最大的一段。真正会毁掉冻豆的不是冷，而是反复开袋带来的氧气与温差。",
+      "body": "**第一层：咖啡豆其实「冻不住」，低温按的是化学反应的慢放键。** 化学家 Christopher Hendon 提醒过一个常见误解：烘焙豆在常温下本来就是固体，含水率极低，放进冷冻室并不是像冰块那样「结冰」，而是把豆子降到 −18 °C 左右的低温。他给出过一条好记的规律：**温度每降低 10 °C，豆子内部大多数化学反应（脂质氧化、挥发性香气分子降解、CO₂ 脱气）的速率大约减半**。Michael Cameron 按阿伦尼乌斯方程做过换算（Manchester Coffee Archive 2022 汇总）：在家用冷冻室约 **−18 °C** 下，豆子放 **90 天** 的老化程度，大约才相当于在 **25 °C 室温** 下放 **1 天**；若降到商用 **−30 至 −40 °C**，等效倍数可达约 **237 倍**。SCA 的研究也印证，新鲜烘焙豆存放在 **−25 °C** 时，脱气速率会显著放缓（Perfect Daily Grind, 2025-09-11）。换句话说，冷冻不会让已经老化的豆子返老还童，但它能把风味「定格」在入冻那一天。\n\n**第二层：为什么不少咖啡师喜欢「直接冻磨」？低温改变了豆子的脆性与粒径分布。** 2016 年，Uman、Colonna-Dashwood、Perger 与 Hendon 等人在 *Scientific Reports*（6:24483）发表了一项经典实验：用同一支萨尔瓦多豆，在 **20 °C（室温）、−19 °C（家用冷冻）、−79 °C（干冰）和 −196 °C（液氮）** 四个温度下研磨并测粒径分布。结果显示：**豆子越冷，磨出的粒径分布越窄、众数粒径越小**——从室温降到 −200 °C 时众数粒径缩小了 **31%**，且**粒径分布变窄幅度最大的一段，恰恰就在 20 °C 到 −19 °C 之间**。常温研磨的曲线在约 **9.5 μm** 处有一个明显凸肩，而降温到 −19 °C 后分布更接近对称窄峰，研究者推测豆内部分组分在 20 °C 与 −19 °C 之间经历了脆性/碎裂转变。粒径更均匀，意味着手冲时「大颗粒萃取不足、细粉萃取过度」的拉扯变小，甜感和柔和度更容易稳住。\n\n**第三层：真正伤豆的不是低温，是反复开袋的氧气与解冻后的加速老化。** 烘焙豆是多孔结构，业内（George Howell、Manchester Coffee Archive、ST. ALi，见 PDG 2025-09-11）的实操共识有三点：\n1. **尽量密封、少留空气**：原袋的单向排气阀挡不住长期缓慢的氧气渗入。短期（1–2 周）用密封单份管或挤干空气的密封袋即可，存放超过一个月最好抽真空。\n2. **别反复拿出又塞回**：每次开袋进出冷热空气都会带入氧气与温度波动，所以业内最推崇按单次粉重分装冻存。\n3. **取出后怎么用**：关于冷凝水，Manchester Coffee Archive 实测发现水珠主要结在包装外壁而非豆子表面，但 Mat North 等人观察到**解冻回到室温的豆子似乎比未冻过的豆子老化更快**。因此最稳妥的做法是：要么只取出接下来一两天要喝的量密封回温，要么干脆分装单份、取出直接冻磨（因为冻豆更脆、磨出的粉更细，手冲时刻度通常要比平时略调粗 1–2 格试探）。",
+      "takeaways": [
+        "低温按的是化学时钟慢放键：温度每降 10 °C，豆内老化反应速率约减半；−18 °C 家用冷冻下约 90 天 ≈ 25 °C 室温 1 天（阿伦尼乌斯方程推算），SCA 亦证实 −25 °C 显著放缓脱气。",
+        "Uman & Hendon 等（2016，Scientific Reports）实测：豆子越冷，研磨粒径分布越窄、众数粒径越小（至 −200 °C 缩小 31%），且分布变窄最明显的一段就在 20 °C 到 −19 °C 之间。",
+        "冻豆最怕反复开袋接触氧气与温差；解冻后老化往往偏快，回温后只取短期要喝的量，或单份分装、取出直接冻磨（刻度略调粗）。"
+      ],
+      "try_today": "旅途中安心玩就好，家里那两袋豆子在冷冻室里已经按下「暂停键」了。等 1 月回来准备开喝时，记住两条小原则：1）别整袋反复拿进拿出，先取接下来几天要喝的量；2）如果好奇直接冻磨的差别，取出立刻磨、把 S3 刻度比平时略调粗 1–2 格试探，看看甜感和收尾会不会更干净。路上喝到喜欢的手冲，随时发我一句豆名和感受就行。",
+      "try_big": "旅途安心玩",
+      "sources": [
+        {
+          "label": "Uman, Colonna-Dashwood, Perger, Hendon 等 · The effect of bean origin and temperature on grinding roasted coffee（Scientific Reports 6:24483, 2016）",
+          "url": "https://www.nature.com/articles/srep24483",
+          "reliability": "高 · Nature 旗下同行评审开放获取论文；今天打开核对：实测 20 °C / −19 °C / −79 °C / −196 °C 研磨粒径，证实低温使粒径分布更窄、众数粒径缩小（至 −200 °C 降 31%），且分布变窄最大变化发生在 20 °C 至 −19 °C 之间"
+        },
+        {
+          "label": "Manchester Coffee Archive（Tom Finch, 更新于 2022-07-28）· What We Know About Freezing Coffee Beans",
+          "url": "https://manchestercoffeearchive.com/freezing-coffee/",
+          "reliability": "高 · 冻豆研究汇编（引用 Christopher Hendon 访谈与 Michael Cameron 阿伦尼乌斯方程推算）；今天打开核对：每降 10 °C 反应速率约减半，−18 °C 约 90 天等效 25 °C 室温 1 天、−30~−40 °C 约 237 天，以及解冻冷凝与回温后老化加速观察"
+        },
+        {
+          "label": "Perfect Daily Grind（2025-09-11）· Are we still freezing coffee?",
+          "url": "https://perfectdailygrind.com/2025/09/freezing-roasted-coffee-best-practices/",
+          "reliability": "中高 · 精品咖啡行业媒体深度报道（访谈 George Howell、Tom Finch、ST. ALi）；今天打开核对：引用 SCA 研究证实 −25 °C 显著放缓脱气，并梳理单向排气阀局限、单份分装与直接冻磨实践"
+        }
+      ],
+      "illustration_prompt": "Hand-drawn editorial comic illustration in ink linework and soft sage-green and warm cream watercolor wash on textured #F4EEE1 sketchbook paper, 16:9 landscape. Generous clean empty cream paper space across the entire upper-left and upper-center area for overlaid dialogue bubbles. Lower and right portions: a cozy split-scene with two cute hand-drawn roasted coffee bean characters. On the right-center, a happy smiling coffee bean tucked neatly inside a sealed transparent pouch resting on gentle pale-blue frost crystals with a calm paused hourglass beside it, looking peaceful and fresh. Farther right, a slightly flustered coffee bean outside an open bag with big cold condensation water droplets forming on its surface as warm air meets the cold bean. Playful neighborhood cafe sketchbook warmth, delicate ink outlines, soft watercolor washes. Strictly no text, no letters, no numbers, no speech bubbles drawn in the image.",
+      "image_alt": "手绘水彩漫画：右侧两颗可爱的咖啡豆小人，一颗笑眯眯地躺在密封透明袋与淡蓝冰花里、旁边立着沙漏象征老化减速；另一颗在敞开的袋口挂着冷凝水珠一脸委屈。左侧大面积暖奶油素描纸留白给气泡。",
+      "bubbles": [
+        {
+          "text": "把豆子放进冷冻室，\n真的不会冻坏风味吗？",
+          "x": 3,
+          "y": 12,
+          "tail": "right"
+        },
+        {
+          "text": "低温按下的是 **老化慢放键**，\n密封好、别反复开袋就行！",
+          "x": 3,
+          "y": 46,
+          "tail": "right"
+        }
+      ],
+      "gradient": {
+        "label": "冷冻如何改写豆子的「时间」与「脆性」",
+        "steps": [
+          {
+            "label": "室温 25 °C：氧化与脱气全速运转，香气逐周走低",
+            "color": "#C58962"
+          },
+          {
+            "label": "家用冷冻 −18 °C：老化速率约慢 90 倍，风味定格在入冻那天",
+            "color": "#9CAF94"
+          },
+          {
+            "label": "直接冻磨：豆子更脆、粒径分布更窄（20 °C → −19 °C 变化最大）",
+            "color": "#5B4636"
+          }
+        ]
+      },
+      "image": "images/2026-12-21.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -6022,6 +6091,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        "推送 Morning Gradient 第 78 课 RO6「把豆子冻进冰箱，到底冻住了什么？低温按下的不是「冰冻」，是老化时钟的慢放键」：烘焙与养豆分支第二节深入课（来源：Uman & Hendon 等 2016 Scientific Reports、Manchester Coffee Archive 2022、Perfect Daily Grind 2025-09-11，当天打开核对）。",
+        "配图：方向 A 手绘水彩，路径 images/2026-12-21.png。",
+        "旅游期间（2026-12-21 至 2027-01-10）：暂停冲煮参数与养豆天数推送，两袋豆子已在冰箱冷冻保存。",
+        "新闻：X 12/20：印度奥里萨邦 Koraput 咖啡在 Parab 2026 节用 543,210 颗咖啡豆（75 公斤）拼出「KORAPUT COFFEE」创吉尼斯世界纪录，推广当地原住民荫栽阿拉比卡；DCN 与 PDG 周末未更新（最新为 12/18）。"
+      ]
+    },
     {
       "date": "2026-12-20",
       "items": [

@@ -9,7 +9,7 @@ window.LR_DATA = {
   "meta": {
     "title": "Latent Roast",
     "subtitle": "豪力的咖啡数据实验室",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "location": "纽约 · 海拔 0 ft"
   },
   "curriculum": {
@@ -6348,6 +6348,80 @@ window.LR_DATA = {
       },
       "image": "images/2026-12-31.png",
       "tag": ""
+    },
+    {
+      "date": "2027-01-01",
+      "code": "RT8",
+      "branch": "比例与温度",
+      "level": "深入",
+      "lesson_no": 89,
+      "title": "粉水比管的是浓度，还是萃取率？浸泡式里，萃取率几乎钉在 21%",
+      "summary": "浓度（TDS）、萃取率（EY）和粉水比被一条质量守恒式绑在一起：TDS ≈ EY ÷（R − 2.1），R 是水和粉的质量比，2.1 是湿粉吸走的水（Guinard 等, 2023）。UC Davis 的浸泡实验发现，在很宽的粉水比范围内萃取率都约 21%，浓度却大致和粉水比成反比（Liang 等, 2021）。所以在浸泡式里，粉水比几乎只管浓淡；手冲不一样，它会同时动两个数。",
+      "body": "**第一层：一条账本式。** 萃取率是「粉里溶进水里的比例」，浓度是「杯里溶解物占多少」。溶出来的东西总量守恒，所以三者互相锁定：TDS ≈ EY ÷（R − R_abs）。R = 水量 ÷ 粉重；R_abs ≈ 2.1，指湿粉饼里留住、没流进杯里的水（Guinard 等, 2023 引言，引 Ristenpart & Kuhl 2021、Liang 等 2021）。代入算一下：萃取率 20%，R = 16 时浓度约 1.44%；R = 15 约 1.55%；R = 17 约 1.34%。萃取率一点没变，光改水量，杯子就从浓到淡。\n\n**第二层：浸泡式是平衡系统。** Liang、Chan、Ristenpart（2021）把浸泡当成「脱附到平衡」：粉里的可溶物和水里的可溶物最后停在一个平衡常数 K 上。模型预测、实验也证实：浓度大致与粉水比成反比，萃取率则几乎与粉水比无关，在很宽的范围里约 21%。更出人意料的是，K 对研磨粗细、烘焙度和 80–99 °C 的水温都不敏感。论文结论很直白：浸泡到平衡时，你能精确控制浓度，但很难控制萃取率，粉水比是最重要的参数。研磨和水温主要改的是「多快到平衡」，而不是终点。\n\n**第三层：手冲为什么不一样。** 手冲是渗滤：新鲜的水不断流过粉层，粉和水之间的浓度差一直在，所以多加水通常不只是稀释，也会多萃一点（这是我根据 EX9 浓度梯度的推论，不是今天来源里的数据）。这也就是为什么在手冲里，改粉水比会同时挪动浓度和萃取率，而在法压壶里它基本只挪浓度。\n\n**回到你的口味。** 1957 年的老控制图把「理想」定在 TDS 1.15–1.35%、萃取率 18–22%（Barista Hustle, 2021）；UC Davis 新的感官与消费者控制图想说明的是：同一包豆，靠研磨和萃取方式能被推到图上不同的角落，尝起来明显不同（UC Davis, 2025）。你喜欢丝滑饱满、低酸：觉得「淡」时，先问是浓度低（粉水比的事）还是萃取不足（研磨的事），别一淡就调细。",
+      "takeaways": [
+        "TDS ≈ EY ÷（R − 2.1）：浓度、萃取率、粉水比三者被质量守恒锁在一起，2.1 是湿粉留住的水（Guinard 等, 2023）。",
+        "浸泡到平衡时，萃取率在很宽的粉水比范围内约 21%，浓度与粉水比大致成反比；研磨、烘焙度和 80–99 °C 水温几乎不改平衡常数（Liang 等, 2021）。",
+        "「淡」有两种：浓度低 → 动粉水比；萃取不足 → 动研磨。先分清，再只改一个变量。"
+      ],
+      "try_today": "1. 旅途中遇到法压壶或浸泡式咖啡，留意一下：它的浓淡几乎全靠放了多少粉，而不是磨多细。\n2. 用纸笔算一遍：萃取率 20% 不变，R = 15、16、17 时浓度各是多少（答案在正文）。\n3. 下次觉得一杯「淡」，先在心里问一句：是水太多，还是没萃出来？\n4. 在 Notion 记一句：喝到的哪一杯让你觉得「淡」，你觉得是哪一种淡。",
+      "try_big": "TDS ≈ EY ÷ (R − 2.1)",
+      "sources": [
+        {
+          "label": "Liang, Chan & Ristenpart · An equilibrium desorption model for the strength and extraction yield of full immersion brewed coffee（Scientific Reports, 2021）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7994670/",
+          "reliability": "高 · UC Davis 同行评审论文，模型加实验；只针对浸泡式，不直接适用于手冲；今天打开全文核对"
+        },
+        {
+          "label": "Guinard 等 · A new Coffee Brewing Control Chart relating sensory properties and consumer liking to brew strength, extraction yield, and brew ratio（Journal of Food Science, 2023）",
+          "url": "https://doi.org/10.1111/1750-3841.16531",
+          "reliability": "高 · 同行评审论文；今天读到摘要与引言里的守恒式和 R_abs ≈ 2.1，全文页面加载超时，未读全文"
+        },
+        {
+          "label": "UC Davis College of Engineering · UC Davis Coffee Center Contributes Research to New Brewing Control Chart（2025-01-02）",
+          "url": "https://engineering.ucdavis.edu/news/uc-davis-coffee-center-contributes-research-new-brewing-control-chart",
+          "reliability": "中高 · 大学官方新闻稿，介绍新控制图的来历；不含具体数值；今天打开全文核对"
+        },
+        {
+          "label": "Barista Hustle · Towards a Common Coffee Control Chart（2021-10-02）",
+          "url": "https://www.baristahustle.com/towards-a-common-coffee-control-chart/",
+          "reliability": "中高 · 专业咖啡教育平台，给出 1957 年老控制图的范围和近年高萃取趋势；是综述不是实验；今天打开全文核对"
+        }
+      ],
+      "illustration_prompt": "手绘水彩漫画（方向 A，暖奶油素描纸 #F4EEE1，左半幅大面积留白给气泡）：一只笑眯眯、液面平稳的法压壶，旁边一只皱眉的陶瓷滤杯正被手冲壶不断注入新水；前景一台笑脸厨房秤像跷跷板，一端是一小堆咖啡粉，一端是一颗水滴小人；中间一只小纸杯。图里不要画字。",
+      "image_alt": "手绘水彩漫画：右侧一只微笑的法压壶液面平稳，旁边的滤杯被手冲壶持续注水、一脸忙乱；前景笑脸厨房秤像跷跷板，一端咖啡粉、一端水滴小人；左半幅暖奶油素描纸留白给气泡。",
+      "bubbles": [
+        {
+          "text": "太**淡**了，\n是没萃出来吗？",
+          "x": 3,
+          "y": 12,
+          "tail": "right"
+        },
+        {
+          "text": "先看**粉水比**——\n它管浓淡；\n**研磨**管萃取。",
+          "x": 3,
+          "y": 44,
+          "tail": "right"
+        }
+      ],
+      "gradient": {
+        "label": "萃取率 20% 不变，只改粉水比 R",
+        "steps": [
+          {
+            "label": "R = 15：浓度约 1.55%，偏浓",
+            "color": "#5B4636"
+          },
+          {
+            "label": "R = 16：浓度约 1.44%",
+            "color": "#C58962"
+          },
+          {
+            "label": "R = 17：浓度约 1.34%，偏淡",
+            "color": "#9CAF94"
+          }
+        ]
+      },
+      "image": "images/2027-01-01.png",
+      "tag": ""
     }
   ],
   "beans": [
@@ -6778,6 +6852,15 @@ window.LR_DATA = {
     ]
   },
   "changelog": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        "推送 Morning Gradient 第 89 课 RT8「粉水比管的是浓度，还是萃取率？浸泡式里，萃取率几乎钉在 21%」：比例与温度分支第二节深入课（来源：Liang 等 2021 Scientific Reports、Guinard 等 2023 Journal of Food Science、UC Davis 2025、Barista Hustle 2021）。",
+        "配图：方向 A 手绘水彩，路径 images/2027-01-01.png。",
+        "旅游期间（2026-12-21 至 2027-01-10）：暂停冲煮参数与养豆天数推送。",
+        "新闻：Daily Coffee News 12/31 报道欧盟零毁林法规（EUDR）已于 12/30 对中大型经营者生效，小微经营者期限为 2027-06-30。"
+      ]
+    },
     {
       "date": "2026-12-31",
       "items": [
